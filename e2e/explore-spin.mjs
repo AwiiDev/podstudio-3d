@@ -1,0 +1,50 @@
+import { chromium } from '@playwright/test';
+const browser = await chromium.launch();
+const page = await browser.newPage({ viewport: { width: 1440, height: 900 } });
+const errors = [];
+page.on('console', (m) => m.type() === 'error' && errors.push(m.text()));
+page.on('pageerror', (e) => errors.push('pageerror: ' + e.message));
+const rail = (label) => page.locator('.ps-rail__btn', { hasText: label });
+
+await page.goto('http://localhost/podstudio/product/t-shirt-personnalisable/');
+await page.locator('[data-podstudio-open]').click();
+await page.locator('.ps-topbar').waitFor();
+await rail('Modèles').click();
+await page.locator('.ps-tpl img').first().waitFor({ timeout: 20000 });
+await page.locator('.ps-palette').nth(6).click();
+await page.locator('.ps-tpl').nth(2).click();
+await page.waitForTimeout(600);
+await page.locator('.ps-zone-tab', { hasText: 'Dos' }).click();
+await page.waitForTimeout(800);
+await page.locator('.ps-tpl').nth(6).click();
+await page.waitForTimeout(600);
+await page.locator('.ps-zone-tab', { hasText: 'Côté gauche' }).click();
+await page.waitForTimeout(800);
+await page.locator('.ps-tpl').nth(3).click();
+await page.waitForTimeout(600);
+await page.locator('.ps-zone-tab', { hasText: 'Devant' }).click();
+await page.waitForTimeout(600);
+console.log('tab label:', await page.locator('.ps-segmented button').nth(1).innerText());
+await page.locator('.ps-segmented button').nth(1).click();
+await page.locator('canvas.ps-spin').waitFor({ timeout: 30000 });
+await page.waitForTimeout(1500);
+await page.locator('.ps-stage').screenshot({ path: 'shots/spin-front.png' });
+
+const box = await page.locator('canvas.ps-spin').boundingBox();
+const y = box.y + box.height / 2;
+await page.mouse.move(box.x + box.width * 0.7, y);
+await page.mouse.down();
+await page.mouse.move(box.x + box.width * 0.7 - 100, y, { steps: 10 }); // ~45° = halfway to the next view
+await page.waitForTimeout(300);
+await page.locator('.ps-stage').screenshot({ path: 'shots/spin-mid.png' });
+await page.mouse.move(box.x + box.width * 0.7 - 160, y, { steps: 6 });
+await page.mouse.up();
+await page.waitForTimeout(1500);
+await page.locator('.ps-stage').screenshot({ path: 'shots/spin-settled.png' });
+console.log('active view after drag:', await page.locator('.ps-zone-tab.is-active span').innerText());
+
+await page.locator('.ps-spin__tools .ps-chip').click();
+await page.waitForTimeout(2600);
+await page.locator('.ps-stage').screenshot({ path: 'shots/spin-auto.png' });
+console.log('errors:', errors.length, errors.join(' | ').slice(0, 300));
+await browser.close();

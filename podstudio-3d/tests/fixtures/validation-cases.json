@@ -1,0 +1,54 @@
+{
+  "zone": { "id": "front", "name": "Front", "width_mm": 300, "height_mm": 400, "min_dpi": 150, "print_dpi": 300, "fee": 0, "placement": "front", "mesh": "" },
+  "asset": { "id": "9f1c2b3a-4d5e-4f60-8a7b-1c2d3e4f5a6b", "width": 1200, "height": 1200 },
+  "cases": [
+    {
+      "name": "image at 254 mm from 1200 px is 120 DPI (low)",
+      "object": { "type": "image", "x": 150, "y": 200, "width": 254, "height": 254, "rotation": 0, "crop": null },
+      "dpi": 120,
+      "codes": ["low_dpi"]
+    },
+    {
+      "name": "image at 101.6 mm is 300 DPI (ok)",
+      "object": { "type": "image", "x": 150, "y": 200, "width": 101.6, "height": 101.6, "rotation": 0, "crop": null },
+      "dpi": 300,
+      "codes": []
+    },
+    {
+      "name": "cropping to half the width halves the DPI",
+      "object": { "type": "image", "x": 150, "y": 200, "width": 50.8, "height": 101.6, "rotation": 0, "crop": { "x": 0.25, "y": 0, "width": 0.5, "height": 1 } },
+      "dpi": 300,
+      "codes": []
+    },
+    {
+      "name": "partially outside the right edge is cropped",
+      "object": { "type": "rect", "x": 290, "y": 200, "width": 40, "height": 40, "rotation": 0 },
+      "codes": ["out_of_bounds"]
+    },
+    {
+      "name": "entirely outside is reported as not printed",
+      "object": { "type": "rect", "x": 340, "y": 200, "width": 40, "height": 40, "rotation": 0 },
+      "codes": ["outside_zone"]
+    },
+    {
+      "name": "rotation by 90 degrees swaps the footprint",
+      "object": { "type": "rect", "x": 150, "y": 30, "width": 40, "height": 80, "rotation": 90 },
+      "codes": []
+    },
+    {
+      "name": "same footprint unrotated crosses the top edge",
+      "object": { "type": "rect", "x": 150, "y": 30, "width": 40, "height": 80, "rotation": 0 },
+      "codes": ["out_of_bounds"]
+    },
+    {
+      "name": "45 degree rotation enlarges the bounding box",
+      "object": { "type": "rect", "x": 30, "y": 200, "width": 50, "height": 50, "rotation": 45 },
+      "codes": ["out_of_bounds"]
+    },
+    {
+      "name": "within half a millimetre tolerance is fine",
+      "object": { "type": "rect", "x": 20.2, "y": 200, "width": 40, "height": 40, "rotation": 0 },
+      "codes": []
+    }
+  ]
+}

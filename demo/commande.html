@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Votre création : démo PODStudio 3D</title>
+    <meta name="robots" content="noindex" />
+    <meta name="theme-color" content="#F3EEE4" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="demo.css" />
+</head>
+<body>
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <symbol id="mark" viewBox="36 103 330 231"><path d="M220.48,111L262.14,111L95.08,326L44.42,326L205.96,118.11Q211.48,111 220.48,111Z"/><path d="M271,111L311,111L311,326L271,326L218.64,289.2A20 20 0 0 1 241.64,256.47L271,277.11L271,176.19L160.12,318.89Q154.6,326 145.6,326L103.94,326Z"/><path d="M318,111H347A11 11 0 0 1 358,122V315A11 11 0 0 1 347,326H318Z"/></symbol>
+        <symbol id="i-wa" viewBox="0 0 24 24"><path style="fill:currentColor;stroke:none" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.23 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.050-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.070 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29z"/></symbol>
+        <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></symbol>
+        <symbol id="i-out" viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></symbol>
+    </svg>
+
+    <header class="top">
+        <div class="wrap">
+            <a class="brand" href="https://awiidev.site" aria-label="AwiiDev"><svg><use href="#mark" /></svg>PODStudio 3D <small>par AwiiDev</small></a>
+            <span class="tag">Démo interactive</span>
+            <nav aria-label="Liens"><a href="./">Retour au produit</a></nav>
+        </div>
+    </header>
+
+    <main class="wrap">
+        <section class="recap">
+            <div class="shot" id="preview"></div>
+            <div class="info" id="details"></div>
+        </section>
+
+        <section class="offer">
+            <div>
+                <h2>C'est ce que recevrait votre boutique.</h2>
+                <p>Dans WooCommerce, la commande arrive avec l'aperçu, les options du client et les fichiers d'impression prêts pour l'atelier. Parlons de votre projet.</p>
+            </div>
+            <div class="links">
+                <a class="wa" id="wa" href="https://wa.me/213660905135" target="_blank" rel="noopener"><svg class="ic"><use href="#i-wa" /></svg><span>Je veux ce studio<small>Écrire à AwiiDev sur WhatsApp</small></span><svg class="ic"><use href="#i-out" /></svg></a>
+                <a href="https://awiidev.site" target="_blank" rel="noopener"><svg class="ic"><use href="#i-out" /></svg><span>awiidev.site<small>Nos autres réalisations</small></span></a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="foot">
+        <div class="wrap">
+            <span>PODStudio 3D · extension WooCommerce par AwiiDev, Alger</span>
+            <span>Démo : panier simulé, aucune commande réelle.</span>
+        </div>
+    </footer>
+
+    <script>
+        (function () {
+            var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
+            var order = null;
+            try { order = JSON.parse(sessionStorage.getItem('podstudio-demo-order') || 'null'); } catch (e) {}
+            var preview = document.getElementById('preview');
+            var details = document.getElementById('details');
+            if (!order) {
+                preview.innerHTML = '<p class="note">Aucune création pour l\'instant.</p>';
+                details.innerHTML = '<h1>Pas encore de design</h1><p class="note">Ouvrez le studio depuis la fiche produit, créez votre design puis cliquez sur « Ajouter au panier ».</p><a class="back" href="./">Ouvrir la démo</a>';
+                return;
+            }
+            preview.innerHTML = /^data:image\/(png|jpeg|webp);base64,[A-Za-z0-9+/=]+$/.test(order.preview || '') ? '<img src="' + order.preview + '" alt="Aperçu de votre création" />' : '<p class="note">Aperçu indisponible sur cet appareil.</p>';
+            var attrs = Object.keys(order.attributes || {}).map(function (k) { return '<li><span>' + esc(k) + '</span><span>' + esc(order.attributes[k]) + '</span></li>'; }).join('');
+            var prints = (order.prints || []).map(function (f) { return '<li><span>' + esc(f.zone) + '</span><span>' + f.width + ' × ' + f.height + ' px · ' + f.dpi + ' DPI</span></li>'; }).join('');
+            details.innerHTML =
+                '<span class="ok"><svg class="ic"><use href="#i-check" /></svg>Design validé et prêt à imprimer</span>' +
+                '<h1>' + esc(order.product) + '</h1>' +
+                '<ul>' + attrs + '<li><span>Quantité</span><span>' + esc(order.quantity) + '</span></li><li><span>Éléments du design</span><span>' + esc(order.objects) + '</span></li></ul>' +
+                (prints ? '<div><p class="note" style="margin-bottom:10px"><b>Fichiers d\'impression générés</b> (PNG transparent, taille réelle)</p><ul>' + prints + '</ul></div>' : '') +
+                '<a class="back" href="./">Créer un autre design</a>';
+            var text = 'Bonjour AwiiDev 👋 J\'ai testé la démo PODStudio 3D (' + order.product + ') et je voudrais ce studio pour ma boutique.';
+            document.getElementById('wa').href = 'https://wa.me/213660905135?text=' + encodeURIComponent(text);
+        })();
+    </script>
+</body>
+</html>

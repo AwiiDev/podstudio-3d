@@ -1,0 +1,3169 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Project-Id-Version: PODStudio 3D\n"
+
+#: includes/Designs/DesignDocument.php
+msgid "\"%1$s\" may look blurry at this print size (%2$d DPI, %3$d recommended)."
+msgstr ""
+
+#: includes/Designs/DesignDocument.php includes/Frontend/StudioStrings.php
+msgid "\"%s\" extends beyond the printable area and will be cropped."
+msgstr ""
+
+#: includes/Designs/DesignDocument.php includes/Frontend/StudioStrings.php
+msgid "\"%s\" is entirely outside the printable area and will not be printed."
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "\"%s\" may look blurry at this print size (%s DPI, %s recommended)."
+msgstr ""
+
+#: includes/Emoji/EmojiLibrary.php
+msgid "%1$d emojis installed on %2$s."
+msgstr ""
+
+#: includes/Products/Pricing.php
+msgid "%1$s allows %2$d colours at most; this design uses %3$d."
+msgstr ""
+
+#: includes/Products/Pricing.php
+msgid "%1$s is limited to %2$d × %3$d mm."
+msgstr ""
+
+#: includes/AI/AiRest.php
+msgid "%1$s: key saved, but the test failed: %2$s"
+msgstr ""
+
+#: includes/Emoji/EmojiLibrary.php
+msgid "%d emojis installed. They are now available in the studio (Elements → Emojis)."
+msgstr ""
+
+#: includes/Fonts/Fonts.php
+msgid "%d families available. Google Fonts are published under open licences (mostly SIL OFL) that allow commercial use."
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "%d photos"
+msgstr ""
+
+#: includes/Admin/AdminMenu.php
+msgid "%d started this week"
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "%d views found. Check the assignment, then apply."
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "%s AI uses left today"
+msgstr ""
+
+#: includes/Fonts/Fonts.php
+msgid "%s added."
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "%s allows %s colours at most; this design uses %s."
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php includes/Products/Pricing.php
+msgid "%s cannot reproduce photos. Choose another technique or remove the images."
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "%s colours"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "%s colours, max %s"
+msgstr ""
+
+#: includes/Fonts/Fonts.php
+msgid "%s imported."
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "%s is limited to %s × %s mm."
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "%s issue(s)"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php includes/Products/Pricing.php
+msgid "%s only prints solid colours: remove gradients, glows and soft shadows."
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "%s ready-made phrases, each already styled. Click to add, then edit the words."
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "%s real photos"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "%s results"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "%s stitches"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "%s styles. Click one to add it, or select a text first to restyle it."
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "%s templates · %s colour variations"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "%s warning(s)"
+msgstr ""
+
+#: includes/Admin/AiSettingsPage.php
+msgid "%s: connection OK."
+msgstr ""
+
+#: includes/AI/AiRest.php
+msgid "%s: key saved, connection OK."
+msgstr ""
+
+#: includes/Admin/AdminMenu.php
+msgid "(renewed automatically)"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "+ %s setup, once per order"
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "1 photo"
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "24 to 72 photos taken all around the product. Every angle shown is a real photo."
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "360° photo sequence"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "360° preview"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "3D"
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "3D / 360° rotation"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "3D emojis are pictures: sharp up to about 4 cm. For larger prints, choose the flat style."
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "3D model"
+msgstr ""
+
+#: includes/Admin/AiSettingsPage.php
+msgid "3D model from product photos (merchant)"
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "3D model generated and assigned to this product. Update the product to keep your other changes."
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "3D preview"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "3D preview is not available on this device. You can still design and order in 2D."
+msgstr ""
+
+#: includes/Designs/DesignDocument.php
+msgid "A 3D emoji is enlarged beyond its resolution (%1$d DPI, %2$d recommended): choose the flat style for large prints."
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "A 3D emoji is enlarged beyond its resolution (%s DPI, %s recommended): choose the flat style for large prints."
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "A cute fox astronaut floating among stars"
+msgstr ""
+
+#: includes/Fonts/Fonts.php
+msgid "A font file could not be downloaded. Please try again."
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "A ready-made GLB file, or one generated by AI from your photos (Meshy or Stability, optional)."
+msgstr ""
+
+#: includes/Designs/DesignDocument.php
+msgid "A text element is empty."
+msgstr ""
+
+#: includes/Admin/AdminMenu.php includes/Frontend/StudioStrings.php
+msgid "AI"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "AI at work…"
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "AI at work… this can take a few minutes for 3D. You can keep editing."
+msgstr ""
+
+#: includes/Admin/AiSettingsPage.php
+msgid "AI features are optional and use your own accounts with the providers below: you pay them directly. Customer images are sent to a provider only when the customer clicks an AI button. The studio, cart and orders keep working if a provider is down."
+msgstr ""
+
+#: includes/AI/AiService.php
+msgid "AI features are temporarily unavailable. Please try again later."
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "AI image generation is not enabled in this shop."
+msgstr ""
+
+#: includes/Admin/AiSettingsPage.php
+msgid "API keys"
+msgstr ""
+
+#: includes/Admin/AdminMenu.php
+msgid "Accent colour"
+msgstr ""
+
+#: includes/Admin/AdminMenu.php
+msgid "Activate"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Activities"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Add"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Add QR code"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Add a heading"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Add a subheading"
+msgstr ""
+
+#: includes/Admin/TechniquesPage.php
+msgid "Add a technique"
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "Add a view"
+msgstr ""
+
+#: includes/Designs/DesignDocument.php includes/Frontend/StudioStrings.php
+msgid "Add at least one visible element to your design."
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Add body text"
+msgstr ""
+
+#: includes/AI/AiRest.php includes/AI/AiService.php
+msgid "Add product photos to the views first."
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Add to cart"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Add to cart anyway"
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "Added once to the product price when the design is not empty. Each print area can add its own fee."
+msgstr ""
+
+#: includes/Admin/AdminMenu.php
+msgid "Added to cart (not ordered)"
+msgstr ""
+
+#: includes/Admin/AiSettingsPage.php
+msgid "Added to every generation prompt"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Adding to cart"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Align centre"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Align left"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Align right"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Align to print area"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "All"
+msgstr ""
+
+#: includes/Admin/DesignsListTable.php
+msgid "All (excl. archived)"
+msgstr ""
+
+#: includes/Products/ProductConfig.php
+msgid "All around"
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "All around (mug, bottle)"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "All categories"
+msgstr ""
+
+#: includes/Admin/DesignDetail.php
+msgid "All designs"
+msgstr ""
+
+#: includes/Admin/AiSettingsPage.php
+msgid "Allow guests"
+msgstr ""
+
+#: includes/Admin/AdminMenu.php
+msgid "Allow visitors without an account to create designs"
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "Also create the opposite side by symmetry"
+msgstr ""
+
+#: includes/Designs/DesignDocument.php includes/Frontend/StudioStrings.php
+msgid "An image in your design is no longer available. Please upload it again."
+msgstr ""
+
+#: includes/Designs/DesignService.php
+msgid "An image in your design is not available."
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Animals"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Animals & nature"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Anime"
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "Apply to the views"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Arc"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Arch"
+msgstr ""
+
+#: includes/Admin/DesignDetail.php
+msgid "Archive"
+msgstr ""
+
+#: includes/Admin/DesignsListTable.php
+msgid "Archived"
+msgstr ""
+
+#: includes/Admin/DesignDetail.php
+msgid "Area"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Arrange"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Arrow"
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "Attribute slug that holds the garment colour, e.g. pa_color."
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "Automatic"
+msgstr ""
+
+#: includes/Admin/Diagnostics.php
+msgid "Available"
+msgstr ""
+
+#: includes/Admin/ProductSettings.php includes/Frontend/StudioStrings.php includes/Products/ProductConfig.php
+msgid "Back"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Background"
+msgstr ""
+
+#: includes/Admin/AiSettingsPage.php
+msgid "Background removal (customers)"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Badges & arcs"
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "Base customization fee (%s)"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Birthday"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Black & white"
+msgstr ""
+
+#: includes/Admin/AdminMenu.php
+msgid "Block the add to cart when an image is below the minimum DPI (otherwise a warning is shown)"
+msgstr ""
+
+#: includes/Admin/AiSettingsPage.php
+msgid "Blocked words"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Bold"
+msgstr ""
+
+#: includes/Fonts/Fonts.php
+msgid "Bold (optional)"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Bottom"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Brightness"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Bring forward"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Business"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Business & team"
+msgstr ""
+
+#: includes/Admin/AiSettingsPage.php
+msgid "Calls"
+msgstr ""
+
+#: includes/Admin/OrderAdmin.php
+msgid "Cancelled"
+msgstr ""
+
+#: includes/Products/ProductConfig.php
+msgid "Cap"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Category"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Centre"
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "Change the key"
+msgstr ""
+
+#: includes/Admin/AdminMenu.php
+msgid "Check"
+msgstr ""
+
+#: includes/Admin/AdminMenu.php
+msgid "Check now"
+msgstr ""
+
+#: includes/Admin/AdminMenu.php
+msgid "Check print files and build the production manifest when an order is paid"
+msgstr ""
+
+#: includes/Admin/ViewSheetController.php
+msgid "Choose an image from the media library."
+msgstr ""
+
+#: includes/AI/AiService.php
+msgid "Choose and configure an AI provider for this operation in PODStudio → Settings → AI."
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "Choose or upload a GLB 3D file"
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "Choose photo…"
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "Choose the mockup sheet"
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "Choose the photos of the 360° sequence"
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "Choose the photos…"
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "Choose the product photo for this view"
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "Choose what customers turn around in the studio. AI is optional: without a key, upload a ready-made 3D file or a 360° photo sequence."
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Choose…"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Circle"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Click a style to apply it to the selected text."
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Close"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Close the studio? Your design is saved and will be here when you come back."
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Colour"
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "Colour attribute"
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "Colour swatches"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Colours"
+msgstr ""
+
+#: includes/Admin/TechniquesPage.php
+msgid "Colours counted for a photo"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Colours on screen may differ slightly from the printed product."
+msgstr ""
+
+#: includes/Admin/Diagnostics.php
+msgid "Compiled assets found"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Contrast"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Copy style"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Corner radius"
+msgstr ""
+
+#: includes/Admin/Downloads.php
+msgid "Could not create the archive."
+msgstr ""
+
+#: includes/Admin/Diagnostics.php
+msgid "Could not test over HTTP (loopback request failed). Verify that the folder is not publicly readable."
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Creating preview"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Crop"
+msgstr ""
+
+#: includes/Admin/AdminMenu.php
+msgid "Current authorization valid until"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Curvature"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Curve"
+msgstr ""
+
+#: includes/Woo/CartIntegration.php includes/Woo/OrderIntegration.php
+msgid "Custom design"
+msgstr ""
+
+#: includes/Admin/DesignsListTable.php
+msgid "Customer"
+msgstr ""
+
+#: includes/Designs/DesignService.php includes/Rest/RestRoutes.php
+msgid "Customization is not available for this product."
+msgstr ""
+
+#: includes/Admin/DesignDetail.php
+msgid "Customization price"
+msgstr ""
+
+#: includes/Frontend/StudioLoader.php
+msgid "Customize"
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "Cut out (AI)"
+msgstr ""
+
+#: includes/Pricing/Techniques.php
+msgid "Cut vinyl in solid colours: sharp text and numbers (sports kits)."
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "Cutting out the views… (up to a minute for very large images)"
+msgstr ""
+
+#: includes/Pricing/Techniques.php
+msgid "DTF transfer"
+msgstr ""
+
+#: includes/Admin/AdminMenu.php
+msgid "Dark"
+msgstr ""
+
+#: includes/Admin/AdminMenu.php
+msgid "Dashboard"
+msgstr ""
+
+#: includes/Admin/AdminMenu.php
+msgid "Deactivate on this site"
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "Decoration techniques"
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "Default colour"
+msgstr ""
+
+#: includes/Admin/AdminMenu.php
+msgid "Default print DPI"
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "Default technique"
+msgstr ""
+
+#: includes/Admin/AiSettingsPage.php includes/Admin/DesignDetail.php includes/Fonts/Fonts.php includes/Frontend/StudioStrings.php
+msgid "Delete"
+msgstr ""
+
+#: includes/Admin/DesignDetail.php
+msgid "Delete this design and its files permanently?"
+msgstr ""
+
+#: includes/Admin/TechniquesPage.php
+msgid "Delete this technique when saving"
+msgstr ""
+
+#: includes/AI/AiService.php
+msgid "Describe the image in 3 to 500 characters."
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Describe your image"
+msgstr ""
+
+#: includes/Admin/TechniquesPage.php
+msgid "Description shown to customers"
+msgstr ""
+
+#: includes/Admin/DesignsListTable.php includes/Frontend/StudioStrings.php
+msgid "Design"
+msgstr ""
+
+#: includes/Admin/DesignDetail.php includes/Admin/OrderAdmin.php
+msgid "Design #%s"
+msgstr ""
+
+#: includes/Admin/DesignDetail.php
+msgid "Design not found"
+msgstr ""
+
+#: includes/Admin/AdminMenu.php includes/Designs/DesignService.php includes/Templates/Templates.php
+msgid "Design not found."
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Design too large"
+msgstr ""
+
+#: includes/Admin/AdminMenu.php
+msgid "Designs"
+msgstr ""
+
+#: includes/Admin/AdminMenu.php
+msgid "Designs in progress"
+msgstr ""
+
+#: includes/Admin/AdminMenu.php
+msgid "Designs linked to an order cannot be deleted from here."
+msgstr ""
+
+#: includes/Admin/AdminMenu.php
+msgid "Details"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Development mode (unlicensed, local only)"
+msgstr ""
+
+#: includes/License/LicenseManager.php
+msgid "Development mode: the studio is enabled without a licence on this local site only."
+msgstr ""
+
+#: includes/Admin/AdminMenu.php
+msgid "Diagnostics"
+msgstr ""
+
+#: includes/Admin/Diagnostics.php
+msgid "Direct HTTP access is denied"
+msgstr ""
+
+#: includes/Pricing/Techniques.php
+msgid "Direct to garment (DTG)"
+msgstr ""
+
+#: includes/Admin/AiSettingsPage.php includes/Admin/TechniquesPage.php
+msgid "Disabled"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Discard"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Distribute horizontally"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Distribute vertically"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Double outline"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Double-click to edit"
+msgstr ""
+
+#: includes/Admin/DesignDetail.php
+msgid "Download PNG"
+msgstr ""
+
+#: includes/Admin/OrderAdmin.php
+msgid "Download print files (ZIP)"
+msgstr ""
+
+#: includes/Admin/DesignsListTable.php
+msgid "Drafts"
+msgstr ""
+
+#: includes/Admin/AdminMenu.php
+msgid "Drafts, abandoned cart designs and unused uploads are deleted after this delay. Ordered designs are kept."
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Drag an element to move it directly on the product."
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Drag to turn around the product"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Draw"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Draw freely on the product with the mouse or your finger. Press Esc to stop."
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Drawing"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Drop your image here"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Duotone"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Duplicate"
+msgstr ""
+
+#: includes/Admin/TechniquesPage.php
+msgid "E.g. embroidery digitising. Shared across the quantity ordered."
+msgstr ""
+
+#: includes/Admin/TechniquesPage.php
+msgid "E.g. one screen per colour in screen printing."
+msgstr ""
+
+#: includes/Templates/Templates.php
+msgid "Edit template"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Edited elsewhere"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Effect"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Effect angle"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Effect colour"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Effect size"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Elements"
+msgstr ""
+
+#: includes/Pricing/Techniques.php
+msgid "Embroidered or woven badge sewn onto the garment."
+msgstr ""
+
+#: includes/Pricing/Techniques.php
+msgid "Embroidery"
+msgstr ""
+
+#: includes/Emoji/EmojiLibrary.php
+msgid "Emoji library removed."
+msgstr ""
+
+#: includes/Emoji/EmojiLibrary.php includes/Frontend/StudioStrings.php
+msgid "Emojis"
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "Enable customization"
+msgstr ""
+
+#: includes/Admin/TechniquesPage.php
+msgid "Enabled"
+msgstr ""
+
+#: includes/Pricing/Techniques.php
+msgid "Engraved into wood, metal or leather. One tone."
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Enhance ×4"
+msgstr ""
+
+#: includes/Fonts/Fonts.php
+msgid "Enter a family name (letters, digits, spaces) and confirm the licence."
+msgstr ""
+
+#: includes/AI/AiRest.php
+msgid "Enter the API key first."
+msgstr ""
+
+#: includes/Admin/AiSettingsPage.php
+msgid "Estimated cost"
+msgstr ""
+
+#: includes/Admin/AiSettingsPage.php
+msgid "Estimated cost per call (USD)"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Every angle is a real photo of the product. Designs wrap around the body like printed fabric."
+msgstr ""
+
+#: includes/Templates/Templates.php
+msgid "Export all"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Family"
+msgstr ""
+
+#: includes/Fonts/Fonts.php
+msgid "Family name"
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "Fee"
+msgstr ""
+
+#: includes/Admin/Downloads.php includes/Rest/RestRoutes.php
+msgid "File not found."
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "File present"
+msgstr ""
+
+#: includes/Admin/Diagnostics.php
+msgid "Files in private storage are PUBLICLY readable (e.g. nginx ignores .htaccess). Deny the folder in the server config or set PODSTUDIO_STORAGE_DIR outside the web root."
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Fill"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Filled"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Filter"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Fit"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Fit to area"
+msgstr ""
+
+#: includes/Admin/TechniquesPage.php
+msgid "Fixed price per print area"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Flags"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Flat"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Flat emojis are vector drawings: sharp at any size."
+msgstr ""
+
+#: includes/Pricing/Techniques.php
+msgid "Flex / vinyl"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Flip horizontally"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Flip vertically"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Font"
+msgstr ""
+
+#: includes/Fonts/Fonts.php
+msgid "Font deleted. Existing designs that use it keep rendering with a fallback."
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Font size"
+msgstr ""
+
+#: includes/Fonts/Fonts.php includes/Frontend/StudioStrings.php
+msgid "Fonts"
+msgstr ""
+
+#: includes/Fonts/Fonts.php
+msgid "Fonts offered to customers in the studio, in addition to the 8 bundled ones. Imported fonts are stored on your site: customers' browsers never contact Google."
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Food"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Food & drink"
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "For a 100% real rotation: 24 to 72 photos taken all around the product at equal steps (turntable or tripod), the first one from the front, then turning so that the wearer’s left side comes next. Every angle shown is then a real photo; designs are laid on each one. Sorted by file name."
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "For each view, choose a real photo of the product (front, back, side…) and drag the frame onto the printable part. \"Whole product\" lets customers design over the entire surface. Physical sizes must match what your print provider accepts."
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "From %s"
+msgstr ""
+
+#: includes/Admin/ProductSettings.php includes/Frontend/StudioStrings.php includes/Products/ProductConfig.php
+msgid "Front"
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "Front photo only (Stable Fast 3D). Under a minute."
+msgstr ""
+
+#: includes/Admin/DesignDetail.php
+msgid "Full ID"
+msgstr ""
+
+#: includes/Pricing/Techniques.php
+msgid "Full colour, photos and gradients, on any fabric. Soft, durable finish."
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Fun"
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "GLB mesh"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Gaming"
+msgstr ""
+
+#: includes/Admin/AdminMenu.php
+msgid "General"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Generate"
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "Generate the 3D model from the view photos"
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "Generate with AI"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Generating print file: %s"
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "Get a key"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Glow"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Go back"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Good"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Gradient"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Gradient angle"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Gradient to"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Gradients"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Gradients and glows not possible"
+msgstr ""
+
+#: includes/Admin/TechniquesPage.php
+msgid "Gradients and glows possible"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Grid"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Group"
+msgstr ""
+
+#: includes/Admin/DesignsListTable.php
+msgid "Guest"
+msgstr ""
+
+#: includes/Admin/AdminMenu.php
+msgid "Guest designs"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Heart"
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "Height (mm)"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Hexagon"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Hide"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Highlights colour"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Holidays"
+msgstr ""
+
+#: includes/Products/ProductConfig.php
+msgid "Hoodie / sweatshirt"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Humour"
+msgstr ""
+
+#: includes/Fonts/Fonts.php
+msgid "I hold a licence that allows embedding this font on my website and using it on products I sell."
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "ID"
+msgstr ""
+
+#: includes/Admin/TechniquesPage.php
+msgid "Icon"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Icons"
+msgstr ""
+
+#: includes/Admin/TechniquesPage.php
+msgid "Identifier"
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "Ignore"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Illustration"
+msgstr ""
+
+#: includes/Admin/AiSettingsPage.php
+msgid "Image enhancement ×4 (customers)"
+msgstr ""
+
+#: includes/Admin/AiSettingsPage.php
+msgid "Image generation from text (customers)"
+msgstr ""
+
+#: includes/AI/AiService.php
+msgid "Image not found."
+msgstr ""
+
+#: includes/Admin/Diagnostics.php
+msgid "Image processing"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Images"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Images are generated by an external AI service. Avoid brands and characters you do not own."
+msgstr ""
+
+#: includes/Fonts/Fonts.php includes/Templates/Templates.php
+msgid "Import"
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "Import a mockup sheet (automatic split)"
+msgstr ""
+
+#: includes/Fonts/Fonts.php
+msgid "Import from Google Fonts"
+msgstr ""
+
+#: includes/Templates/Templates.php
+msgid "Imported template"
+msgstr ""
+
+#: includes/Admin/DesignsListTable.php
+msgid "In cart"
+msgstr ""
+
+#: includes/Admin/AiSettingsPage.php
+msgid "Indicative values used for the usage estimate below. Provider prices change: check their current price lists and adjust."
+msgstr ""
+
+#: includes/Pricing/Techniques.php
+msgid "Ink inside the fibres, no feel at all. White or light polyester only."
+msgstr ""
+
+#: includes/Pricing/Techniques.php
+msgid "Ink printed straight into the cotton: very soft, ideal for photos."
+msgstr ""
+
+#: includes/Emoji/EmojiLibrary.php
+msgid "Install the emoji library"
+msgstr ""
+
+#: includes/Fonts/Fonts.php
+msgid "Invalid font family name."
+msgstr ""
+
+#: includes/Rest/RestRoutes.php
+msgid "Invalid request."
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "It was modified in another tab or on another device. Which version do you want to keep?"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Italic"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Keep it at least 20 mm wide and dark on light for reliable scanning."
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Keep my version"
+msgstr ""
+
+#: includes/Admin/AdminMenu.php
+msgid "Keep unordered designs for (days)"
+msgstr ""
+
+#: includes/Admin/AdminMenu.php
+msgid "Key"
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "Key saved"
+msgstr ""
+
+#: includes/Admin/AiSettingsPage.php
+msgid "Keys are stored server-side and never shown again. For better security define them in wp-config.php instead (constant names below); constants take precedence."
+msgstr ""
+
+#: includes/Pricing/Techniques.php
+msgid "Laser engraving"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Layer name"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Layers"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Left"
+msgstr ""
+
+#: includes/Admin/ProductSettings.php includes/Products/ProductConfig.php
+msgid "Left side"
+msgstr ""
+
+#: includes/Admin/ProductSettings.php includes/Products/ProductConfig.php
+msgid "Left sleeve"
+msgstr ""
+
+#: includes/Admin/Diagnostics.php
+msgid "Legacy (posts)"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Letter spacing"
+msgstr ""
+
+#: includes/Admin/AdminMenu.php includes/Admin/Diagnostics.php
+msgid "Licence"
+msgstr ""
+
+#: includes/License/LicenseManager.php
+msgid "Licence active."
+msgstr ""
+
+#: includes/Admin/Diagnostics.php
+msgid "Licence server"
+msgstr ""
+
+#: includes/Admin/AdminMenu.php
+msgid "Light"
+msgstr ""
+
+#: includes/Admin/AiSettingsPage.php
+msgid "Limits"
+msgstr ""
+
+#: includes/Admin/AdminMenu.php
+msgid "Limits & storage"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Line"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Line height"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Link or text"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Load the other version"
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "Load the views for this type"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Loading the studio…"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Lock"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Logo"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Long shadow"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Love"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Low"
+msgstr ""
+
+#: includes/Admin/AdminMenu.php
+msgid "Low resolution"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Luxury"
+msgstr ""
+
+#: includes/Admin/AdminMenu.php
+msgid "Manage licence"
+msgstr ""
+
+#: includes/Admin/AdminMenu.php
+msgid "Manual export (ZIP of print files + manifest) is available on each order. Automatic provider connectors are not part of this version."
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Max %s colours"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Max %s × %s mm"
+msgstr ""
+
+#: includes/Admin/AdminMenu.php
+msgid "Max image size (megapixels)"
+msgstr ""
+
+#: includes/Admin/Diagnostics.php
+msgid "Max upload size"
+msgstr ""
+
+#: includes/Admin/AdminMenu.php
+msgid "Max upload size (MB)"
+msgstr ""
+
+#: includes/Admin/TechniquesPage.php
+msgid "Maximum colours (0 = no limit)"
+msgstr ""
+
+#: includes/Admin/TechniquesPage.php
+msgid "Maximum height, mm (0 = no limit)"
+msgstr ""
+
+#: includes/Admin/TechniquesPage.php
+msgid "Maximum width, mm (0 = no limit)"
+msgstr ""
+
+#: includes/Admin/TechniquesPage.php
+msgid "Measured on the box around everything printed in the area."
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "Min. DPI"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Minimal"
+msgstr ""
+
+#: includes/Admin/TechniquesPage.php
+msgid "Minimum per print area"
+msgstr ""
+
+#: includes/Admin/DesignDetail.php
+msgid "Missing"
+msgstr ""
+
+#: includes/Production/ProductionQueue.php
+msgid "Missing print file for \"%s\"."
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "More tools"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Motivation"
+msgstr ""
+
+#: includes/Products/ProductConfig.php
+msgid "Mug"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Music"
+msgstr ""
+
+#: includes/Admin/ProductSettings.php includes/Admin/TechniquesPage.php
+msgid "Name"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Nature"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Negative"
+msgstr ""
+
+#: includes/Admin/Diagnostics.php
+msgid "Neither GD nor Imagick is available"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Neon"
+msgstr ""
+
+#: includes/Admin/AdminMenu.php
+msgid "New designs"
+msgstr ""
+
+#: includes/Admin/TechniquesPage.php
+msgid "New technique"
+msgstr ""
+
+#: includes/Templates/Templates.php
+msgid "New template"
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "No 3D file"
+msgstr ""
+
+#: includes/Admin/AiSettingsPage.php
+msgid "No AI calls yet."
+msgstr ""
+
+#: includes/Admin/AdminMenu.php
+msgid "No activity recorded yet."
+msgstr ""
+
+#: includes/Fonts/Fonts.php
+msgid "No custom fonts yet."
+msgstr ""
+
+#: includes/Admin/DesignsListTable.php
+msgid "No designs yet."
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "No elements in this print area yet."
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "No emoji found."
+msgstr ""
+
+#: includes/Storage/FileStore.php
+msgid "No file was received."
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "No file yet"
+msgstr ""
+
+#: includes/Admin/DesignDetail.php
+msgid "No issues detected."
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "No key"
+msgstr ""
+
+#: includes/License/LicenseManager.php
+msgid "No licence is activated on this site."
+msgstr ""
+
+#: includes/Admin/AdminMenu.php
+msgid "No licence server is configured (PODSTUDIO_LICENSE_SERVER, HTTPS required)."
+msgstr ""
+
+#: includes/License/LicenseManager.php
+msgid "No licence server is configured."
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "No photo yet"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "No photos"
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "No photos yet"
+msgstr ""
+
+#: includes/Admin/DesignDetail.php
+msgid "No preview (preview images are generated when the design is added to the cart)."
+msgstr ""
+
+#: includes/Products/ViewSheet.php
+msgid "No product was found on this image. Use a sheet with a plain or checkerboard background."
+msgstr ""
+
+#: includes/Admin/AdminMenu.php
+msgid "No production errors."
+msgstr ""
+
+#: includes/Fonts/Fonts.php includes/Templates/Templates.php
+msgid "No valid file was received."
+msgstr ""
+
+#: includes/Rest/RestRoutes.php
+msgid "No valid file was received. It may be larger than the server allows."
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "None"
+msgstr ""
+
+#: includes/Admin/Diagnostics.php
+msgid "Not active"
+msgstr ""
+
+#: includes/Admin/Diagnostics.php
+msgid "Not configured"
+msgstr ""
+
+#: includes/AI/AiRest.php
+msgid "Not found."
+msgstr ""
+
+#: includes/Admin/OrderAdmin.php
+msgid "Not prepared yet"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Not saved — retrying"
+msgstr ""
+
+#: includes/Admin/AiSettingsPage.php
+msgid "Not set"
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "Not shown in 3D"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Objects"
+msgstr ""
+
+#: includes/Templates/Templates.php
+msgid "Objects (JSON, 100 × 100 mm box)"
+msgstr ""
+
+#: includes/Emoji/EmojiLibrary.php
+msgid "Offers customers the Fluent Emoji collection by Microsoft: about 1,600 emojis in 3D (shaded, colourful pictures) and in flat vector style (sharp at any print size). Published under the MIT licence, which allows use on products you sell."
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Offline — changes kept on this device"
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "One image showing several views of the product (front, back, side) on a plain or checkerboard background: each view is cut out automatically and can be assigned below."
+msgstr ""
+
+#: includes/Admin/AiSettingsPage.php
+msgid "One per line or comma-separated (brands, offensive terms…)"
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "One per line: attribute value = hex colour. Used to tint the 3D model."
+msgstr ""
+
+#: includes/Admin/TechniquesPage.php
+msgid "One per line: from N units = % off."
+msgstr ""
+
+#: includes/Admin/TechniquesPage.php
+msgid "One per line: up to N cm² = price."
+msgstr ""
+
+#: includes/Admin/TechniquesPage.php
+msgid "One-off costs per order"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php includes/Storage/FileStore.php
+msgid "Only PNG, JPEG and WebP images are accepted."
+msgstr ""
+
+#: includes/Fonts/Fonts.php
+msgid "Only WOFF2, WOFF, TTF and OTF files up to 10 MB are accepted."
+msgstr ""
+
+#: includes/Admin/ViewSheetController.php
+msgid "Only cut-out PNG views can be mirrored."
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Opacity"
+msgstr ""
+
+#: includes/Admin/AiSettingsPage.php
+msgid "Operation"
+msgstr ""
+
+#: includes/AI/Providers/MeshyProvider.php includes/AI/Providers/MockProvider.php includes/AI/Providers/OpenAIProvider.php includes/AI/Providers/RemoveBgProvider.php includes/AI/Providers/StabilityProvider.php
+msgid "Operation not supported by this provider."
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Options"
+msgstr ""
+
+#: includes/Admin/DesignDetail.php includes/Admin/DesignsListTable.php
+msgid "Order"
+msgstr ""
+
+#: includes/Admin/AdminMenu.php
+msgid "Order #%s"
+msgstr ""
+
+#: includes/Admin/Diagnostics.php
+msgid "Order ZIP export unavailable; files can still be downloaded one by one"
+msgstr ""
+
+#: includes/Admin/Downloads.php
+msgid "Order not found."
+msgstr ""
+
+#: includes/Admin/Diagnostics.php
+msgid "Order storage"
+msgstr ""
+
+#: includes/Admin/DesignsListTable.php
+msgid "Ordered"
+msgstr ""
+
+#: includes/Admin/AdminMenu.php
+msgid "Ordered designs"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Original"
+msgstr ""
+
+#: includes/Products/ProductConfig.php
+msgid "Other product"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Outline"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Outline width"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Outlines"
+msgstr ""
+
+#: includes/Admin/Diagnostics.php
+msgid "Outside the uploads directory (PODSTUDIO_STORAGE_DIR)"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "PNG, JPEG or WebP, up to %s MB. Use high-resolution images for sharp prints."
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "PODStudio"
+msgstr ""
+
+#: includes/Plugin.php
+msgid "PODStudio 3D requires WooCommerce to be installed and active."
+msgstr ""
+
+#: includes/Admin/AdminMenu.php
+msgid "PODStudio settings"
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "PODStudio → Settings → Techniques & prices"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Party"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Paste style"
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "Paste the API key"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "People"
+msgstr ""
+
+#: includes/Admin/AiSettingsPage.php
+msgid "Per guest, per day"
+msgstr ""
+
+#: includes/Admin/AiSettingsPage.php
+msgid "Per logged-in customer, per day"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php includes/Woo/CartIntegration.php
+msgid "Personalisation"
+msgstr ""
+
+#: includes/Products/ProductConfig.php
+msgid "Phone case"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Photo"
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "Photo cut out and assigned to this view."
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Photos not possible"
+msgstr ""
+
+#: includes/Admin/TechniquesPage.php
+msgid "Photos possible"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Phrases"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Pick a colour from the screen"
+msgstr ""
+
+#: includes/Admin/DesignDetail.php
+msgid "Pixels"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Please choose your options (size, colour…) first."
+msgstr ""
+
+#: includes/Designs/DesignService.php
+msgid "Please choose your product options (size, colour…)."
+msgstr ""
+
+#: includes/Designs/DesignService.php
+msgid "Please fix the issues in your design first."
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Please fix these issues first:"
+msgstr ""
+
+#: includes/Rest/RestRoutes.php
+msgid "Please log in to create a design."
+msgstr ""
+
+#: includes/Rest/RestRoutes.php
+msgid "Please log in to upload images."
+msgstr ""
+
+#: includes/AI/AiService.php
+msgid "Please log in to use AI features."
+msgstr ""
+
+#: includes/Woo/CartIntegration.php
+msgid "Please personalise this product before adding it to your cart."
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Please review before ordering:"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Points"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Position"
+msgstr ""
+
+#: includes/Products/ProductConfig.php
+msgid "Poster / canvas"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Preparing your design"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Preview for illustration. Exact placement can vary slightly in production."
+msgstr ""
+
+#: includes/Admin/TechniquesPage.php includes/Frontend/StudioStrings.php
+msgid "Price"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Price details"
+msgstr ""
+
+#: includes/Admin/TechniquesPage.php
+msgid "Price per 1,000 stitches"
+msgstr ""
+
+#: includes/Admin/TechniquesPage.php
+msgid "Price per cm² of design"
+msgstr ""
+
+#: includes/Admin/TechniquesPage.php
+msgid "Price per colour"
+msgstr ""
+
+#: includes/Admin/TechniquesPage.php
+msgid "Price per graphic (shape, icon, QR, drawing)"
+msgstr ""
+
+#: includes/Admin/TechniquesPage.php
+msgid "Price per image"
+msgstr ""
+
+#: includes/Admin/TechniquesPage.php
+msgid "Price per text"
+msgstr ""
+
+#: includes/Products/ProductConfig.php
+msgid "Print"
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "Print DPI"
+msgstr ""
+
+#: includes/Admin/DesignsListTable.php includes/Frontend/StudioStrings.php
+msgid "Print areas"
+msgstr ""
+
+#: includes/Production/ProductionQueue.php
+msgid "Print file for \"%s\" is missing on disk or corrupted."
+msgstr ""
+
+#: includes/Admin/DesignDetail.php
+msgid "Print files"
+msgstr ""
+
+#: includes/Admin/DesignDetail.php
+msgid "Print files are generated when the customer adds the design to the cart."
+msgstr ""
+
+#: includes/Admin/OrderAdmin.php
+msgid "Print files ready"
+msgstr ""
+
+#: includes/Admin/AdminMenu.php
+msgid "Print providers"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Print resolution"
+msgstr ""
+
+#: includes/Pricing/Techniques.php
+msgid "Printed on hard objects (cases, mugs, signs), raised feel possible."
+msgstr ""
+
+#: includes/Admin/AdminMenu.php
+msgid "Printing"
+msgstr ""
+
+#: includes/Admin/Diagnostics.php
+msgid "Private storage protection"
+msgstr ""
+
+#: includes/Admin/Diagnostics.php
+msgid "Private storage writable"
+msgstr ""
+
+#: includes/Admin/DesignDetail.php includes/Admin/DesignsListTable.php includes/Frontend/StudioStrings.php
+msgid "Product"
+msgstr ""
+
+#: includes/Rest/RestRoutes.php
+msgid "Product customization is temporarily unavailable."
+msgstr ""
+
+#: includes/AI/AiRest.php
+msgid "Product not found."
+msgstr ""
+
+#: includes/Admin/AiSettingsPage.php
+msgid "Product photo cut-out (merchant)"
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "Product type"
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "Product views and print areas"
+msgstr ""
+
+#: includes/Admin/AdminMenu.php
+msgid "Production"
+msgstr ""
+
+#: includes/Admin/Diagnostics.php
+msgid "Production checks run synchronously"
+msgstr ""
+
+#: includes/Admin/OrderAdmin.php
+msgid "Production error"
+msgstr ""
+
+#: includes/Admin/AdminMenu.php
+msgid "Production errors"
+msgstr ""
+
+#: includes/Admin/TechniquesPage.php
+msgid "Production limits"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Properties"
+msgstr ""
+
+#: includes/Admin/AiSettingsPage.php
+msgid "Provider"
+msgstr ""
+
+#: includes/Admin/AiSettingsPage.php
+msgid "Providers"
+msgstr ""
+
+#: includes/Admin/AdminMenu.php
+msgid "Purchase code / licence key"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "QR code"
+msgstr ""
+
+#: includes/Admin/DesignDetail.php
+msgid "Quality checks"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Quantity"
+msgstr ""
+
+#: includes/Admin/TechniquesPage.php
+msgid "Quantity discounts"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Quotes"
+msgstr ""
+
+#: includes/Admin/AdminMenu.php
+msgid "Rate limits (per hour)"
+msgstr ""
+
+#: includes/Admin/OrderAdmin.php
+msgid "Re-check files"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Ready to print"
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "Real 360° sequence"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Realistic fabric rendering"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Realistic preview"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Rebuilt from the product photos: the angles between two photos are reconstructed. Designs wrap around the body like printed fabric."
+msgstr ""
+
+#: includes/Admin/AdminMenu.php
+msgid "Recent activity"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Recent colours"
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "Recommended"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Rectangle"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Redo"
+msgstr ""
+
+#: includes/Fonts/Fonts.php
+msgid "Regular"
+msgstr ""
+
+#: includes/Admin/ProductSettings.php includes/Emoji/EmojiLibrary.php
+msgid "Remove"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Remove background"
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "Remove this view"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Rename"
+msgstr ""
+
+#: includes/Storage/FileStore.php
+msgid "Rendered files must be PNG images."
+msgstr ""
+
+#: includes/Admin/TechniquesPage.php
+msgid "Replace all techniques with the default catalogue?"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Replace image"
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "Replace the current views with the ones for this product type? Photos already chosen are kept when the view exists."
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "Require a design"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Reset view"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Restore"
+msgstr ""
+
+#: includes/Admin/TechniquesPage.php
+msgid "Restore the default catalogue"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Restore unsaved changes?"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Retro"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Retro 3D"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Retry"
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "Reverse the order"
+msgstr ""
+
+#: includes/Admin/DesignDetail.php
+msgid "Revision"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Right"
+msgstr ""
+
+#: includes/Admin/ProductSettings.php includes/Products/ProductConfig.php
+msgid "Right side"
+msgstr ""
+
+#: includes/Admin/ProductSettings.php includes/Products/ProductConfig.php
+msgid "Right sleeve"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Rotate 360°"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Rotation"
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "Rotation rebuilt from the front, back and side photos below. Free and instant; angles between two photos are approximated."
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Round badge"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Rounded"
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "Save and test"
+msgstr ""
+
+#: includes/Admin/DesignDetail.php
+msgid "Save as template"
+msgstr ""
+
+#: includes/Admin/TechniquesPage.php
+msgid "Save techniques"
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "Save the API key of this provider first (field above)."
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Saved"
+msgstr ""
+
+#: includes/Admin/AiSettingsPage.php
+msgid "Saved — leave empty to keep"
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "Saving the key and testing the connection…"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Saving your design"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Saving…"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "School"
+msgstr ""
+
+#: includes/Pricing/Techniques.php
+msgid "Screen printing"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Script"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Search %s emojis (in English: heart, star, cat…)"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Search %s icons…"
+msgstr ""
+
+#: includes/Admin/AdminMenu.php
+msgid "Search by design ID"
+msgstr ""
+
+#: includes/Templates/Templates.php
+msgid "Search tags (comma-separated)"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Search templates…"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Select an element to edit it, or add text, images and shapes from the left."
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Send backward"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Sepia"
+msgstr ""
+
+#: includes/Admin/AdminMenu.php
+msgid "Settings"
+msgstr ""
+
+#: includes/Admin/TechniquesPage.php
+msgid "Setup per colour"
+msgstr ""
+
+#: includes/Admin/TechniquesPage.php
+msgid "Setup per print area"
+msgstr ""
+
+#: includes/Pricing/Techniques.php
+msgid "Sewn patch"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Shadow"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Shadows"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Shadows colour"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Shape"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Shapes"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Shop"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Show"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Show more"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Show more (%s)"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Show print areas"
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "Shows the \"Customize\" button and the 2D/3D studio on this product."
+msgstr ""
+
+#: includes/AI/Providers/MockProvider.php
+msgid "Simulation (local development only)"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Size"
+msgstr ""
+
+#: includes/Admin/TechniquesPage.php
+msgid "Size tiers (replace the price per cm²)"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Smileys"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Solid colours"
+msgstr ""
+
+#: includes/Pricing/Techniques.php
+msgid "Solid colours, very bright and long-lasting. One screen per colour: best for large runs."
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Something went wrong. Please try again."
+msgstr ""
+
+#: includes/Admin/DesignDetail.php
+msgid "Source document (JSON)"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Sport"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Sport & college"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Star"
+msgstr ""
+
+#: includes/Admin/AdminMenu.php includes/Admin/AiSettingsPage.php includes/Admin/DesignsListTable.php
+msgid "Status"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Sticker"
+msgstr ""
+
+#: includes/Admin/TechniquesPage.php
+msgid "Stitch density (stitches per mm²)"
+msgstr ""
+
+#: includes/Pricing/Techniques.php
+msgid "Stitched thread, premium look. Price by number of stitches, plus a one-off digitising fee."
+msgstr ""
+
+#: includes/Admin/TechniquesPage.php
+msgid "Stitches are estimated from the covered area and the density below."
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Straight"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Street & graffiti"
+msgstr ""
+
+#: includes/Admin/AdminMenu.php
+msgid "Studio"
+msgstr ""
+
+#: includes/Admin/Diagnostics.php
+msgid "Studio build"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Style"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Styles"
+msgstr ""
+
+#: includes/Pricing/Techniques.php
+msgid "Sublimation"
+msgstr ""
+
+#: includes/Admin/Diagnostics.php
+msgid "Supported"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Symbols"
+msgstr ""
+
+#: includes/Products/ProductConfig.php
+msgid "T-shirt"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Technique"
+msgstr ""
+
+#: includes/Admin/AdminMenu.php
+msgid "Techniques & prices"
+msgstr ""
+
+#: includes/Admin/TechniquesPage.php
+msgid "Techniques saved."
+msgstr ""
+
+#: includes/Templates/Templates.php
+msgid "Template"
+msgstr ""
+
+#: includes/Templates/Templates.php
+msgid "Template content"
+msgstr ""
+
+#: includes/Templates/Templates.php
+msgid "Template from design #%s"
+msgstr ""
+
+#: includes/Admin/DesignDetail.php
+msgid "Template name"
+msgstr ""
+
+#: includes/Templates/Templates.php
+msgid "Template packs"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php includes/Templates/Templates.php
+msgid "Templates"
+msgstr ""
+
+#: includes/Admin/AiSettingsPage.php
+msgid "Test connections"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Text"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Text styles"
+msgstr ""
+
+#: includes/AI/Providers/MeshyProvider.php
+msgid "The 3D generation failed at the AI provider. Try clearer photos on a plain background."
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "The 3D model could not be loaded. Showing the standard model instead."
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "The AI could not complete this. Please try again."
+msgstr ""
+
+#: includes/AI/Http.php
+msgid "The AI provider account has no credits left."
+msgstr ""
+
+#: includes/AI/AiService.php
+msgid "The AI provider did not return a valid 3D model."
+msgstr ""
+
+#: includes/AI/AiService.php
+msgid "The AI provider did not return a valid image."
+msgstr ""
+
+#: includes/AI/Providers/MeshyProvider.php
+msgid "The AI provider did not start the task."
+msgstr ""
+
+#: includes/AI/Http.php
+msgid "The AI provider is busy (rate limit). Please try again in a moment."
+msgstr ""
+
+#: includes/AI/AiService.php
+msgid "The AI provider is not configured."
+msgstr ""
+
+#: includes/AI/Http.php
+msgid "The AI provider refused this request (content policy or permissions)."
+msgstr ""
+
+#: includes/AI/Http.php
+msgid "The AI provider rejected the API key. Check it in PODStudio → Settings → AI."
+msgstr ""
+
+#: includes/AI/Http.php
+msgid "The AI provider returned an error. Please try again."
+msgstr ""
+
+#: includes/AI/Http.php
+msgid "The AI provider returned an invalid file address."
+msgstr ""
+
+#: includes/AI/Providers/OpenAIProvider.php
+msgid "The AI provider returned no image."
+msgstr ""
+
+#: includes/AI/AiService.php
+msgid "The AI provider took too long. Please try again."
+msgstr ""
+
+#: includes/AI/Http.php
+msgid "The AI result could not be downloaded."
+msgstr ""
+
+#: includes/AI/Http.php
+msgid "The AI service could not be reached. Please try again."
+msgstr ""
+
+#: includes/Emoji/EmojiLibrary.php
+msgid "The PHP Phar extension is required to unpack the library."
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "The best one available: 3D model, otherwise the 360° sequence, otherwise the view photos."
+msgstr ""
+
+#: includes/Designs/DesignService.php
+msgid "The cart is not available."
+msgstr ""
+
+#: includes/Admin/TechniquesPage.php
+msgid "The customer picks one of these techniques for each print area; the price is computed live in the studio and again by the server. Offer them per product in Product data → PODStudio. Products without any technique keep the simple area fees."
+msgstr ""
+
+#: includes/Designs/DesignService.php
+msgid "The design changed while it was being exported. Please try again."
+msgstr ""
+
+#: includes/Designs/DesignService.php
+msgid "The design could not be saved because it contains invalid data."
+msgstr ""
+
+#: includes/Admin/OrderAdmin.php
+msgid "The design linked to this line no longer exists."
+msgstr ""
+
+#: includes/Emoji/EmojiLibrary.php
+msgid "The downloaded emoji library failed its integrity check."
+msgstr ""
+
+#: includes/Emoji/EmojiLibrary.php
+msgid "The emoji library could not be downloaded. Please try again later."
+msgstr ""
+
+#: includes/Emoji/EmojiLibrary.php
+msgid "The emoji library has an unexpected format."
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "The emoji library is not installed yet (PODStudio → Emojis)."
+msgstr ""
+
+#: includes/Storage/FileStore.php
+msgid "The file could not be recorded."
+msgstr ""
+
+#: includes/Storage/FileStore.php
+msgid "The file is empty or too large."
+msgstr ""
+
+#: includes/Emoji/EmojiLibrary.php
+msgid "The files (about 25 MB) are downloaded once from the npm registry, checked against their published fingerprint and stored in your uploads folder."
+msgstr ""
+
+#: includes/Storage/FileStore.php
+msgid "The image file is invalid."
+msgstr ""
+
+#: includes/Storage/FileStore.php
+msgid "The image has too many pixels."
+msgstr ""
+
+#: includes/AI/Http.php
+msgid "The image is too large for the AI provider."
+msgstr ""
+
+#: includes/License/LicenseManager.php
+msgid "The licence authorization expired and could not be renewed. Check the connection to the licence server or re-activate."
+msgstr ""
+
+#: includes/License/LicenseManager.php
+msgid "The licence server could not be reached recently. The studio keeps working during the grace period."
+msgstr ""
+
+#: includes/License/LicenseManager.php
+msgid "The licence server could not be reached. Please try again later."
+msgstr ""
+
+#: includes/License/LicenseManager.php
+msgid "The licence server is temporarily unavailable."
+msgstr ""
+
+#: includes/License/LicenseManager.php
+msgid "The licence server refused the request."
+msgstr ""
+
+#: includes/License/LicenseManager.php
+msgid "The licence server response is incomplete."
+msgstr ""
+
+#: includes/License/LicenseManager.php
+msgid "The licence server returned an authorization that could not be verified."
+msgstr ""
+
+#: includes/Designs/DesignService.php
+msgid "The preview image is too large."
+msgstr ""
+
+#: includes/Designs/DesignService.php
+msgid "The print file does not match the print area dimensions."
+msgstr ""
+
+#: includes/Designs/DesignService.php
+msgid "The print file for \"%1$s\" was generated at %2$d DPI because of browser limits."
+msgstr ""
+
+#: includes/Designs/DesignService.php
+msgid "The print files are missing. Please try again."
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "The product can only be bought with a custom design."
+msgstr ""
+
+#: includes/Designs/DesignService.php
+msgid "The product could not be added to the cart."
+msgstr ""
+
+#: includes/Storage/FileStore.php
+msgid "The rendered file could not be saved."
+msgstr ""
+
+#: includes/Storage/FileStore.php
+msgid "The rendered file does not have the expected dimensions."
+msgstr ""
+
+#: includes/Admin/AdminMenu.php
+msgid "The server currently accepts up to %s per request."
+msgstr ""
+
+#: includes/License/LicenseManager.php
+msgid "The site address changed since activation (migration or clone). Please re-activate the licence for this site."
+msgstr ""
+
+#: includes/License/LicenseManager.php
+msgid "The stored licence authorization is invalid. Please re-activate."
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "The studio could not be loaded. Please refresh the page."
+msgstr ""
+
+#: includes/License/Updater.php
+msgid "The update package could not be verified. Please try again."
+msgstr ""
+
+#: includes/License/Updater.php
+msgid "The update package failed its integrity check and was not installed."
+msgstr ""
+
+#: includes/Admin/AdminMenu.php
+msgid "Theme"
+msgstr ""
+
+#: includes/AI/AiService.php
+msgid "This AI feature is not available."
+msgstr ""
+
+#: includes/AI/AiRest.php
+msgid "This API key does not look valid (8 to 300 characters, no spaces)."
+msgstr ""
+
+#: includes/License/LicenseManager.php
+msgid "This build of the plugin has no licence verification key. Please download the official package."
+msgstr ""
+
+#: includes/AI/AiService.php
+msgid "This description is not allowed. Please rephrase it."
+msgstr ""
+
+#: includes/Designs/DesignService.php
+msgid "This design can no longer be edited."
+msgstr ""
+
+#: includes/Designs/DesignService.php
+msgid "This design is too large."
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "This design was changed elsewhere"
+msgstr ""
+
+#: includes/Designs/DesignService.php
+msgid "This design was changed somewhere else (another tab or device)."
+msgstr ""
+
+#: includes/Fonts/Fonts.php
+msgid "This family was not found on Google Fonts."
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "This file is larger than %s MB."
+msgstr ""
+
+#: includes/Fonts/Fonts.php
+msgid "This file is not a valid font."
+msgstr ""
+
+#: includes/AI/AiService.php
+msgid "This image already has a high resolution."
+msgstr ""
+
+#: includes/Products/ViewSheet.php
+msgid "This image cannot be read."
+msgstr ""
+
+#: includes/Storage/FileStore.php
+msgid "This image could not be processed."
+msgstr ""
+
+#: includes/Storage/FileStore.php
+msgid "This image could not be saved."
+msgstr ""
+
+#: includes/License/LicenseManager.php
+msgid "This installation is no longer activated."
+msgstr ""
+
+#: includes/License/LicenseManager.php
+msgid "This licence has been revoked."
+msgstr ""
+
+#: includes/License/LicenseManager.php
+msgid "This licence is already active on another site. Deactivate it there first, or contact support for a transfer."
+msgstr ""
+
+#: includes/License/LicenseManager.php
+msgid "This licence key format is not valid."
+msgstr ""
+
+#: includes/License/LicenseManager.php
+msgid "This licence key is not valid."
+msgstr ""
+
+#: includes/AI/AiRest.php
+msgid "This photo is not used by the product views."
+msgstr ""
+
+#: includes/Designs/DesignDocument.php
+msgid "This print area is not available for this product."
+msgstr ""
+
+#: includes/Templates/Templates.php
+msgid "This print area only contains images, which cannot be used in templates."
+msgstr ""
+
+#: includes/Designs/DesignService.php
+msgid "This product is no longer available."
+msgstr ""
+
+#: includes/Designs/DesignService.php
+msgid "This product option is not available in the requested quantity."
+msgstr ""
+
+#: includes/AI/AiRest.php
+msgid "This provider cannot build 3D models."
+msgstr ""
+
+#: includes/License/LicenseManager.php
+msgid "This site looks like a copy of another activated site. Please re-activate the licence."
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "Tick what you produce for this product; the radio button marks the default. Prices and limits are set in %s. None ticked: only the area fees above apply."
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "Tint photos with the variant colour"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Too large for a sharp print: choose the flat style"
+msgstr ""
+
+#: includes/Rest/RestRoutes.php
+msgid "Too many requests. Please wait a moment and try again."
+msgstr ""
+
+#: includes/Admin/ProductSettings.php includes/Frontend/StudioStrings.php
+msgid "Top"
+msgstr ""
+
+#: includes/Admin/AiSettingsPage.php
+msgid "Total (estimate)"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Total for %s"
+msgstr ""
+
+#: includes/Products/ProductConfig.php
+msgid "Tote bag"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Transparent background (ready to print)"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Travel"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Travel & places"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Triangle"
+msgstr ""
+
+#: includes/Fonts/Fonts.php
+msgid "Type the exact family name as shown on fonts.google.com."
+msgstr ""
+
+#: includes/Pricing/Techniques.php
+msgid "UV printing"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Undo"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Ungroup"
+msgstr ""
+
+#: includes/AI/AiService.php
+msgid "Unknown AI operation."
+msgstr ""
+
+#: includes/Designs/DesignService.php
+msgid "Unknown file type."
+msgstr ""
+
+#: includes/Designs/DesignService.php
+msgid "Unknown print area."
+msgstr ""
+
+#: includes/Admin/AiSettingsPage.php
+msgid "Unknown provider."
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Unlock"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Unsaved changes"
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "Up to 4 view photos, textured model. A few minutes."
+msgstr ""
+
+#: includes/Emoji/EmojiLibrary.php
+msgid "Update the library"
+msgstr ""
+
+#: includes/Admin/DesignsListTable.php
+msgid "Updated"
+msgstr ""
+
+#: includes/Fonts/Fonts.php
+msgid "Upload"
+msgstr ""
+
+#: includes/Fonts/Fonts.php
+msgid "Upload a font file"
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "Upload a ready-made 3D file"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Upload an image"
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "Upload or choose a GLB…"
+msgstr ""
+
+#: includes/Fonts/Fonts.php
+msgid "Uploaded"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Uploading…"
+msgstr ""
+
+#: includes/Admin/AdminMenu.php
+msgid "Uploads"
+msgstr ""
+
+#: includes/Admin/AiSettingsPage.php
+msgid "Usage, last 30 days"
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "Use photos of a white or light product: they are recoloured for each colour variant."
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "Uses the photos of the views below (at least front and back; sides improve the result)."
+msgstr ""
+
+#: includes/Admin/Diagnostics.php
+msgid "Using WordPress sodium_compat (slower, still correct)"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Vector: sharp at any size"
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "View"
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "View photos"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Vintage"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Watercolour"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Wave"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "We found changes from your last session that were not saved to the server."
+msgstr ""
+
+#: includes/Admin/Diagnostics.php
+msgid "WebP uploads will be converted to PNG"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Wedding"
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "Whole product"
+msgstr ""
+
+#: includes/Admin/AiSettingsPage.php
+msgid "Whole shop, per day"
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "Width (mm)"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Y2K & chrome"
+msgstr ""
+
+#: includes/Admin/AdminMenu.php includes/Admin/AiSettingsPage.php includes/Admin/Downloads.php includes/Admin/TechniquesPage.php includes/Emoji/EmojiLibrary.php includes/Fonts/Fonts.php includes/Templates/Templates.php
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: includes/AI/AiService.php
+msgid "You have reached today's limit for AI features. Please try again tomorrow."
+msgstr ""
+
+#: includes/Woo/CartIntegration.php
+msgid "Your custom design"
+msgstr ""
+
+#: includes/Fonts/Fonts.php
+msgid "Your fonts"
+msgstr ""
+
+#: includes/Designs/DesignService.php
+msgid "Your latest changes are not saved yet. Please try again."
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "Your own account with the provider: you pay it directly. The key is stored on the server only and never shown again."
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Your text"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Your text, to preview every style"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Your uploads"
+msgstr ""
+
+#: includes/Admin/Downloads.php
+msgid "ZipArchive is not available on this server. Download the files individually from the design screen."
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Zoom in"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "Zoom out"
+msgstr ""
+
+#: includes/Admin/Diagnostics.php
+msgid "assets/build/.vite/manifest.json is missing: run \"npm run build\" in studio/"
+msgstr ""
+
+#: includes/Admin/AiSettingsPage.php
+msgid "defined in wp-config.php"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "empty"
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "glTF binary (.glb) of the real product, from your 3D artist, your supplier or a 3D scan app. Designs are projected onto it from each view direction. Meshes named \"podstudio_fabric*\" receive the variant colour; a mesh named \"podstudio_zone_<id>\" uses its own UVs instead of projection."
+msgstr ""
+
+#: includes/Admin/AdminMenu.php
+msgid "in %d orders"
+msgstr ""
+
+#: includes/Admin/Diagnostics.php
+msgid "large print files (e.g. A3 at 300 DPI) may exceed this limit; raise upload_max_filesize and post_max_size"
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "optional"
+msgstr ""
+
+#: includes/Production/ProductionQueue.php
+msgid "production files checked"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "setup %s"
+msgstr ""
+
+#: includes/Frontend/StudioStrings.php
+msgid "unit"
+msgstr ""
+
+#: includes/Admin/ProductSettings.php
+msgid "≈ $%s per model."
+msgstr ""
+

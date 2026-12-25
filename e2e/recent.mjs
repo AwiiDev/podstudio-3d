@@ -1,0 +1,20 @@
+import { chromium } from '@playwright/test';
+const browser = await chromium.launch();
+const page = await browser.newPage({ viewport: { width: 1440, height: 900 } });
+const errors = [];
+page.on('pageerror', (e) => errors.push(e.message));
+await page.goto('http://localhost/podstudio/product/t-shirt-personnalisable/');
+await page.locator('[data-podstudio-open]').click();
+await page.locator('.ps-topbar').waitFor();
+await page.waitForTimeout(1200);
+await page.locator('.ps-rail__btn', { hasText: 'Éléments' }).click();
+await page.locator('.ps-tab', { hasText: 'Formes' }).click();
+await page.locator('.ps-shape-tile', { hasText: 'Étoile' }).click();
+const hex = page.locator('.ps-color__hex').first();
+for (const c of ['#ff2b8a', '#06d6a0', '#ffcc00']) { await hex.fill(c); await page.waitForTimeout(100); }
+await page.locator('.ps-color .ps-icon-btn').first().click();
+await page.waitForTimeout(200);
+await page.locator('.ps-color-wrap').first().screenshot({ path: 'shots/canva-recent.png' });
+console.log('swatches:', await page.locator('.ps-color__recent .ps-swatch-btn').count(), 'eyedropper:', await page.locator('.ps-color__recent .ps-icon-btn').count(), 'errors:', errors.length);
+console.log(await page.locator('.ps-color').first().evaluate((el) => JSON.stringify({ w: el.clientWidth, sw: el.scrollWidth, kids: [...el.children].map((c) => c.className + ':' + Math.round(c.getBoundingClientRect().left - el.getBoundingClientRect().left) + '/' + Math.round(c.getBoundingClientRect().width)) })));
+await browser.close();

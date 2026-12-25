@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PODStudio 3D : démo du studio de personnalisation WooCommerce</title>
+    <meta name="description" content="Essayez PODStudio 3D : vos clients personnalisent t-shirts et mugs sur la vraie photo du produit, voient le rendu en 3D, et vous recevez le fichier d'impression 300 DPI. Extension WooCommerce par AwiiDev." />
+    <meta name="theme-color" content="#F3EEE4" />
+    <meta property="og:title" content="PODStudio 3D : démo interactive" />
+    <meta property="og:description" content="Studio de personnalisation 2D/3D pour WooCommerce, avec fichiers d'impression. Par AwiiDev." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://awiidev.github.io/podstudio-3d/" />
+    <meta property="og:image" content="https://awiidev.github.io/podstudio-3d/cover.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="canonical" href="https://awiidev.github.io/podstudio-3d/" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="demo.css" />
+</head>
+<body>
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <symbol id="mark" viewBox="36 103 330 231"><path d="M220.48,111L262.14,111L95.08,326L44.42,326L205.96,118.11Q211.48,111 220.48,111Z"/><path d="M271,111L311,111L311,326L271,326L218.64,289.2A20 20 0 0 1 241.64,256.47L271,277.11L271,176.19L160.12,318.89Q154.6,326 145.6,326L103.94,326Z"/><path d="M318,111H347A11 11 0 0 1 358,122V315A11 11 0 0 1 347,326H318Z"/></symbol>
+        <symbol id="i-wa" viewBox="0 0 24 24"><path style="fill:currentColor;stroke:none" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.23 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29z"/></symbol>
+        <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+        <symbol id="i-out" viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></symbol>
+        <symbol id="i-pen" viewBox="0 0 24 24"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.6 7.6"/><circle cx="11" cy="11" r="2"/></symbol>
+    </svg>
+
+    <header class="top">
+        <div class="wrap">
+            <a class="brand" href="https://awiidev.site" aria-label="AwiiDev"><svg><use href="#mark" /></svg>PODStudio 3D <small>par AwiiDev</small></a>
+            <span class="tag">Démo interactive</span>
+            <nav aria-label="Liens">
+                <a href="#fonctions">Fonctions</a>
+                <a href="https://github.com/AwiiDev/podstudio-3d" target="_blank" rel="noopener">Code source</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="wrap">
+        <section class="product" aria-label="Produit">
+            <div class="shot" id="shot"></div>
+            <form class="info" id="product-form" onsubmit="return false">
+                <h1 id="name">Produit</h1>
+                <p class="price" id="price"></p>
+                <div class="opts" id="opts"></div>
+                <input type="hidden" name="variation_id" id="variation" value="0" />
+                <button type="button" class="cta" data-podstudio-open><svg class="ic"><use href="#i-pen" /></svg>Personnaliser ce produit</button>
+                <p class="note"><b>Essayez librement :</b> texte, images, icônes, modèles, aperçu 3D, puis « Ajouter au panier ». Tout se passe dans votre navigateur, rien n'est envoyé.</p>
+                <p class="note">Sur votre boutique, le studio fonctionne aussi pour les t-shirts, polos et sweats, avec vos propres photos (devant, dos, manches) et une rotation 360°.</p>
+            </form>
+        </section>
+
+        <section class="section" id="fonctions">
+            <h2>Vos clients créent. Vous recevez le <mark>fichier</mark> d'impression.</h2>
+            <div class="features">
+                <article class="feature"><b>01</b><h3>Sur la vraie photo</h3><p>Le design épouse les plis, les ombres et la couleur du produit choisi, en direct.</p></article>
+                <article class="feature"><b>02</b><h3>Éditeur 2D complet</h3><p>Textes stylés, images, 5 879 icônes, QR codes, formes, calques et 27 modèles prêts.</p></article>
+                <article class="feature"><b>03</b><h3>Aperçu 3D</h3><p>Mug exact, rotation 360° du vêtement, ou votre propre modèle 3D (GLB).</p></article>
+                <article class="feature"><b>04</b><h3>Fichiers 300 DPI</h3><p>Un PNG transparent par zone, à la taille réelle, vérifié et rangé avec la commande.</p></article>
+                <article class="feature"><b>05</b><h3>Prix par technique</h3><p>DTF, DTG, broderie, sérigraphie, flex… au cm², par couleur ou par point, avec remises.</p></article>
+                <article class="feature"><b>06</b><h3>WooCommerce natif</h3><p>Panier, commandes, tableau de bord et licences. Le prix est toujours recalculé côté serveur.</p></article>
+            </div>
+        </section>
+
+        <section class="offer" id="contact">
+            <div>
+                <h2>Ce studio sur votre boutique&nbsp;?</h2>
+                <p>Installation, configuration de vos produits et de vos tarifs, photos et formation : AwiiDev s'occupe de tout, depuis Alger.</p>
+            </div>
+            <div class="links">
+                <a class="wa" data-wa href="https://wa.me/213660905135" target="_blank" rel="noopener"><svg class="ic"><use href="#i-wa" /></svg><span>WhatsApp<small>+213 6 60 90 51 35</small></span><svg class="ic"><use href="#i-out" /></svg></a>
+                <a href="https://awiidev.site" target="_blank" rel="noopener"><svg class="ic"><use href="#i-arrow" /></svg><span>awiidev.site<small>Nos autres réalisations</small></span><svg class="ic"><use href="#i-out" /></svg></a>
+                <a href="https://github.com/AwiiDev/podstudio-3d" target="_blank" rel="noopener"><svg class="ic"><use href="#i-arrow" /></svg><span>Code source<small>github.com/AwiiDev/podstudio-3d</small></span><svg class="ic"><use href="#i-out" /></svg></a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="foot">
+        <div class="wrap">
+            <span>PODStudio 3D · extension WooCommerce par AwiiDev, Alger</span>
+            <span>Démo : panier simulé, aucune commande réelle.</span>
+        </div>
+    </footer>
+
+    <script src="data/products.js"></script>
+    <script src="demo.js"></script>
+    <script src="page.js"></script>
+    <script type="module" src="studio/loader.js"></script>
+</body>
+</html>

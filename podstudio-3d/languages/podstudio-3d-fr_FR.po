@@ -1,0 +1,2379 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: fr_FR\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "\"%1$s\" may look blurry at this print size (%2$d DPI, %3$d recommended)."
+msgstr "« %1$s » risque d’être flou à cette taille d’impression (%2$d DPI, %3$d recommandés)."
+
+msgid "\"%s\" extends beyond the printable area and will be cropped."
+msgstr "« %s » dépasse de la zone imprimable et sera rogné."
+
+msgid "\"%s\" is entirely outside the printable area and will not be printed."
+msgstr "« %s » est entièrement hors de la zone imprimable et ne sera pas imprimé."
+
+msgid "\"%s\" may look blurry at this print size (%s DPI, %s recommended)."
+msgstr "« %s » risque d’être flou à cette taille d’impression (%s DPI, %s recommandés)."
+
+msgid "%1$d emojis installed on %2$s."
+msgstr "%1$d emojis installés le %2$s."
+
+msgid "%1$s allows %2$d colours at most; this design uses %3$d."
+msgstr "%1$s permet %2$d couleurs au maximum ; ce design en utilise %3$d."
+
+msgid "%1$s is limited to %2$d × %3$d mm."
+msgstr "%1$s est limité à %2$d × %3$d mm."
+
+msgid "%1$s: key saved, but the test failed: %2$s"
+msgstr "%1$s : clé enregistrée, mais le test a échoué : %2$s"
+
+msgid "%d emojis installed. They are now available in the studio (Elements → Emojis)."
+msgstr "%d emojis installés. Ils sont disponibles dans le studio (Éléments → Emojis)."
+
+msgid "%d families available. Google Fonts are published under open licences (mostly SIL OFL) that allow commercial use."
+msgstr "%d familles disponibles. Les Google Fonts sont publiées sous licences libres (surtout SIL OFL) qui autorisent l’usage commercial."
+
+msgid "%d photos"
+msgstr "%d photos"
+
+msgid "%d started this week"
+msgstr "%d commencés cette semaine"
+
+msgid "%d views found. Check the assignment, then apply."
+msgstr "%d vues trouvées. Vérifiez l’affectation, puis appliquez."
+
+msgid "%s AI uses left today"
+msgstr "%s utilisations de l’IA restantes aujourd’hui"
+
+msgid "%s added."
+msgstr "%s ajoutée."
+
+msgid "%s allows %s colours at most; this design uses %s."
+msgstr "%s permet %s couleurs au maximum ; ce design en utilise %s."
+
+msgid "%s cannot reproduce photos. Choose another technique or remove the images."
+msgstr "%s ne peut pas reproduire de photos. Choisissez une autre technique ou retirez les images."
+
+msgid "%s colours"
+msgstr "%s couleurs"
+
+msgid "%s colours, max %s"
+msgstr "%s couleurs, max %s"
+
+msgid "%s imported."
+msgstr "%s importée."
+
+msgid "%s is limited to %s × %s mm."
+msgstr "%s est limité à %s × %s mm."
+
+msgid "%s issue(s)"
+msgstr "%s problème(s)"
+
+msgid "%s only prints solid colours: remove gradients, glows and soft shadows."
+msgstr "%s n’imprime que des aplats : retirez les dégradés, lueurs et ombres douces."
+
+msgid "%s ready-made phrases, each already styled. Click to add, then edit the words."
+msgstr "%s phrases prêtes à l’emploi, déjà stylisées. Cliquez pour ajouter, puis modifiez le texte."
+
+msgid "%s real photos"
+msgstr "%s photos réelles"
+
+msgid "%s results"
+msgstr "%s résultats"
+
+msgid "%s stitches"
+msgstr "%s points"
+
+msgid "%s styles. Click one to add it, or select a text first to restyle it."
+msgstr "%s styles. Cliquez pour l’ajouter, ou sélectionnez d’abord un texte pour changer son style."
+
+msgid "%s templates · %s colour variations"
+msgstr "%s modèles · %s déclinaisons de couleurs"
+
+msgid "%s warning(s)"
+msgstr "%s avertissement(s)"
+
+msgid "%s: connection OK."
+msgstr "%s : connexion réussie."
+
+msgid "%s: key saved, connection OK."
+msgstr "%s : clé enregistrée, connexion OK."
+
+msgid "(renewed automatically)"
+msgstr "(renouvelée automatiquement)"
+
+msgid "+ %s setup, once per order"
+msgstr "+ %s de mise en route, une fois par commande"
+
+msgid "1 photo"
+msgstr "1 photo"
+
+msgid "24 to 72 photos taken all around the product. Every angle shown is a real photo."
+msgstr "24 à 72 photos prises tout autour du produit. Chaque angle affiché est une vraie photo."
+
+msgid "360° photo sequence"
+msgstr "Séquence photo 360°"
+
+msgid "360° preview"
+msgstr "Aperçu 360°"
+
+msgid "3D"
+msgstr "3D"
+
+msgid "3D / 360° rotation"
+msgstr "Rotation 3D / 360°"
+
+msgid "3D emojis are pictures: sharp up to about 4 cm. For larger prints, choose the flat style."
+msgstr "Les emojis 3D sont des images : nets jusqu’à environ 4 cm. Pour une grande impression, choisissez le style plat."
+
+msgid "3D model"
+msgstr "Modèle 3D"
+
+msgid "3D model from product photos (merchant)"
+msgstr "Modèle 3D depuis les photos produit (marchand)"
+
+msgid "3D model generated and assigned to this product. Update the product to keep your other changes."
+msgstr "Modèle 3D généré et associé à ce produit. Mettez à jour le produit pour conserver vos autres modifications."
+
+msgid "3D preview"
+msgstr "Aperçu 3D"
+
+msgid "3D preview is not available on this device. You can still design and order in 2D."
+msgstr "L’aperçu 3D n’est pas disponible sur cet appareil. Vous pouvez tout de même créer et commander en 2D."
+
+msgid "A 3D emoji is enlarged beyond its resolution (%1$d DPI, %2$d recommended): choose the flat style for large prints."
+msgstr "Un emoji 3D est agrandi au-delà de sa résolution (%1$d DPI, %2$d recommandés) : choisissez le style plat pour les grandes impressions."
+
+msgid "A 3D emoji is enlarged beyond its resolution (%s DPI, %s recommended): choose the flat style for large prints."
+msgstr "Un emoji 3D est agrandi au-delà de sa résolution (%s DPI, %s recommandés) : choisissez le style plat pour les grandes impressions."
+
+msgid "A cute fox astronaut floating among stars"
+msgstr "Un renard astronaute flottant parmi les étoiles"
+
+msgid "A font file could not be downloaded. Please try again."
+msgstr "Un fichier de police n’a pas pu être téléchargé. Veuillez réessayer."
+
+msgid "A ready-made GLB file, or one generated by AI from your photos (Meshy or Stability, optional)."
+msgstr "Un fichier GLB prêt, ou généré par IA à partir de vos photos (Meshy ou Stability, optionnel)."
+
+msgid "A text element is empty."
+msgstr "Un élément de texte est vide."
+
+msgid "AI"
+msgstr "IA"
+
+msgid "AI at work…"
+msgstr "L’IA travaille…"
+
+msgid "AI at work… this can take a few minutes for 3D. You can keep editing."
+msgstr "L’IA travaille… cela peut prendre quelques minutes pour la 3D. Vous pouvez continuer à modifier."
+
+msgid "AI features are optional and use your own accounts with the providers below: you pay them directly. Customer images are sent to a provider only when the customer clicks an AI button. The studio, cart and orders keep working if a provider is down."
+msgstr "Les fonctions IA sont facultatives et utilisent vos propres comptes chez les fournisseurs ci-dessous : vous les payez directement. Les images des clients ne sont envoyées à un fournisseur que lorsque le client clique sur un bouton IA. Le studio, le panier et les commandes continuent de fonctionner si un fournisseur est en panne."
+
+msgid "AI features are temporarily unavailable. Please try again later."
+msgstr "Les fonctions IA sont temporairement indisponibles. Veuillez réessayer plus tard."
+
+msgid "AI image generation is not enabled in this shop."
+msgstr "La génération d’images par IA n’est pas activée sur cette boutique."
+
+msgid "API keys"
+msgstr "Clés API"
+
+msgid "Accent colour"
+msgstr "Couleur d’accent"
+
+msgid "Activate"
+msgstr "Activer"
+
+msgid "Activities"
+msgstr "Activités"
+
+msgid "Add"
+msgstr "Ajouter"
+
+msgid "Add QR code"
+msgstr "Ajouter le QR code"
+
+msgid "Add a heading"
+msgstr "Ajouter un titre"
+
+msgid "Add a subheading"
+msgstr "Ajouter un sous-titre"
+
+msgid "Add a technique"
+msgstr "Ajouter une technique"
+
+msgid "Add a view"
+msgstr "Ajouter une vue"
+
+msgid "Add at least one visible element to your design."
+msgstr "Ajoutez au moins un élément visible à votre design."
+
+msgid "Add body text"
+msgstr "Ajouter du texte"
+
+msgid "Add product photos to the views first."
+msgstr "Ajoutez d’abord les photos du produit aux vues."
+
+msgid "Add to cart"
+msgstr "Ajouter au panier"
+
+msgid "Add to cart anyway"
+msgstr "Ajouter au panier quand même"
+
+msgid "Added once to the product price when the design is not empty. Each print area can add its own fee."
+msgstr "Ajouté une fois au prix du produit lorsque le design n’est pas vide. Chaque zone d’impression peut ajouter ses propres frais."
+
+msgid "Added to cart (not ordered)"
+msgstr "Ajoutés au panier (non commandés)"
+
+msgid "Added to every generation prompt"
+msgstr "Ajouté à chaque demande de génération"
+
+msgid "Adding to cart"
+msgstr "Ajout au panier"
+
+msgid "Align centre"
+msgstr "Centrer"
+
+msgid "Align left"
+msgstr "Aligner à gauche"
+
+msgid "Align right"
+msgstr "Aligner à droite"
+
+msgid "Align to print area"
+msgstr "Aligner sur la zone d’impression"
+
+msgid "All"
+msgstr "Tous"
+
+msgid "All (excl. archived)"
+msgstr "Tous (hors archivés)"
+
+msgid "All around"
+msgstr "Tout autour"
+
+msgid "All around (mug, bottle)"
+msgstr "Tout autour (mug, gourde)"
+
+msgid "All categories"
+msgstr "Toutes les catégories"
+
+msgid "All designs"
+msgstr "Tous les designs"
+
+msgid "Allow guests"
+msgstr "Autoriser les invités"
+
+msgid "Allow visitors without an account to create designs"
+msgstr "Autoriser les visiteurs sans compte à créer des designs"
+
+msgid "Also create the opposite side by symmetry"
+msgstr "Créer aussi le côté opposé par symétrie"
+
+msgid "An image in your design is no longer available. Please upload it again."
+msgstr "Une image de votre design n’est plus disponible. Veuillez la téléverser à nouveau."
+
+msgid "An image in your design is not available."
+msgstr "Une image de votre design n’est pas disponible."
+
+msgid "Animals"
+msgstr "Animaux"
+
+msgid "Animals & nature"
+msgstr "Animaux et nature"
+
+msgid "Anime"
+msgstr "Anime"
+
+msgid "Apply to the views"
+msgstr "Appliquer aux vues"
+
+msgid "Arc"
+msgstr "Arc"
+
+msgid "Arch"
+msgstr "Arche"
+
+msgid "Archive"
+msgstr "Archiver"
+
+msgid "Archived"
+msgstr "Archivés"
+
+msgid "Area"
+msgstr "Zone"
+
+msgid "Arrange"
+msgstr "Disposition"
+
+msgid "Arrow"
+msgstr "Flèche"
+
+msgid "Attribute slug that holds the garment colour, e.g. pa_color."
+msgstr "Identifiant de l’attribut qui contient la couleur du vêtement, par ex. pa_color."
+
+msgid "Automatic"
+msgstr "Automatique"
+
+msgid "Available"
+msgstr "Disponible"
+
+msgid "Back"
+msgstr "Dos"
+
+msgid "Background"
+msgstr "Fond"
+
+msgid "Background removal (customers)"
+msgstr "Suppression de l’arrière-plan (clients)"
+
+msgid "Badges & arcs"
+msgstr "Badges et arcs"
+
+msgid "Base customization fee (%s)"
+msgstr "Frais de personnalisation de base (%s)"
+
+msgid "Birthday"
+msgstr "Anniversaire"
+
+msgid "Black & white"
+msgstr "Noir et blanc"
+
+msgid "Block the add to cart when an image is below the minimum DPI (otherwise a warning is shown)"
+msgstr "Bloquer l’ajout au panier quand une image est sous le DPI minimum (sinon un avertissement est affiché)"
+
+msgid "Blocked words"
+msgstr "Mots interdits"
+
+msgid "Bold"
+msgstr "Gras"
+
+msgid "Bold (optional)"
+msgstr "Gras (facultatif)"
+
+msgid "Bottom"
+msgstr "Bas"
+
+msgid "Brightness"
+msgstr "Luminosité"
+
+msgid "Bring forward"
+msgstr "Avancer"
+
+msgid "Business"
+msgstr "Entreprise"
+
+msgid "Business & team"
+msgstr "Entreprise et équipe"
+
+msgid "Calls"
+msgstr "Appels"
+
+msgid "Cancelled"
+msgstr "Annulé"
+
+msgid "Cap"
+msgstr "Casquette"
+
+msgid "Category"
+msgstr "Catégorie"
+
+msgid "Centre"
+msgstr "Centre"
+
+msgid "Change the key"
+msgstr "Changer la clé"
+
+msgid "Check"
+msgstr "Vérification"
+
+msgid "Check now"
+msgstr "Vérifier maintenant"
+
+msgid "Check print files and build the production manifest when an order is paid"
+msgstr "Vérifier les fichiers d’impression et générer le manifeste de production quand une commande est payée"
+
+msgid "Choose an image from the media library."
+msgstr "Choisissez une image de la médiathèque."
+
+msgid "Choose and configure an AI provider for this operation in PODStudio → Settings → AI."
+msgstr "Choisissez et configurez un fournisseur IA pour cette opération dans PODStudio → Réglages → IA."
+
+msgid "Choose or upload a GLB 3D file"
+msgstr "Choisir ou importer un fichier 3D GLB"
+
+msgid "Choose photo…"
+msgstr "Choisir la photo…"
+
+msgid "Choose the mockup sheet"
+msgstr "Choisissez la planche de vues"
+
+msgid "Choose the photos of the 360° sequence"
+msgstr "Choisir les photos de la séquence 360°"
+
+msgid "Choose the photos…"
+msgstr "Choisir les photos…"
+
+msgid "Choose the product photo for this view"
+msgstr "Choisissez la photo du produit pour cette vue"
+
+msgid "Choose what customers turn around in the studio. AI is optional: without a key, upload a ready-made 3D file or a 360° photo sequence."
+msgstr "Choisissez ce que le client fait tourner dans le studio. L’IA est optionnelle : sans clé, importez un fichier 3D prêt ou une séquence de photos 360°."
+
+msgid "Choose…"
+msgstr "Choisir…"
+
+msgid "Circle"
+msgstr "Cercle"
+
+msgid "Click a style to apply it to the selected text."
+msgstr "Cliquez sur un style pour l’appliquer au texte sélectionné."
+
+msgid "Close"
+msgstr "Fermer"
+
+msgid "Close the studio? Your design is saved and will be here when you come back."
+msgstr "Fermer le studio ? Votre design est enregistré et vous le retrouverez à votre retour."
+
+msgid "Colour"
+msgstr "Couleur"
+
+msgid "Colour attribute"
+msgstr "Attribut de couleur"
+
+msgid "Colour swatches"
+msgstr "Nuancier"
+
+msgid "Colours"
+msgstr "Couleurs"
+
+msgid "Colours counted for a photo"
+msgstr "Couleurs comptées pour une photo"
+
+msgid "Colours on screen may differ slightly from the printed product."
+msgstr "Les couleurs à l’écran peuvent légèrement différer du produit imprimé."
+
+msgid "Compiled assets found"
+msgstr "Fichiers compilés présents"
+
+msgid "Contrast"
+msgstr "Contraste"
+
+msgid "Copy style"
+msgstr "Copier le style"
+
+msgid "Corner radius"
+msgstr "Arrondi des angles"
+
+msgid "Could not create the archive."
+msgstr "Impossible de créer l’archive."
+
+msgid "Could not test over HTTP (loopback request failed). Verify that the folder is not publicly readable."
+msgstr "Test HTTP impossible (la requête de bouclage a échoué). Vérifiez que le dossier n’est pas lisible publiquement."
+
+msgid "Creating preview"
+msgstr "Création de l’aperçu"
+
+msgid "Crop"
+msgstr "Recadrage"
+
+msgid "Current authorization valid until"
+msgstr "Autorisation actuelle valable jusqu’au"
+
+msgid "Curvature"
+msgstr "Courbure"
+
+msgid "Curve"
+msgstr "Courbe"
+
+msgid "Custom design"
+msgstr "Design personnalisé"
+
+msgid "Customer"
+msgstr "Client"
+
+msgid "Customization is not available for this product."
+msgstr "La personnalisation n’est pas disponible pour ce produit."
+
+msgid "Customization price"
+msgstr "Prix de la personnalisation"
+
+msgid "Customize"
+msgstr "Personnaliser"
+
+msgid "Cut out (AI)"
+msgstr "Détourer (IA)"
+
+msgid "Cut vinyl in solid colours: sharp text and numbers (sports kits)."
+msgstr "Vinyle découpé en aplats : textes et numéros nets (tenues de sport)."
+
+msgid "Cutting out the views… (up to a minute for very large images)"
+msgstr "Découpage des vues… (jusqu’à une minute pour les très grandes images)"
+
+msgid "DTF transfer"
+msgstr "Transfert DTF"
+
+msgid "Dark"
+msgstr "Sombre"
+
+msgid "Dashboard"
+msgstr "Tableau de bord"
+
+msgid "Deactivate on this site"
+msgstr "Désactiver sur ce site"
+
+msgid "Decoration techniques"
+msgstr "Techniques de marquage"
+
+msgid "Default colour"
+msgstr "Couleur par défaut"
+
+msgid "Default print DPI"
+msgstr "DPI d’impression par défaut"
+
+msgid "Default technique"
+msgstr "Technique par défaut"
+
+msgid "Delete"
+msgstr "Supprimer"
+
+msgid "Delete this design and its files permanently?"
+msgstr "Supprimer définitivement ce design et ses fichiers ?"
+
+msgid "Delete this technique when saving"
+msgstr "Supprimer cette technique à l’enregistrement"
+
+msgid "Describe the image in 3 to 500 characters."
+msgstr "Décrivez l’image en 3 à 500 caractères."
+
+msgid "Describe your image"
+msgstr "Décrivez votre image"
+
+msgid "Description shown to customers"
+msgstr "Description affichée aux clients"
+
+msgid "Design"
+msgstr "Design"
+
+msgid "Design #%s"
+msgstr "Design n°%s"
+
+msgid "Design not found"
+msgstr "Design introuvable"
+
+msgid "Design not found."
+msgstr "Design introuvable."
+
+msgid "Design too large"
+msgstr "Design trop grand"
+
+msgid "Designs"
+msgstr "Designs"
+
+msgid "Designs in progress"
+msgstr "Designs en cours"
+
+msgid "Designs linked to an order cannot be deleted from here."
+msgstr "Les designs liés à une commande ne peuvent pas être supprimés ici."
+
+msgid "Details"
+msgstr "Détails"
+
+msgid "Development mode (unlicensed, local only)"
+msgstr "Mode développement (sans licence, local uniquement)"
+
+msgid "Development mode: the studio is enabled without a licence on this local site only."
+msgstr "Mode développement : le studio est activé sans licence, uniquement sur ce site local."
+
+msgid "Diagnostics"
+msgstr "Diagnostic"
+
+msgid "Direct HTTP access is denied"
+msgstr "L’accès HTTP direct est refusé"
+
+msgid "Direct to garment (DTG)"
+msgstr "Impression directe (DTG)"
+
+msgid "Disabled"
+msgstr "Désactivé"
+
+msgid "Discard"
+msgstr "Ignorer"
+
+msgid "Distribute horizontally"
+msgstr "Répartir horizontalement"
+
+msgid "Distribute vertically"
+msgstr "Répartir verticalement"
+
+msgid "Double outline"
+msgstr "Double contour"
+
+msgid "Double-click to edit"
+msgstr "Double-cliquez pour modifier"
+
+msgid "Download PNG"
+msgstr "Télécharger le PNG"
+
+msgid "Download print files (ZIP)"
+msgstr "Télécharger les fichiers d’impression (ZIP)"
+
+msgid "Drafts"
+msgstr "Brouillons"
+
+msgid "Drafts, abandoned cart designs and unused uploads are deleted after this delay. Ordered designs are kept."
+msgstr "Les brouillons, les designs de paniers abandonnés et les images inutilisées sont supprimés après ce délai. Les designs commandés sont conservés."
+
+msgid "Drag an element to move it directly on the product."
+msgstr "Faites glisser un élément pour le déplacer directement sur le produit."
+
+msgid "Drag to turn around the product"
+msgstr "Faites glisser pour tourner autour du produit"
+
+msgid "Draw"
+msgstr "Dessin"
+
+msgid "Draw freely on the product with the mouse or your finger. Press Esc to stop."
+msgstr "Dessinez librement sur le produit à la souris ou au doigt. Appuyez sur Échap pour arrêter."
+
+msgid "Drawing"
+msgstr "Dessin à main levée"
+
+msgid "Drop your image here"
+msgstr "Déposez votre image ici"
+
+msgid "Duotone"
+msgstr "Duotone"
+
+msgid "Duplicate"
+msgstr "Dupliquer"
+
+msgid "E.g. embroidery digitising. Shared across the quantity ordered."
+msgstr "Ex. : digitalisation de la broderie. Répartie sur la quantité commandée."
+
+msgid "E.g. one screen per colour in screen printing."
+msgstr "Ex. : un écran par couleur en sérigraphie."
+
+msgid "Edit template"
+msgstr "Modifier le modèle"
+
+msgid "Edited elsewhere"
+msgstr "Modifié ailleurs"
+
+msgid "Effect"
+msgstr "Effet"
+
+msgid "Effect angle"
+msgstr "Angle de l’effet"
+
+msgid "Effect colour"
+msgstr "Couleur de l’effet"
+
+msgid "Effect size"
+msgstr "Intensité de l’effet"
+
+msgid "Elements"
+msgstr "Éléments"
+
+msgid "Embroidered or woven badge sewn onto the garment."
+msgstr "Écusson brodé ou tissé, cousu sur le vêtement."
+
+msgid "Embroidery"
+msgstr "Broderie"
+
+msgid "Emoji library removed."
+msgstr "Bibliothèque d’emojis supprimée."
+
+msgid "Emojis"
+msgstr "Emojis"
+
+msgid "Enable customization"
+msgstr "Activer la personnalisation"
+
+msgid "Enabled"
+msgstr "Activée"
+
+msgid "Engraved into wood, metal or leather. One tone."
+msgstr "Gravé dans le bois, le métal ou le cuir. Une seule teinte."
+
+msgid "Enhance ×4"
+msgstr "Améliorer ×4"
+
+msgid "Enter a family name (letters, digits, spaces) and confirm the licence."
+msgstr "Saisissez un nom de famille (lettres, chiffres, espaces) et confirmez la licence."
+
+msgid "Enter the API key first."
+msgstr "Saisissez d’abord la clé API."
+
+msgid "Estimated cost"
+msgstr "Coût estimé"
+
+msgid "Estimated cost per call (USD)"
+msgstr "Coût estimé par appel (USD)"
+
+msgid "Every angle is a real photo of the product. Designs wrap around the body like printed fabric."
+msgstr "Chaque angle est une vraie photo du produit. Le design s’enroule autour du corps comme un tissu imprimé."
+
+msgid "Export all"
+msgstr "Tout exporter"
+
+msgid "Family"
+msgstr "Famille"
+
+msgid "Family name"
+msgstr "Nom de la famille"
+
+msgid "Fee"
+msgstr "Frais"
+
+msgid "File not found."
+msgstr "Fichier introuvable."
+
+msgid "File present"
+msgstr "Fichier présent"
+
+msgid "Files in private storage are PUBLICLY readable (e.g. nginx ignores .htaccess). Deny the folder in the server config or set PODSTUDIO_STORAGE_DIR outside the web root."
+msgstr "Les fichiers du stockage privé sont lisibles PUBLIQUEMENT (nginx ignore par exemple .htaccess). Interdisez ce dossier dans la configuration du serveur ou définissez PODSTUDIO_STORAGE_DIR hors de la racine web."
+
+msgid "Fill"
+msgstr "Remplissage"
+
+msgid "Filled"
+msgstr "Plein"
+
+msgid "Filter"
+msgstr "Filtre"
+
+msgid "Fit"
+msgstr "Ajuster"
+
+msgid "Fit to area"
+msgstr "Ajuster à la zone"
+
+msgid "Fixed price per print area"
+msgstr "Prix fixe par zone d’impression"
+
+msgid "Flags"
+msgstr "Drapeaux"
+
+msgid "Flat"
+msgstr "Plat"
+
+msgid "Flat emojis are vector drawings: sharp at any size."
+msgstr "Les emojis plats sont vectoriels : nets à toutes les tailles."
+
+msgid "Flex / vinyl"
+msgstr "Flex / vinyle"
+
+msgid "Flip horizontally"
+msgstr "Retourner horizontalement"
+
+msgid "Flip vertically"
+msgstr "Retourner verticalement"
+
+msgid "Font"
+msgstr "Police"
+
+msgid "Font deleted. Existing designs that use it keep rendering with a fallback."
+msgstr "Police supprimée. Les designs qui l’utilisent s’affichent avec une police de remplacement."
+
+msgid "Font size"
+msgstr "Taille de police"
+
+msgid "Fonts"
+msgstr "Polices"
+
+msgid "Fonts offered to customers in the studio, in addition to the 8 bundled ones. Imported fonts are stored on your site: customers' browsers never contact Google."
+msgstr "Polices proposées aux clients dans le studio, en plus des 8 polices intégrées. Les polices importées sont stockées sur votre site : les navigateurs des clients ne contactent jamais Google."
+
+msgid "Food"
+msgstr "Cuisine"
+
+msgid "Food & drink"
+msgstr "Nourriture et boissons"
+
+msgid "For a 100% real rotation: 24 to 72 photos taken all around the product at equal steps (turntable or tripod), the first one from the front, then turning so that the wearer’s left side comes next. Every angle shown is then a real photo; designs are laid on each one. Sorted by file name."
+msgstr "Pour une rotation 100 % réelle : 24 à 72 photos prises tout autour du produit à pas réguliers (plateau tournant ou trépied), la première de face, puis en tournant pour que le côté gauche du porteur vienne ensuite. Chaque angle affiché est alors une vraie photo, avec le design posé dessus. Triées par nom de fichier."
+
+msgid "For each view, choose a real photo of the product (front, back, side…) and drag the frame onto the printable part. \"Whole product\" lets customers design over the entire surface. Physical sizes must match what your print provider accepts."
+msgstr "Pour chaque vue, choisissez une vraie photo du produit (devant, dos, côté…) et faites glisser le cadre sur la partie imprimable. « Tout le produit » permet aux clients de créer sur toute la surface. Les dimensions physiques doivent correspondre à ce qu’accepte votre imprimeur."
+
+msgid "From %s"
+msgstr "Dès %s"
+
+msgid "Front"
+msgstr "Devant"
+
+msgid "Front photo only (Stable Fast 3D). Under a minute."
+msgstr "Photo de face uniquement (Stable Fast 3D). Moins d’une minute."
+
+msgid "Full ID"
+msgstr "Identifiant complet"
+
+msgid "Full colour, photos and gradients, on any fabric. Soft, durable finish."
+msgstr "Toutes couleurs, photos et dégradés, sur tous les tissus. Rendu souple et durable."
+
+msgid "Fun"
+msgstr "Fun"
+
+msgid "GLB mesh"
+msgstr "Maillage GLB"
+
+msgid "Gaming"
+msgstr "Jeux vidéo"
+
+msgid "General"
+msgstr "Général"
+
+msgid "Generate"
+msgstr "Générer"
+
+msgid "Generate the 3D model from the view photos"
+msgstr "Générer le modèle 3D à partir des photos des vues"
+
+msgid "Generate with AI"
+msgstr "Générer avec l’IA"
+
+msgid "Generating print file: %s"
+msgstr "Génération du fichier d’impression : %s"
+
+msgid "Get a key"
+msgstr "Obtenir une clé"
+
+msgid "Glow"
+msgstr "Lueur"
+
+msgid "Go back"
+msgstr "Retour"
+
+msgid "Good"
+msgstr "Bonne"
+
+msgid "Gradient"
+msgstr "Dégradé"
+
+msgid "Gradient angle"
+msgstr "Angle du dégradé"
+
+msgid "Gradient to"
+msgstr "Dégradé vers"
+
+msgid "Gradients"
+msgstr "Dégradés"
+
+msgid "Gradients and glows not possible"
+msgstr "Dégradés et lueurs impossibles"
+
+msgid "Gradients and glows possible"
+msgstr "Dégradés et lueurs possibles"
+
+msgid "Grid"
+msgstr "Grille"
+
+msgid "Group"
+msgstr "Grouper"
+
+msgid "Guest"
+msgstr "Invité"
+
+msgid "Guest designs"
+msgstr "Designs des invités"
+
+msgid "Heart"
+msgstr "Cœur"
+
+msgid "Height (mm)"
+msgstr "Hauteur (mm)"
+
+msgid "Hexagon"
+msgstr "Hexagone"
+
+msgid "Hide"
+msgstr "Masquer"
+
+msgid "Highlights colour"
+msgstr "Couleur des clairs"
+
+msgid "Holidays"
+msgstr "Fêtes"
+
+msgid "Hoodie / sweatshirt"
+msgstr "Sweat à capuche / sweatshirt"
+
+msgid "Humour"
+msgstr "Humour"
+
+msgid "I hold a licence that allows embedding this font on my website and using it on products I sell."
+msgstr "Je dispose d’une licence qui autorise l’intégration de cette police sur mon site et son usage sur les produits que je vends."
+
+msgid "ID"
+msgstr "ID"
+
+msgid "Icon"
+msgstr "Icône"
+
+msgid "Icons"
+msgstr "Icônes"
+
+msgid "Identifier"
+msgstr "Identifiant"
+
+msgid "Ignore"
+msgstr "Ignorer"
+
+msgid "Illustration"
+msgstr "Illustration"
+
+msgid "Image enhancement ×4 (customers)"
+msgstr "Amélioration d’image ×4 (clients)"
+
+msgid "Image generation from text (customers)"
+msgstr "Génération d’images à partir d’un texte (clients)"
+
+msgid "Image not found."
+msgstr "Image introuvable."
+
+msgid "Image processing"
+msgstr "Traitement d’images"
+
+msgid "Images"
+msgstr "Images"
+
+msgid "Images are generated by an external AI service. Avoid brands and characters you do not own."
+msgstr "Les images sont générées par un service d’IA externe. Évitez les marques et personnages dont vous ne détenez pas les droits."
+
+msgid "Import"
+msgstr "Importer"
+
+msgid "Import a mockup sheet (automatic split)"
+msgstr "Importer une planche de vues (découpage automatique)"
+
+msgid "Import from Google Fonts"
+msgstr "Importer depuis Google Fonts"
+
+msgid "Imported template"
+msgstr "Modèle importé"
+
+msgid "In cart"
+msgstr "Dans un panier"
+
+msgid "Indicative values used for the usage estimate below. Provider prices change: check their current price lists and adjust."
+msgstr "Valeurs indicatives utilisées pour l’estimation ci-dessous. Les tarifs des fournisseurs évoluent : vérifiez leurs grilles actuelles et ajustez."
+
+msgid "Ink inside the fibres, no feel at all. White or light polyester only."
+msgstr "Encre dans les fibres, aucune surépaisseur. Polyester blanc ou clair uniquement."
+
+msgid "Ink printed straight into the cotton: very soft, ideal for photos."
+msgstr "Encre imprimée directement dans le coton : très doux, idéal pour les photos."
+
+msgid "Install the emoji library"
+msgstr "Installer la bibliothèque d’emojis"
+
+msgid "Invalid font family name."
+msgstr "Nom de police invalide."
+
+msgid "Invalid request."
+msgstr "Requête invalide."
+
+msgid "It was modified in another tab or on another device. Which version do you want to keep?"
+msgstr "Il a été modifié dans un autre onglet ou sur un autre appareil. Quelle version voulez-vous conserver ?"
+
+msgid "Italic"
+msgstr "Italique"
+
+msgid "Keep it at least 20 mm wide and dark on light for reliable scanning."
+msgstr "Gardez-le d’au moins 20 mm de large, foncé sur fond clair, pour une lecture fiable."
+
+msgid "Keep my version"
+msgstr "Garder ma version"
+
+msgid "Keep unordered designs for (days)"
+msgstr "Conserver les designs non commandés pendant (jours)"
+
+msgid "Key"
+msgstr "Clé"
+
+msgid "Key saved"
+msgstr "Clé enregistrée"
+
+msgid "Keys are stored server-side and never shown again. For better security define them in wp-config.php instead (constant names below); constants take precedence."
+msgstr "Les clés sont stockées côté serveur et ne sont plus jamais affichées. Pour plus de sécurité, définissez-les plutôt dans wp-config.php (noms des constantes ci-dessous) ; les constantes sont prioritaires."
+
+msgid "Laser engraving"
+msgstr "Gravure laser"
+
+msgid "Layer name"
+msgstr "Nom du calque"
+
+msgid "Layers"
+msgstr "Calques"
+
+msgid "Left"
+msgstr "Gauche"
+
+msgid "Left side"
+msgstr "Côté gauche"
+
+msgid "Left sleeve"
+msgstr "Manche gauche"
+
+msgid "Legacy (posts)"
+msgstr "Ancien stockage (articles)"
+
+msgid "Letter spacing"
+msgstr "Espacement des lettres"
+
+msgid "Licence"
+msgstr "Licence"
+
+msgid "Licence active."
+msgstr "Licence active."
+
+msgid "Licence server"
+msgstr "Serveur de licences"
+
+msgid "Light"
+msgstr "Clair"
+
+msgid "Limits"
+msgstr "Limites"
+
+msgid "Limits & storage"
+msgstr "Limites et stockage"
+
+msgid "Line"
+msgstr "Ligne"
+
+msgid "Line height"
+msgstr "Interligne"
+
+msgid "Link or text"
+msgstr "Lien ou texte"
+
+msgid "Load the other version"
+msgstr "Charger l’autre version"
+
+msgid "Load the views for this type"
+msgstr "Charger les vues de ce type"
+
+msgid "Loading the studio…"
+msgstr "Chargement du studio…"
+
+msgid "Lock"
+msgstr "Verrouiller"
+
+msgid "Logo"
+msgstr "Logo"
+
+msgid "Long shadow"
+msgstr "Ombre longue"
+
+msgid "Love"
+msgstr "Amour"
+
+msgid "Low"
+msgstr "Faible"
+
+msgid "Low resolution"
+msgstr "Basse résolution"
+
+msgid "Luxury"
+msgstr "Luxe"
+
+msgid "Manage licence"
+msgstr "Gérer la licence"
+
+msgid "Manual export (ZIP of print files + manifest) is available on each order. Automatic provider connectors are not part of this version."
+msgstr "L’export manuel (ZIP des fichiers d’impression + manifeste) est disponible sur chaque commande. Les connecteurs automatiques vers les fournisseurs ne font pas partie de cette version."
+
+msgid "Max %s colours"
+msgstr "%s couleurs max"
+
+msgid "Max %s × %s mm"
+msgstr "Max %s × %s mm"
+
+msgid "Max image size (megapixels)"
+msgstr "Taille d’image maximale (mégapixels)"
+
+msgid "Max upload size"
+msgstr "Taille maximale de téléversement"
+
+msgid "Max upload size (MB)"
+msgstr "Taille maximale de téléversement (Mo)"
+
+msgid "Maximum colours (0 = no limit)"
+msgstr "Couleurs maximum (0 = sans limite)"
+
+msgid "Maximum height, mm (0 = no limit)"
+msgstr "Hauteur maximum, mm (0 = sans limite)"
+
+msgid "Maximum width, mm (0 = no limit)"
+msgstr "Largeur maximum, mm (0 = sans limite)"
+
+msgid "Measured on the box around everything printed in the area."
+msgstr "Mesurée sur le cadre englobant tout ce qui est imprimé dans la zone."
+
+msgid "Min. DPI"
+msgstr "DPI min."
+
+msgid "Minimal"
+msgstr "Minimal"
+
+msgid "Minimum per print area"
+msgstr "Minimum par zone d’impression"
+
+msgid "Missing"
+msgstr "Manquant"
+
+msgid "Missing print file for \"%s\"."
+msgstr "Fichier d’impression manquant pour « %s »."
+
+msgid "More tools"
+msgstr "Plus d’outils"
+
+msgid "Motivation"
+msgstr "Motivation"
+
+msgid "Mug"
+msgstr "Mug"
+
+msgid "Music"
+msgstr "Musique"
+
+msgid "Name"
+msgstr "Nom"
+
+msgid "Nature"
+msgstr "Nature"
+
+msgid "Negative"
+msgstr "Négatif"
+
+msgid "Neither GD nor Imagick is available"
+msgstr "Ni GD ni Imagick n’est disponible"
+
+msgid "Neon"
+msgstr "Néon"
+
+msgid "New designs"
+msgstr "Nouveaux designs"
+
+msgid "New technique"
+msgstr "Nouvelle technique"
+
+msgid "New template"
+msgstr "Nouveau modèle"
+
+msgid "No 3D file"
+msgstr "Aucun fichier 3D"
+
+msgid "No AI calls yet."
+msgstr "Aucun appel IA pour l’instant."
+
+msgid "No activity recorded yet."
+msgstr "Aucune activité enregistrée pour l’instant."
+
+msgid "No custom fonts yet."
+msgstr "Aucune police personnalisée pour l’instant."
+
+msgid "No designs yet."
+msgstr "Aucun design pour l’instant."
+
+msgid "No elements in this print area yet."
+msgstr "Aucun élément dans cette zone d’impression pour l’instant."
+
+msgid "No emoji found."
+msgstr "Aucun emoji trouvé."
+
+msgid "No file was received."
+msgstr "Aucun fichier reçu."
+
+msgid "No file yet"
+msgstr "Aucun fichier"
+
+msgid "No issues detected."
+msgstr "Aucun problème détecté."
+
+msgid "No key"
+msgstr "Pas de clé"
+
+msgid "No licence is activated on this site."
+msgstr "Aucune licence n’est activée sur ce site."
+
+msgid "No licence server is configured (PODSTUDIO_LICENSE_SERVER, HTTPS required)."
+msgstr "Aucun serveur de licences n’est configuré (PODSTUDIO_LICENSE_SERVER, HTTPS obligatoire)."
+
+msgid "No licence server is configured."
+msgstr "Aucun serveur de licences n’est configuré."
+
+msgid "No photo yet"
+msgstr "Pas encore de photo"
+
+msgid "No photos"
+msgstr "Sans photo"
+
+msgid "No photos yet"
+msgstr "Aucune photo"
+
+msgid "No preview (preview images are generated when the design is added to the cart)."
+msgstr "Pas d’aperçu (les aperçus sont générés lors de l’ajout du design au panier)."
+
+msgid "No product was found on this image. Use a sheet with a plain or checkerboard background."
+msgstr "Aucun produit trouvé sur cette image. Utilisez une planche sur fond uni ou en damier."
+
+msgid "No production errors."
+msgstr "Aucune erreur de production."
+
+msgid "No valid file was received."
+msgstr "Aucun fichier valide reçu."
+
+msgid "No valid file was received. It may be larger than the server allows."
+msgstr "Aucun fichier valide reçu. Il dépasse peut-être la taille autorisée par le serveur."
+
+msgid "None"
+msgstr "Aucun"
+
+msgid "Not active"
+msgstr "Inactif"
+
+msgid "Not configured"
+msgstr "Non configuré"
+
+msgid "Not found."
+msgstr "Introuvable."
+
+msgid "Not prepared yet"
+msgstr "Pas encore préparé"
+
+msgid "Not saved — retrying"
+msgstr "Non enregistré — nouvelle tentative"
+
+msgid "Not set"
+msgstr "Non définie"
+
+msgid "Not shown in 3D"
+msgstr "Non affichée en 3D"
+
+msgid "Objects"
+msgstr "Objets"
+
+msgid "Objects (JSON, 100 × 100 mm box)"
+msgstr "Objets (JSON, cadre de 100 × 100 mm)"
+
+msgid "Offers customers the Fluent Emoji collection by Microsoft: about 1,600 emojis in 3D (shaded, colourful pictures) and in flat vector style (sharp at any print size). Published under the MIT licence, which allows use on products you sell."
+msgstr "Propose aux clients la collection Fluent Emoji de Microsoft : environ 1 600 emojis en 3D (images colorées et ombrées) et en style plat vectoriel (net à toutes les tailles d’impression). Publiée sous licence MIT, qui autorise l’usage sur les produits que vous vendez."
+
+msgid "Offline — changes kept on this device"
+msgstr "Hors ligne — modifications conservées sur cet appareil"
+
+msgid "One image showing several views of the product (front, back, side) on a plain or checkerboard background: each view is cut out automatically and can be assigned below."
+msgstr "Une image montrant plusieurs vues du produit (devant, dos, côté) sur fond uni ou en damier : chaque vue est détourée automatiquement et peut être affectée ci-dessous."
+
+msgid "One per line or comma-separated (brands, offensive terms…)"
+msgstr "Un par ligne ou séparés par des virgules (marques, termes injurieux…)"
+
+msgid "One per line: attribute value = hex colour. Used to tint the 3D model."
+msgstr "Une par ligne : valeur d’attribut = couleur hexadécimale. Sert à teinter le modèle 3D."
+
+msgid "One per line: from N units = % off."
+msgstr "Une par ligne : à partir de N unités = % de remise."
+
+msgid "One per line: up to N cm² = price."
+msgstr "Une par ligne : jusqu’à N cm² = prix."
+
+msgid "One-off costs per order"
+msgstr "Frais uniques par commande"
+
+msgid "Only PNG, JPEG and WebP images are accepted."
+msgstr "Seules les images PNG, JPEG et WebP sont acceptées."
+
+msgid "Only WOFF2, WOFF, TTF and OTF files up to 10 MB are accepted."
+msgstr "Seuls les fichiers WOFF2, WOFF, TTF et OTF jusqu’à 10 Mo sont acceptés."
+
+msgid "Only cut-out PNG views can be mirrored."
+msgstr "Seules les vues détourées en PNG peuvent être inversées."
+
+msgid "Opacity"
+msgstr "Opacité"
+
+msgid "Operation"
+msgstr "Opération"
+
+msgid "Operation not supported by this provider."
+msgstr "Opération non prise en charge par ce fournisseur."
+
+msgid "Options"
+msgstr "Options"
+
+msgid "Order"
+msgstr "Commande"
+
+msgid "Order #%s"
+msgstr "Commande n°%s"
+
+msgid "Order ZIP export unavailable; files can still be downloaded one by one"
+msgstr "Export ZIP des commandes indisponible ; les fichiers restent téléchargeables un par un"
+
+msgid "Order not found."
+msgstr "Commande introuvable."
+
+msgid "Order storage"
+msgstr "Stockage des commandes"
+
+msgid "Ordered"
+msgstr "Commandés"
+
+msgid "Ordered designs"
+msgstr "Designs commandés"
+
+msgid "Original"
+msgstr "Original"
+
+msgid "Other product"
+msgstr "Autre produit"
+
+msgid "Outline"
+msgstr "Contour"
+
+msgid "Outline width"
+msgstr "Épaisseur du contour"
+
+msgid "Outlines"
+msgstr "Contours"
+
+msgid "Outside the uploads directory (PODSTUDIO_STORAGE_DIR)"
+msgstr "Hors du dossier uploads (PODSTUDIO_STORAGE_DIR)"
+
+msgid "PNG, JPEG or WebP, up to %s MB. Use high-resolution images for sharp prints."
+msgstr "PNG, JPEG ou WebP, jusqu’à %s Mo. Utilisez des images haute résolution pour une impression nette."
+
+msgid "PODStudio"
+msgstr "PODStudio"
+
+msgid "PODStudio 3D requires WooCommerce to be installed and active."
+msgstr "PODStudio 3D nécessite que WooCommerce soit installé et activé."
+
+msgid "PODStudio settings"
+msgstr "Réglages PODStudio"
+
+msgid "PODStudio → Settings → Techniques & prices"
+msgstr "PODStudio → Réglages → Techniques et tarifs"
+
+msgid "Party"
+msgstr "Fête"
+
+msgid "Paste style"
+msgstr "Coller le style"
+
+msgid "Paste the API key"
+msgstr "Collez la clé API"
+
+msgid "People"
+msgstr "Personnes"
+
+msgid "Per guest, per day"
+msgstr "Par invité et par jour"
+
+msgid "Per logged-in customer, per day"
+msgstr "Par client connecté et par jour"
+
+msgid "Personalisation"
+msgstr "Personnalisation"
+
+msgid "Phone case"
+msgstr "Coque de téléphone"
+
+msgid "Photo"
+msgstr "Photo"
+
+msgid "Photo cut out and assigned to this view."
+msgstr "Photo détourée et associée à cette vue."
+
+msgid "Photos not possible"
+msgstr "Photos impossibles"
+
+msgid "Photos possible"
+msgstr "Photos possibles"
+
+msgid "Phrases"
+msgstr "Phrases"
+
+msgid "Pick a colour from the screen"
+msgstr "Prélever une couleur à l’écran"
+
+msgid "Pixels"
+msgstr "Pixels"
+
+msgid "Please choose your options (size, colour…) first."
+msgstr "Veuillez d’abord choisir vos options (taille, couleur…)."
+
+msgid "Please choose your product options (size, colour…)."
+msgstr "Veuillez choisir les options du produit (taille, couleur…)."
+
+msgid "Please fix the issues in your design first."
+msgstr "Veuillez d’abord corriger les problèmes de votre design."
+
+msgid "Please fix these issues first:"
+msgstr "Veuillez d’abord corriger ces problèmes :"
+
+msgid "Please log in to create a design."
+msgstr "Veuillez vous connecter pour créer un design."
+
+msgid "Please log in to upload images."
+msgstr "Veuillez vous connecter pour téléverser des images."
+
+msgid "Please log in to use AI features."
+msgstr "Veuillez vous connecter pour utiliser les fonctions IA."
+
+msgid "Please personalise this product before adding it to your cart."
+msgstr "Veuillez personnaliser ce produit avant de l’ajouter au panier."
+
+msgid "Please review before ordering:"
+msgstr "À vérifier avant de commander :"
+
+msgid "Points"
+msgstr "Branches"
+
+msgid "Position"
+msgstr "Position"
+
+msgid "Poster / canvas"
+msgstr "Affiche / toile"
+
+msgid "Preparing your design"
+msgstr "Préparation de votre design"
+
+msgid "Preview for illustration. Exact placement can vary slightly in production."
+msgstr "Aperçu à titre indicatif. Le placement exact peut légèrement varier en production."
+
+msgid "Price"
+msgstr "Prix"
+
+msgid "Price details"
+msgstr "Détail du prix"
+
+msgid "Price per 1,000 stitches"
+msgstr "Prix pour 1 000 points"
+
+msgid "Price per cm² of design"
+msgstr "Prix par cm² de design"
+
+msgid "Price per colour"
+msgstr "Prix par couleur"
+
+msgid "Price per graphic (shape, icon, QR, drawing)"
+msgstr "Prix par graphique (forme, icône, QR, dessin)"
+
+msgid "Price per image"
+msgstr "Prix par image"
+
+msgid "Price per text"
+msgstr "Prix par texte"
+
+msgid "Print"
+msgstr "Impression"
+
+msgid "Print DPI"
+msgstr "DPI d’impression"
+
+msgid "Print areas"
+msgstr "Zones d’impression"
+
+msgid "Print file for \"%s\" is missing on disk or corrupted."
+msgstr "Le fichier d’impression de « %s » est absent du disque ou corrompu."
+
+msgid "Print files"
+msgstr "Fichiers d’impression"
+
+msgid "Print files are generated when the customer adds the design to the cart."
+msgstr "Les fichiers d’impression sont générés lorsque le client ajoute le design au panier."
+
+msgid "Print files ready"
+msgstr "Fichiers d’impression prêts"
+
+msgid "Print providers"
+msgstr "Fournisseurs d’impression"
+
+msgid "Print resolution"
+msgstr "Résolution d’impression"
+
+msgid "Printed on hard objects (cases, mugs, signs), raised feel possible."
+msgstr "Impression sur objets rigides (coques, mugs, panneaux), relief possible."
+
+msgid "Printing"
+msgstr "Impression"
+
+msgid "Private storage protection"
+msgstr "Protection du stockage privé"
+
+msgid "Private storage writable"
+msgstr "Stockage privé accessible en écriture"
+
+msgid "Product"
+msgstr "Produit"
+
+msgid "Product customization is temporarily unavailable."
+msgstr "La personnalisation des produits est temporairement indisponible."
+
+msgid "Product not found."
+msgstr "Produit introuvable."
+
+msgid "Product photo cut-out (merchant)"
+msgstr "Détourage des photos produit (marchand)"
+
+msgid "Product type"
+msgstr "Type de produit"
+
+msgid "Product views and print areas"
+msgstr "Vues du produit et zones d’impression"
+
+msgid "Production"
+msgstr "Production"
+
+msgid "Production checks run synchronously"
+msgstr "Les vérifications de production s’exécutent de manière synchrone"
+
+msgid "Production error"
+msgstr "Erreur de production"
+
+msgid "Production errors"
+msgstr "Erreurs de production"
+
+msgid "Production limits"
+msgstr "Limites de production"
+
+msgid "Properties"
+msgstr "Propriétés"
+
+msgid "Provider"
+msgstr "Fournisseur"
+
+msgid "Providers"
+msgstr "Fournisseurs"
+
+msgid "Purchase code / licence key"
+msgstr "Code d’achat / clé de licence"
+
+msgid "QR code"
+msgstr "QR code"
+
+msgid "Quality checks"
+msgstr "Contrôles qualité"
+
+msgid "Quantity"
+msgstr "Quantité"
+
+msgid "Quantity discounts"
+msgstr "Remises par quantité"
+
+msgid "Quotes"
+msgstr "Citations"
+
+msgid "Rate limits (per hour)"
+msgstr "Limites de requêtes (par heure)"
+
+msgid "Re-check files"
+msgstr "Revérifier les fichiers"
+
+msgid "Ready to print"
+msgstr "Prêt à imprimer"
+
+msgid "Real 360° sequence"
+msgstr "Séquence 360° réelle"
+
+msgid "Realistic fabric rendering"
+msgstr "Rendu réaliste du tissu"
+
+msgid "Realistic preview"
+msgstr "Aperçu réaliste"
+
+msgid "Rebuilt from the product photos: the angles between two photos are reconstructed. Designs wrap around the body like printed fabric."
+msgstr "Reconstruit à partir des photos du produit : les angles entre deux photos sont recalculés. Le design s’enroule autour du corps comme un tissu imprimé."
+
+msgid "Recent activity"
+msgstr "Activité récente"
+
+msgid "Recent colours"
+msgstr "Couleurs récentes"
+
+msgid "Recommended"
+msgstr "Recommandé"
+
+msgid "Rectangle"
+msgstr "Rectangle"
+
+msgid "Redo"
+msgstr "Rétablir"
+
+msgid "Regular"
+msgstr "Normal"
+
+msgid "Remove"
+msgstr "Retirer"
+
+msgid "Remove background"
+msgstr "Supprimer le fond"
+
+msgid "Remove this view"
+msgstr "Supprimer cette vue"
+
+msgid "Rename"
+msgstr "Renommer"
+
+msgid "Rendered files must be PNG images."
+msgstr "Les fichiers générés doivent être des images PNG."
+
+msgid "Replace all techniques with the default catalogue?"
+msgstr "Remplacer toutes les techniques par le catalogue par défaut ?"
+
+msgid "Replace image"
+msgstr "Remplacer l’image"
+
+msgid "Replace the current views with the ones for this product type? Photos already chosen are kept when the view exists."
+msgstr "Remplacer les vues actuelles par celles de ce type de produit ? Les photos déjà choisies sont conservées quand la vue existe."
+
+msgid "Require a design"
+msgstr "Design obligatoire"
+
+msgid "Reset view"
+msgstr "Réinitialiser la vue"
+
+msgid "Restore"
+msgstr "Restaurer"
+
+msgid "Restore the default catalogue"
+msgstr "Restaurer le catalogue par défaut"
+
+msgid "Restore unsaved changes?"
+msgstr "Restaurer les modifications non enregistrées ?"
+
+msgid "Retro"
+msgstr "Rétro"
+
+msgid "Retro 3D"
+msgstr "Rétro 3D"
+
+msgid "Retry"
+msgstr "Réessayer"
+
+msgid "Reverse the order"
+msgstr "Inverser l’ordre"
+
+msgid "Revision"
+msgstr "Révision"
+
+msgid "Right"
+msgstr "Droite"
+
+msgid "Right side"
+msgstr "Côté droit"
+
+msgid "Right sleeve"
+msgstr "Manche droite"
+
+msgid "Rotate 360°"
+msgstr "Rotation 360°"
+
+msgid "Rotation"
+msgstr "Rotation"
+
+msgid "Rotation rebuilt from the front, back and side photos below. Free and instant; angles between two photos are approximated."
+msgstr "Rotation reconstruite à partir des photos face, dos et côtés ci-dessous. Gratuit et immédiat ; les angles entre deux photos sont approximés."
+
+msgid "Round badge"
+msgstr "Badge rond"
+
+msgid "Rounded"
+msgstr "Arrondi"
+
+msgid "Save and test"
+msgstr "Enregistrer et tester"
+
+msgid "Save as template"
+msgstr "Enregistrer comme modèle"
+
+msgid "Save techniques"
+msgstr "Enregistrer les techniques"
+
+msgid "Save the API key of this provider first (field above)."
+msgstr "Enregistrez d’abord la clé API de ce fournisseur (champ ci-dessus)."
+
+msgid "Saved"
+msgstr "Enregistré"
+
+msgid "Saved — leave empty to keep"
+msgstr "Enregistrée — laisser vide pour la conserver"
+
+msgid "Saving the key and testing the connection…"
+msgstr "Enregistrement de la clé et test de la connexion…"
+
+msgid "Saving your design"
+msgstr "Enregistrement de votre design"
+
+msgid "Saving…"
+msgstr "Enregistrement…"
+
+msgid "School"
+msgstr "École"
+
+msgid "Screen printing"
+msgstr "Sérigraphie"
+
+msgid "Script"
+msgstr "Manuscrit"
+
+msgid "Search %s emojis (in English: heart, star, cat…)"
+msgstr "Rechercher parmi %s emojis (en anglais : heart, star, cat…)"
+
+msgid "Search %s icons…"
+msgstr "Rechercher parmi %s icônes…"
+
+msgid "Search by design ID"
+msgstr "Rechercher par ID de design"
+
+msgid "Search tags (comma-separated)"
+msgstr "Mots-clés de recherche (séparés par des virgules)"
+
+msgid "Search templates…"
+msgstr "Rechercher un modèle…"
+
+msgid "Select an element to edit it, or add text, images and shapes from the left."
+msgstr "Sélectionnez un élément pour le modifier, ou ajoutez du texte, des images et des formes depuis la gauche."
+
+msgid "Send backward"
+msgstr "Reculer"
+
+msgid "Sepia"
+msgstr "Sépia"
+
+msgid "Settings"
+msgstr "Réglages"
+
+msgid "Setup per colour"
+msgstr "Mise en route par couleur"
+
+msgid "Setup per print area"
+msgstr "Mise en route par zone"
+
+msgid "Sewn patch"
+msgstr "Écusson cousu"
+
+msgid "Shadow"
+msgstr "Ombre"
+
+msgid "Shadows"
+msgstr "Ombres"
+
+msgid "Shadows colour"
+msgstr "Couleur des ombres"
+
+msgid "Shape"
+msgstr "Forme"
+
+msgid "Shapes"
+msgstr "Formes"
+
+msgid "Shop"
+msgstr "Boutique"
+
+msgid "Show"
+msgstr "Afficher"
+
+msgid "Show more"
+msgstr "Afficher plus"
+
+msgid "Show more (%s)"
+msgstr "Afficher plus (%s)"
+
+msgid "Show print areas"
+msgstr "Afficher les zones d’impression"
+
+msgid "Shows the \"Customize\" button and the 2D/3D studio on this product."
+msgstr "Affiche le bouton « Personnaliser » et le studio 2D/3D sur ce produit."
+
+msgid "Simulation (local development only)"
+msgstr "Simulation (développement local uniquement)"
+
+msgid "Size"
+msgstr "Taille"
+
+msgid "Size tiers (replace the price per cm²)"
+msgstr "Paliers de taille (remplacent le prix au cm²)"
+
+msgid "Smileys"
+msgstr "Smileys"
+
+msgid "Solid colours"
+msgstr "Aplats"
+
+msgid "Solid colours, very bright and long-lasting. One screen per colour: best for large runs."
+msgstr "Aplats de couleur, très vifs et durables. Un écran par couleur : idéal pour les grandes séries."
+
+msgid "Something went wrong. Please try again."
+msgstr "Une erreur est survenue. Veuillez réessayer."
+
+msgid "Source document (JSON)"
+msgstr "Document source (JSON)"
+
+msgid "Sport"
+msgstr "Sport"
+
+msgid "Sport & college"
+msgstr "Sport et college"
+
+msgid "Star"
+msgstr "Étoile"
+
+msgid "Status"
+msgstr "Statut"
+
+msgid "Sticker"
+msgstr "Sticker"
+
+msgid "Stitch density (stitches per mm²)"
+msgstr "Densité de points (points par mm²)"
+
+msgid "Stitched thread, premium look. Price by number of stitches, plus a one-off digitising fee."
+msgstr "Fil brodé, rendu haut de gamme. Prix au nombre de points, plus des frais uniques de digitalisation."
+
+msgid "Stitches are estimated from the covered area and the density below."
+msgstr "Les points sont estimés d’après la surface couverte et la densité ci-dessous."
+
+msgid "Straight"
+msgstr "Droit"
+
+msgid "Street & graffiti"
+msgstr "Street et graffiti"
+
+msgid "Studio"
+msgstr "Studio"
+
+msgid "Studio build"
+msgstr "Build du studio"
+
+msgid "Style"
+msgstr "Style"
+
+msgid "Styles"
+msgstr "Styles"
+
+msgid "Sublimation"
+msgstr "Sublimation"
+
+msgid "Supported"
+msgstr "Pris en charge"
+
+msgid "Symbols"
+msgstr "Symboles"
+
+msgid "T-shirt"
+msgstr "T-shirt"
+
+msgid "Technique"
+msgstr "Technique"
+
+msgid "Techniques & prices"
+msgstr "Techniques et tarifs"
+
+msgid "Techniques saved."
+msgstr "Techniques enregistrées."
+
+msgid "Template"
+msgstr "Modèle"
+
+msgid "Template content"
+msgstr "Contenu du modèle"
+
+msgid "Template from design #%s"
+msgstr "Modèle issu du design n°%s"
+
+msgid "Template name"
+msgstr "Nom du modèle"
+
+msgid "Template packs"
+msgstr "Packs de modèles"
+
+msgid "Templates"
+msgstr "Modèles"
+
+msgid "Test connections"
+msgstr "Tester les connexions"
+
+msgid "Text"
+msgstr "Texte"
+
+msgid "Text styles"
+msgstr "Styles de texte"
+
+msgid "The 3D generation failed at the AI provider. Try clearer photos on a plain background."
+msgstr "La génération 3D a échoué chez le fournisseur IA. Essayez des photos plus nettes sur un fond uni."
+
+msgid "The 3D model could not be loaded. Showing the standard model instead."
+msgstr "Le modèle 3D n’a pas pu être chargé. Le modèle standard est affiché à la place."
+
+msgid "The AI could not complete this. Please try again."
+msgstr "L’IA n’a pas pu terminer. Veuillez réessayer."
+
+msgid "The AI provider account has no credits left."
+msgstr "Le compte du fournisseur IA n’a plus de crédits."
+
+msgid "The AI provider did not return a valid 3D model."
+msgstr "Le fournisseur IA n’a pas renvoyé de modèle 3D valide."
+
+msgid "The AI provider did not return a valid image."
+msgstr "Le fournisseur IA n’a pas renvoyé d’image valide."
+
+msgid "The AI provider did not start the task."
+msgstr "Le fournisseur IA n’a pas lancé la tâche."
+
+msgid "The AI provider is busy (rate limit). Please try again in a moment."
+msgstr "Le fournisseur IA est saturé (limite de requêtes). Réessayez dans un instant."
+
+msgid "The AI provider is not configured."
+msgstr "Le fournisseur IA n’est pas configuré."
+
+msgid "The AI provider refused this request (content policy or permissions)."
+msgstr "Le fournisseur IA a refusé cette demande (règles de contenu ou permissions)."
+
+msgid "The AI provider rejected the API key. Check it in PODStudio → Settings → AI."
+msgstr "Le fournisseur IA a refusé la clé API. Vérifiez-la dans PODStudio → Réglages → IA."
+
+msgid "The AI provider returned an error. Please try again."
+msgstr "Le fournisseur IA a renvoyé une erreur. Veuillez réessayer."
+
+msgid "The AI provider returned an invalid file address."
+msgstr "Le fournisseur IA a renvoyé une adresse de fichier invalide."
+
+msgid "The AI provider returned no image."
+msgstr "Le fournisseur IA n’a renvoyé aucune image."
+
+msgid "The AI provider took too long. Please try again."
+msgstr "Le fournisseur IA a mis trop de temps. Veuillez réessayer."
+
+msgid "The AI result could not be downloaded."
+msgstr "Le résultat de l’IA n’a pas pu être téléchargé."
+
+msgid "The AI service could not be reached. Please try again."
+msgstr "Le service d’IA est injoignable. Veuillez réessayer."
+
+msgid "The PHP Phar extension is required to unpack the library."
+msgstr "L’extension PHP Phar est nécessaire pour décompresser la bibliothèque."
+
+msgid "The best one available: 3D model, otherwise the 360° sequence, otherwise the view photos."
+msgstr "Le meilleur disponible : modèle 3D, sinon séquence 360°, sinon photos des vues."
+
+msgid "The cart is not available."
+msgstr "Le panier n’est pas disponible."
+
+msgid "The customer picks one of these techniques for each print area; the price is computed live in the studio and again by the server. Offer them per product in Product data → PODStudio. Products without any technique keep the simple area fees."
+msgstr "Le client choisit l’une de ces techniques pour chaque zone d’impression ; le prix est calculé en direct dans le studio puis de nouveau par le serveur. Proposez-les par produit dans Données produit → PODStudio. Les produits sans technique gardent les simples frais de zone."
+
+msgid "The design changed while it was being exported. Please try again."
+msgstr "Le design a changé pendant l’export. Veuillez réessayer."
+
+msgid "The design could not be saved because it contains invalid data."
+msgstr "Le design n’a pas pu être enregistré car il contient des données invalides."
+
+msgid "The design linked to this line no longer exists."
+msgstr "Le design lié à cette ligne n’existe plus."
+
+msgid "The downloaded emoji library failed its integrity check."
+msgstr "La bibliothèque d’emojis téléchargée n’a pas passé le contrôle d’intégrité."
+
+msgid "The emoji library could not be downloaded. Please try again later."
+msgstr "La bibliothèque d’emojis n’a pas pu être téléchargée. Réessayez plus tard."
+
+msgid "The emoji library has an unexpected format."
+msgstr "La bibliothèque d’emojis a un format inattendu."
+
+msgid "The emoji library is not installed yet (PODStudio → Emojis)."
+msgstr "La bibliothèque d’emojis n’est pas encore installée (PODStudio → Emojis)."
+
+msgid "The file could not be recorded."
+msgstr "Le fichier n’a pas pu être enregistré."
+
+msgid "The file is empty or too large."
+msgstr "Le fichier est vide ou trop volumineux."
+
+msgid "The files (about 25 MB) are downloaded once from the npm registry, checked against their published fingerprint and stored in your uploads folder."
+msgstr "Les fichiers (environ 25 Mo) sont téléchargés une seule fois depuis le registre npm, vérifiés avec leur empreinte publiée et stockés dans votre dossier uploads."
+
+msgid "The image file is invalid."
+msgstr "Le fichier image est invalide."
+
+msgid "The image has too many pixels."
+msgstr "L’image comporte trop de pixels."
+
+msgid "The image is too large for the AI provider."
+msgstr "L’image est trop grande pour le fournisseur IA."
+
+msgid "The licence authorization expired and could not be renewed. Check the connection to the licence server or re-activate."
+msgstr "L’autorisation de licence a expiré et n’a pas pu être renouvelée. Vérifiez la connexion au serveur de licences ou réactivez la licence."
+
+msgid "The licence server could not be reached recently. The studio keeps working during the grace period."
+msgstr "Le serveur de licences n’a pas pu être joint récemment. Le studio continue de fonctionner pendant la période de grâce."
+
+msgid "The licence server could not be reached. Please try again later."
+msgstr "Le serveur de licences est injoignable. Veuillez réessayer plus tard."
+
+msgid "The licence server is temporarily unavailable."
+msgstr "Le serveur de licences est temporairement indisponible."
+
+msgid "The licence server refused the request."
+msgstr "Le serveur de licences a refusé la requête."
+
+msgid "The licence server response is incomplete."
+msgstr "La réponse du serveur de licences est incomplète."
+
+msgid "The licence server returned an authorization that could not be verified."
+msgstr "Le serveur de licences a renvoyé une autorisation impossible à vérifier."
+
+msgid "The preview image is too large."
+msgstr "L’image d’aperçu est trop grande."
+
+msgid "The print file does not match the print area dimensions."
+msgstr "Le fichier d’impression ne correspond pas aux dimensions de la zone."
+
+msgid "The print file for \"%1$s\" was generated at %2$d DPI because of browser limits."
+msgstr "Le fichier d’impression de « %1$s » a été généré à %2$d DPI en raison des limites du navigateur."
+
+msgid "The print files are missing. Please try again."
+msgstr "Les fichiers d’impression sont manquants. Veuillez réessayer."
+
+msgid "The product can only be bought with a custom design."
+msgstr "Le produit ne peut être acheté qu’avec un design personnalisé."
+
+msgid "The product could not be added to the cart."
+msgstr "Le produit n’a pas pu être ajouté au panier."
+
+msgid "The rendered file could not be saved."
+msgstr "Le fichier généré n’a pas pu être enregistré."
+
+msgid "The rendered file does not have the expected dimensions."
+msgstr "Le fichier généré n’a pas les dimensions attendues."
+
+msgid "The server currently accepts up to %s per request."
+msgstr "Le serveur accepte actuellement jusqu’à %s par requête."
+
+msgid "The site address changed since activation (migration or clone). Please re-activate the licence for this site."
+msgstr "L’adresse du site a changé depuis l’activation (migration ou clone). Veuillez réactiver la licence pour ce site."
+
+msgid "The stored licence authorization is invalid. Please re-activate."
+msgstr "L’autorisation de licence enregistrée est invalide. Veuillez réactiver la licence."
+
+msgid "The studio could not be loaded. Please refresh the page."
+msgstr "Le studio n’a pas pu être chargé. Veuillez actualiser la page."
+
+msgid "The update package could not be verified. Please try again."
+msgstr "Le paquet de mise à jour n’a pas pu être vérifié. Veuillez réessayer."
+
+msgid "The update package failed its integrity check and was not installed."
+msgstr "Le paquet de mise à jour n’a pas passé le contrôle d’intégrité et n’a pas été installé."
+
+msgid "Theme"
+msgstr "Thème"
+
+msgid "This AI feature is not available."
+msgstr "Cette fonction IA n’est pas disponible."
+
+msgid "This API key does not look valid (8 to 300 characters, no spaces)."
+msgstr "Cette clé API ne semble pas valide (8 à 300 caractères, sans espaces)."
+
+msgid "This build of the plugin has no licence verification key. Please download the official package."
+msgstr "Cette version de l’extension ne contient pas de clé de vérification de licence. Veuillez télécharger le paquet officiel."
+
+msgid "This description is not allowed. Please rephrase it."
+msgstr "Cette description n’est pas autorisée. Veuillez la reformuler."
+
+msgid "This design can no longer be edited."
+msgstr "Ce design ne peut plus être modifié."
+
+msgid "This design is too large."
+msgstr "Ce design est trop volumineux."
+
+msgid "This design was changed elsewhere"
+msgstr "Ce design a été modifié ailleurs"
+
+msgid "This design was changed somewhere else (another tab or device)."
+msgstr "Ce design a été modifié ailleurs (autre onglet ou appareil)."
+
+msgid "This family was not found on Google Fonts."
+msgstr "Cette famille est introuvable sur Google Fonts."
+
+msgid "This file is larger than %s MB."
+msgstr "Ce fichier dépasse %s Mo."
+
+msgid "This file is not a valid font."
+msgstr "Ce fichier n’est pas une police valide."
+
+msgid "This image already has a high resolution."
+msgstr "Cette image a déjà une haute résolution."
+
+msgid "This image cannot be read."
+msgstr "Cette image est illisible."
+
+msgid "This image could not be processed."
+msgstr "Cette image n’a pas pu être traitée."
+
+msgid "This image could not be saved."
+msgstr "Cette image n’a pas pu être enregistrée."
+
+msgid "This installation is no longer activated."
+msgstr "Cette installation n’est plus activée."
+
+msgid "This licence has been revoked."
+msgstr "Cette licence a été révoquée."
+
+msgid "This licence is already active on another site. Deactivate it there first, or contact support for a transfer."
+msgstr "Cette licence est déjà active sur un autre site. Désactivez-la d’abord sur celui-ci, ou contactez le support pour un transfert."
+
+msgid "This licence key format is not valid."
+msgstr "Le format de cette clé de licence n’est pas valide."
+
+msgid "This licence key is not valid."
+msgstr "Cette clé de licence n’est pas valide."
+
+msgid "This photo is not used by the product views."
+msgstr "Cette photo n’est pas utilisée par les vues du produit."
+
+msgid "This print area is not available for this product."
+msgstr "Cette zone d’impression n’est pas disponible pour ce produit."
+
+msgid "This print area only contains images, which cannot be used in templates."
+msgstr "Cette zone ne contient que des images, qui ne peuvent pas être utilisées dans les modèles."
+
+msgid "This product is no longer available."
+msgstr "Ce produit n’est plus disponible."
+
+msgid "This product option is not available in the requested quantity."
+msgstr "Cette option du produit n’est pas disponible dans la quantité demandée."
+
+msgid "This provider cannot build 3D models."
+msgstr "Ce fournisseur ne sait pas créer de modèles 3D."
+
+msgid "This site looks like a copy of another activated site. Please re-activate the licence."
+msgstr "Ce site semble être une copie d’un autre site activé. Veuillez réactiver la licence."
+
+msgid "Tick what you produce for this product; the radio button marks the default. Prices and limits are set in %s. None ticked: only the area fees above apply."
+msgstr "Cochez ce que vous produisez pour ce produit ; le bouton radio indique la technique par défaut. Prix et limites se règlent dans %s. Rien de coché : seuls les frais de zone ci-dessus s’appliquent."
+
+msgid "Tint photos with the variant colour"
+msgstr "Teinter les photos selon la couleur de la variante"
+
+msgid "Too large for a sharp print: choose the flat style"
+msgstr "Trop grand pour une impression nette : choisissez le style plat"
+
+msgid "Too many requests. Please wait a moment and try again."
+msgstr "Trop de requêtes. Veuillez patienter un instant puis réessayer."
+
+msgid "Top"
+msgstr "Haut"
+
+msgid "Total (estimate)"
+msgstr "Total (estimation)"
+
+msgid "Total for %s"
+msgstr "Total pour %s"
+
+msgid "Tote bag"
+msgstr "Tote bag"
+
+msgid "Transparent background (ready to print)"
+msgstr "Fond transparent (prêt à imprimer)"
+
+msgid "Travel"
+msgstr "Voyage"
+
+msgid "Travel & places"
+msgstr "Voyages et lieux"
+
+msgid "Triangle"
+msgstr "Triangle"
+
+msgid "Type the exact family name as shown on fonts.google.com."
+msgstr "Saisissez le nom exact de la famille tel qu’affiché sur fonts.google.com."
+
+msgid "UV printing"
+msgstr "Impression UV"
+
+msgid "Undo"
+msgstr "Annuler"
+
+msgid "Ungroup"
+msgstr "Dégrouper"
+
+msgid "Unknown AI operation."
+msgstr "Opération IA inconnue."
+
+msgid "Unknown file type."
+msgstr "Type de fichier inconnu."
+
+msgid "Unknown print area."
+msgstr "Zone d’impression inconnue."
+
+msgid "Unknown provider."
+msgstr "Fournisseur inconnu."
+
+msgid "Unlock"
+msgstr "Déverrouiller"
+
+msgid "Unsaved changes"
+msgstr "Modifications non enregistrées"
+
+msgid "Up to 4 view photos, textured model. A few minutes."
+msgstr "Jusqu’à 4 photos des vues, modèle texturé. Quelques minutes."
+
+msgid "Update the library"
+msgstr "Mettre à jour la bibliothèque"
+
+msgid "Updated"
+msgstr "Mis à jour"
+
+msgid "Upload"
+msgstr "Téléverser"
+
+msgid "Upload a font file"
+msgstr "Téléverser un fichier de police"
+
+msgid "Upload a ready-made 3D file"
+msgstr "Importer un fichier 3D prêt"
+
+msgid "Upload an image"
+msgstr "Téléverser une image"
+
+msgid "Upload or choose a GLB…"
+msgstr "Importer ou choisir un GLB…"
+
+msgid "Uploaded"
+msgstr "Téléversée"
+
+msgid "Uploading…"
+msgstr "Téléversement…"
+
+msgid "Uploads"
+msgstr "Téléversements"
+
+msgid "Usage, last 30 days"
+msgstr "Consommation des 30 derniers jours"
+
+msgid "Use photos of a white or light product: they are recoloured for each colour variant."
+msgstr "Utilisez des photos d’un produit blanc ou clair : elles sont recolorées pour chaque variante de couleur."
+
+msgid "Uses the photos of the views below (at least front and back; sides improve the result)."
+msgstr "Utilise les photos des vues ci-dessous (au minimum face et dos ; les côtés améliorent le résultat)."
+
+msgid "Using WordPress sodium_compat (slower, still correct)"
+msgstr "Utilise sodium_compat de WordPress (plus lent, mais correct)"
+
+msgid "Vector: sharp at any size"
+msgstr "Vectoriel : net à toutes les tailles"
+
+msgid "View"
+msgstr "Vue"
+
+msgid "View photos"
+msgstr "Photos des vues"
+
+msgid "Vintage"
+msgstr "Vintage"
+
+msgid "Watercolour"
+msgstr "Aquarelle"
+
+msgid "Wave"
+msgstr "Vague"
+
+msgid "We found changes from your last session that were not saved to the server."
+msgstr "Nous avons trouvé des modifications de votre dernière session qui n’ont pas été enregistrées sur le serveur."
+
+msgid "WebP uploads will be converted to PNG"
+msgstr "Les images WebP seront converties en PNG"
+
+msgid "Wedding"
+msgstr "Mariage"
+
+msgid "Whole product"
+msgstr "Tout le produit"
+
+msgid "Whole shop, per day"
+msgstr "Toute la boutique, par jour"
+
+msgid "Width (mm)"
+msgstr "Largeur (mm)"
+
+msgid "Y2K & chrome"
+msgstr "Y2K et chrome"
+
+msgid "You are not allowed to do this."
+msgstr "Vous n’êtes pas autorisé à effectuer cette action."
+
+msgid "You have reached today's limit for AI features. Please try again tomorrow."
+msgstr "Vous avez atteint la limite quotidienne des fonctions IA. Réessayez demain."
+
+msgid "Your custom design"
+msgstr "Votre design personnalisé"
+
+msgid "Your fonts"
+msgstr "Vos polices"
+
+msgid "Your latest changes are not saved yet. Please try again."
+msgstr "Vos dernières modifications ne sont pas encore enregistrées. Veuillez réessayer."
+
+msgid "Your own account with the provider: you pay it directly. The key is stored on the server only and never shown again."
+msgstr "Votre propre compte chez le fournisseur : vous le payez directement. La clé est stockée uniquement sur le serveur et n’est plus jamais affichée."
+
+msgid "Your text"
+msgstr "Votre texte"
+
+msgid "Your text, to preview every style"
+msgstr "Votre texte, pour prévisualiser chaque style"
+
+msgid "Your uploads"
+msgstr "Vos images"
+
+msgid "ZipArchive is not available on this server. Download the files individually from the design screen."
+msgstr "ZipArchive n’est pas disponible sur ce serveur. Téléchargez les fichiers un par un depuis l’écran du design."
+
+msgid "Zoom in"
+msgstr "Zoom avant"
+
+msgid "Zoom out"
+msgstr "Zoom arrière"
+
+msgid "assets/build/.vite/manifest.json is missing: run \"npm run build\" in studio/"
+msgstr "assets/build/.vite/manifest.json est absent : lancez « npm run build » dans studio/"
+
+msgid "defined in wp-config.php"
+msgstr "définie dans wp-config.php"
+
+msgid "empty"
+msgstr "vide"
+
+msgid "glTF binary (.glb) of the real product, from your 3D artist, your supplier or a 3D scan app. Designs are projected onto it from each view direction. Meshes named \"podstudio_fabric*\" receive the variant colour; a mesh named \"podstudio_zone_<id>\" uses its own UVs instead of projection."
+msgstr "Fichier glTF binaire (.glb) du vrai produit, fourni par votre graphiste 3D, votre fournisseur ou une appli de scan 3D. Les designs y sont projetés depuis chaque direction de vue. Les maillages nommés « podstudio_fabric* » prennent la couleur de la variante ; un maillage nommé « podstudio_zone_<id> » utilise ses propres UV au lieu de la projection."
+
+msgid "in %d orders"
+msgstr "dans %d commandes"
+
+msgid "large print files (e.g. A3 at 300 DPI) may exceed this limit; raise upload_max_filesize and post_max_size"
+msgstr "les gros fichiers d’impression (par ex. A3 à 300 DPI) peuvent dépasser cette limite ; augmentez upload_max_filesize et post_max_size"
+
+msgid "optional"
+msgstr "facultatif"
+
+msgid "production files checked"
+msgstr "fichiers de production vérifiés"
+
+msgid "setup %s"
+msgstr "mise en route %s"
+
+msgid "unit"
+msgstr "unité"
+
+msgid "≈ $%s per model."
+msgstr "≈ %s $ par modèle."
+

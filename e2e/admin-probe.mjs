@@ -1,0 +1,13 @@
+import { chromium } from '@playwright/test';
+const [user, pass] = process.argv.slice(2);
+const browser = await chromium.launch();
+const page = await browser.newPage({ viewport: { width: 1440, height: 1000 } });
+await page.goto('http://localhost/podstudio/wp-login.php');
+await page.fill('#user_login', user);
+await page.fill('#user_pass', pass);
+await page.click('#wp-submit');
+await page.waitForLoadState('networkidle');
+console.log('after login:', page.url());
+await page.goto('http://localhost/podstudio/wp-admin/admin.php?page=podstudio-settings&tab=techniques');
+console.log(page.url(), (await page.locator('body').innerText()).slice(0, 600).replace(/\s+/g, ' '));
+await browser.close();

@@ -1,0 +1,77 @@
+{
+  "_comment": "Shared by tests/php/run.php and studio/src/pricing.test.ts: both price engines must give these amounts. Expected values are worked out by hand in 'why'.",
+  "zone": { "id": "front", "width_mm": 300, "height_mm": 400, "fee": 2 },
+  "cases": [
+    {
+      "name": "DTF, small design: the technique minimum applies",
+      "why": "100×50 mm = 50 cm² × 0.03 = 1.50 < minimum 4 → 4; + area fee 2",
+      "technique": { "id": "dtf", "per_cm2": 0.03, "min": 4 },
+      "quantity": 1,
+      "objects": [{ "type": "rect", "x": 150, "y": 200, "width": 100, "height": 50, "fill": "#ff0000" }],
+      "expected": { "unit": 4, "setup": 0, "total": 6, "area_cm2": 50 }
+    },
+    {
+      "name": "DTF, large design: priced by size",
+      "why": "200×150 mm = 300 cm² × 0.03 = 9; + 2",
+      "technique": { "id": "dtf", "per_cm2": 0.03, "min": 4 },
+      "quantity": 1,
+      "objects": [{ "type": "rect", "x": 150, "y": 200, "width": 200, "height": 150, "fill": "#ff0000" }],
+      "expected": { "unit": 9, "setup": 0, "total": 11, "area_cm2": 300 }
+    },
+    {
+      "name": "Screen printing: colours, screens shared over the quantity, quantity discount",
+      "why": "colours #111111 + #ffffff = 2 → 2 × 0.9 = 1.8 < min 2 → 2, −5 % at 10 units = 1.9; screens 2 × 25 = 50 / 10 = 5; + 2 → 8.9",
+      "technique": { "id": "screen", "per_color": 0.9, "setup_per_color": 25, "min": 2, "max_colors": 6, "allow_photos": false, "allow_gradients": false, "discounts": [{ "min_qty": 10, "percent": 5 }, { "min_qty": 25, "percent": 10 }] },
+      "quantity": 10,
+      "objects": [
+        { "type": "text", "x": 150, "y": 100, "width": 120, "height": 30, "text": "TEAM", "fill": "#111111", "stroke": "#FFFFFF", "strokeWidth": 1 },
+        { "type": "rect", "x": 150, "y": 200, "width": 100, "height": 100, "fill": "#111111" }
+      ],
+      "expected": { "unit": 1.9, "setup": 50, "total": 8.9, "colors": 2 }
+    },
+    {
+      "name": "Embroidery: stitches estimated from the filled area, digitising fee",
+      "why": "100×100 mm filled shape: 10000 mm² × 0.85 × 2.8 = 23800 stitches × 0.9 / 1000 = 21.42; digitising 15; + 2 → 38.42",
+      "technique": { "id": "embroidery", "per_1000_stitches": 0.9, "setup": 15, "min": 6, "stitch_density": 2.8 },
+      "quantity": 1,
+      "objects": [{ "type": "rect", "x": 150, "y": 200, "width": 100, "height": 100, "fill": "#0055ff" }],
+      "expected": { "unit": 21.42, "setup": 15, "total": 38.42, "stitches": 23800 }
+    },
+    {
+      "name": "Size tiers, element clipped by the print area",
+      "why": "rect 40 mm wide centred at x=290 is cut at 300 → 30×100 mm = 30 cm² → tier ≤ 100 cm² = 5; + 2",
+      "technique": { "id": "tiered", "tiers": [{ "max_cm2": 400, "price": 9 }, { "max_cm2": 100, "price": 5 }] },
+      "quantity": 1,
+      "objects": [{ "type": "rect", "x": 290, "y": 200, "width": 40, "height": 100, "fill": "#00aa00" }],
+      "expected": { "unit": 5, "setup": 0, "total": 7, "area_cm2": 30 }
+    },
+    {
+      "name": "Photos count as several colours; rotated element measured by its rotated box",
+      "why": "photo → 4 colours × 1.5 = 6; rotated 90°: 100×50 becomes 50×100 = 50 cm² × 0.02 = 1; total unit 7; + 2",
+      "technique": { "id": "vinylish", "per_cm2": 0.02, "per_color": 1.5, "photo_colors": 4 },
+      "quantity": 1,
+      "objects": [{ "type": "image", "x": 150, "y": 200, "width": 100, "height": 50, "rotation": 90, "fileId": "00000000-0000-4000-8000-000000000000" }],
+      "expected": { "unit": 7, "setup": 0, "total": 9, "colors": 4, "area_cm2": 50 }
+    },
+    {
+      "name": "Per-element prices and a flat price",
+      "why": "flat 3 + 2 texts × 0.5 + 1 graphic × 0.25 = 4.25; + 2",
+      "technique": { "id": "flat", "flat": 3, "per_text": 0.5, "per_graphic": 0.25 },
+      "quantity": 1,
+      "objects": [
+        { "type": "text", "x": 100, "y": 100, "width": 60, "height": 20, "text": "A", "fill": "#000000" },
+        { "type": "text", "x": 100, "y": 200, "width": 60, "height": 20, "text": "B", "fill": "#000000" },
+        { "type": "icon", "x": 200, "y": 300, "width": 30, "height": 30, "icon": "star", "fill": "#000000" }
+      ],
+      "expected": { "unit": 4.25, "setup": 0, "total": 6.25 }
+    },
+    {
+      "name": "No technique offered: area fee only",
+      "why": "fee 2",
+      "technique": null,
+      "quantity": 3,
+      "objects": [{ "type": "rect", "x": 150, "y": 200, "width": 100, "height": 50, "fill": "#ff0000" }],
+      "expected": { "unit": 0, "setup": 0, "total": 2 }
+    }
+  ]
+}

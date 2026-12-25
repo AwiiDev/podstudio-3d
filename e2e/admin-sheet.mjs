@@ -1,0 +1,36 @@
+// Merchant flow in the real admin: import a mockup sheet, auto-split it, assign the views, save the product.
+import { chromium } from '@playwright/test';
+const [user, pass, attachmentId, productId] = process.argv.slice(2);
+const browser = await chromium.launch();
+const page = await browser.newPage({ viewport: { width: 1440, height: 1100 } });
+const errors = [];
+page.on('pageerror', (e) => errors.push(e.message));
+await page.goto('http://localhost/podstudio/wp-login.php');
+await page.fill('#user_login', user);
+await page.fill('#user_pass', pass);
+await page.click('#wp-submit');
+await page.waitForLoadState('networkidle');
+await page.goto(`http://localhost/podstudio/wp-admin/post.php?post=${productId}&action=edit`);
+await page.locator('a[href="#podstudio_product_data"]').first().click();
+await page.locator('.podstudio-split-sheet').click();
+await page.waitForTimeout(2500);
+await page.screenshot({ path: 'shots/admin-media-modal.png' });
+// The modal may open on the "Upload" tab: switch to the library.
+const libraryTab = page.locator('.media-modal .media-menu-item, .media-modal .media-router button').filter({ hasText: /Médiathèque|Media Library/ });
+if (await libraryTab.count()) await libraryTab.first().click();
+const tile = page.locator(`.media-modal li.attachment[data-id="${attachmentId}"]`);
+await tile.waitFor({ timeout: 20000 });
+await tile.click();
+await page.locator('.media-modal .media-button-select').click();
+const t0 = Date.now();
+await page.locator('.podstudio-sheet-apply').waitFor({ timeout: 180000 });
+console.log('split done in', Math.round((Date.now() - t0) / 1000), 's:', await page.locator('.podstudio-sheet-status').innerText());
+console.log('guesses:', await page.locator('.podstudio-sheet-item select').evaluateAll((s) => s.map((x) => x.value)));
+await page.locator('.podstudio-sheet-result').screenshot({ path: 'shots/admin-sheet-split.png' });
+await page.locator('.podstudio-sheet-apply').click();
+await page.waitForFunction(() => document.querySelector('.podstudio-sheet-result').hidden, null, { timeout: 60000 });
+await page.locator('.podstudio-zone-list').screenshot({ path: 'shots/admin-sheet-applied.png' });
+await page.locator('#publish').click();
+await page.waitForLoadState('networkidle');
+console.log('saved; page errors:', errors.length, errors.join(' | ').slice(0, 300));
+await browser.close();
