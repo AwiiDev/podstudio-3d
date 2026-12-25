@@ -73,9 +73,10 @@ button, select { font: inherit; color: inherit; }
 .links a:hover { background: rgba(255, 255, 255, .2); }
 .links a small { display: block; font-weight: 400; color: rgba(255, 255, 255, .8); font-size: 14px; }
 .links a span { flex: 1; }
-.links a.wa { background: #fff; color: var(--ink); }
-.links a.wa .ic { color: var(--wa); }
-.links a.wa small { color: var(--muted); }
+.links a.main { background: #fff; color: var(--ink); }
+.links a.main small { color: var(--muted); }
+.links a.wa .ic:first-child { color: var(--wa); }
+.offer p.free-note { margin-top: 22px; padding-top: 18px; border-top: 1px solid rgba(255, 255, 255, .28); font-size: 16px; font-weight: 600; color: #fff; }
 
 .foot { padding: 30px 0 50px; font-size: 14px; color: var(--faint); }
 .foot .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; border-top: 2px solid var(--ink); padding-top: 24px; }

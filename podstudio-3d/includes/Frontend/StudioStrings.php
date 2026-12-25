@@ -316,7 +316,6 @@ final class StudioStrings {
 			'spinHint' => __( 'Drag to turn around the product', 'podstudio-3d' ),
 			'view360' => __( '360° preview', 'podstudio-3d' ),
 			'drag3dHint' => __( 'Drag an element to move it directly on the product.', 'podstudio-3d' ),
-			'issueEmpty' => __( 'Add at least one visible element to your design.', 'podstudio-3d' ),
 			'tplSearch' => __( 'Search templates…', 'podstudio-3d' ),
 			'tplPalette' => __( 'Colours', 'podstudio-3d' ),
 			/* translators: %s: value inserted by the studio */
@@ -381,6 +380,7 @@ final class StudioStrings {
 			'styleGradient' => __( 'Gradient', 'podstudio-3d' ),
 			'styleLongShadow' => __( 'Long shadow', 'podstudio-3d' ),
 			'styleSticker' => __( 'Sticker', 'podstudio-3d' ),
+			'issueEmpty' => __( 'Add at least one visible element to your design.', 'podstudio-3d' ),
 			/* translators: %s: value inserted by the studio */
 			'issueOutside' => __( '"%s" is entirely outside the printable area and will not be printed.', 'podstudio-3d' ),
 			/* translators: %s: value inserted by the studio */

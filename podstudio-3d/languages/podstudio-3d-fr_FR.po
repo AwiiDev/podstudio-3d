@@ -100,14 +100,17 @@ msgstr "%s : connexion réussie."
 msgid "%s: key saved, connection OK."
 msgstr "%s : clé enregistrée, connexion OK."
 
-msgid "(renewed automatically)"
-msgstr "(renouvelée automatiquement)"
-
 msgid "+ %s setup, once per order"
 msgstr "+ %s de mise en route, une fois par commande"
 
 msgid "1 photo"
 msgstr "1 photo"
+
+msgid "100% free"
+msgstr "100 % gratuit"
+
+msgid "100% free · offered by AwiiDev"
+msgstr "100 % gratuite · offerte par AwiiDev"
 
 msgid "24 to 72 photos taken all around the product. Every angle shown is a real photo."
 msgstr "24 à 72 photos prises tout autour du produit. Chaque angle affiché est une vraie photo."
@@ -183,9 +186,6 @@ msgstr "Clés API"
 
 msgid "Accent colour"
 msgstr "Couleur d’accent"
-
-msgid "Activate"
-msgstr "Activer"
 
 msgid "Activities"
 msgstr "Activités"
@@ -391,9 +391,6 @@ msgstr "Changer la clé"
 msgid "Check"
 msgstr "Vérification"
 
-msgid "Check now"
-msgstr "Vérifier maintenant"
-
 msgid "Check print files and build the production manifest when an order is paid"
 msgstr "Vérifier les fichiers d’impression et générer le manifeste de production quand une commande est payée"
 
@@ -481,9 +478,6 @@ msgstr "Création de l’aperçu"
 msgid "Crop"
 msgstr "Recadrage"
 
-msgid "Current authorization valid until"
-msgstr "Autorisation actuelle valable jusqu’au"
-
 msgid "Curvature"
 msgstr "Courbure"
 
@@ -522,9 +516,6 @@ msgstr "Sombre"
 
 msgid "Dashboard"
 msgstr "Tableau de bord"
-
-msgid "Deactivate on this site"
-msgstr "Désactiver sur ce site"
 
 msgid "Decoration techniques"
 msgstr "Techniques de marquage"
@@ -610,6 +601,9 @@ msgstr "Répartir horizontalement"
 msgid "Distribute vertically"
 msgstr "Répartir verticalement"
 
+msgid "Documentation"
+msgstr "Documentation"
+
 msgid "Double outline"
 msgstr "Double contour"
 
@@ -663,6 +657,9 @@ msgstr "Modifier le modèle"
 
 msgid "Edited elsewhere"
 msgstr "Modifié ailleurs"
+
+msgid "Edition"
+msgstr "Édition"
 
 msgid "Effect"
 msgstr "Effet"
@@ -802,6 +799,9 @@ msgstr "Pour une rotation 100 % réelle : 24 à 72 photos prises tout autour du 
 msgid "For each view, choose a real photo of the product (front, back, side…) and drag the frame onto the printable part. \"Whole product\" lets customers design over the entire surface. Physical sizes must match what your print provider accepts."
 msgstr "Pour chaque vue, choisissez une vraie photo du produit (devant, dos, côté…) et faites glisser le cadre sur la partie imprimable. « Tout le produit » permet aux clients de créer sur toute la surface. Les dimensions physiques doivent correspondre à ce qu’accepte votre imprimeur."
 
+msgid "Free"
+msgstr "Gratuite"
+
 msgid "From %s"
 msgstr "Dès %s"
 
@@ -895,6 +895,9 @@ msgstr "Hexagone"
 msgid "Hide"
 msgstr "Masquer"
 
+msgid "Hide this message"
+msgstr "Masquer ce message"
+
 msgid "Highlights colour"
 msgstr "Couleur des clairs"
 
@@ -979,6 +982,9 @@ msgstr "Nom de police invalide."
 msgid "Invalid request."
 msgstr "Requête invalide."
 
+msgid "It is offered by AwiiDev and is not for sale: if someone charged you for it, you paid for a free product. The official version, the source code and the documentation are free here:"
+msgstr "Il est offert par AwiiDev et n’est pas à vendre : si quelqu’un vous l’a fait payer, vous avez payé un produit gratuit. La version officielle, le code source et la documentation sont gratuits ici :"
+
 msgid "It was modified in another tab or on another device. Which version do you want to keep?"
 msgstr "Il a été modifié dans un autre onglet ou sur un autre appareil. Quelle version voulez-vous conserver ?"
 
@@ -993,9 +999,6 @@ msgstr "Garder ma version"
 
 msgid "Keep unordered designs for (days)"
 msgstr "Conserver les designs non commandés pendant (jours)"
-
-msgid "Key"
-msgstr "Clé"
 
 msgid "Key saved"
 msgstr "Clé enregistrée"
@@ -1027,14 +1030,8 @@ msgstr "Ancien stockage (articles)"
 msgid "Letter spacing"
 msgstr "Espacement des lettres"
 
-msgid "Licence"
-msgstr "Licence"
-
 msgid "Licence active."
 msgstr "Licence active."
-
-msgid "Licence server"
-msgstr "Serveur de licences"
 
 msgid "Light"
 msgstr "Clair"
@@ -1083,9 +1080,6 @@ msgstr "Basse résolution"
 
 msgid "Luxury"
 msgstr "Luxe"
-
-msgid "Manage licence"
-msgstr "Gérer la licence"
 
 msgid "Manual export (ZIP of print files + manifest) is available on each order. Automatic provider connectors are not part of this version."
 msgstr "L’export manuel (ZIP des fichiers d’impression + manifeste) est disponible sur chaque commande. Les connecteurs automatiques vers les fournisseurs ne font pas partie de cette version."
@@ -1204,9 +1198,6 @@ msgstr "Pas de clé"
 msgid "No licence is activated on this site."
 msgstr "Aucune licence n’est activée sur ce site."
 
-msgid "No licence server is configured (PODSTUDIO_LICENSE_SERVER, HTTPS required)."
-msgstr "Aucun serveur de licences n’est configuré (PODSTUDIO_LICENSE_SERVER, HTTPS obligatoire)."
-
 msgid "No licence server is configured."
 msgstr "Aucun serveur de licences n’est configuré."
 
@@ -1239,9 +1230,6 @@ msgstr "Aucun"
 
 msgid "Not active"
 msgstr "Inactif"
-
-msgid "Not configured"
-msgstr "Non configuré"
 
 msgid "Not found."
 msgstr "Introuvable."
@@ -1353,6 +1341,9 @@ msgstr "PNG, JPEG ou WebP, jusqu’à %s Mo. Utilisez des images haute résoluti
 
 msgid "PODStudio"
 msgstr "PODStudio"
+
+msgid "PODStudio 3D is 100% free."
+msgstr "PODStudio 3D est 100 % gratuit."
 
 msgid "PODStudio 3D requires WooCommerce to be installed and active."
 msgstr "PODStudio 3D nécessite que WooCommerce soit installé et activé."
@@ -1554,9 +1545,6 @@ msgstr "Fournisseur"
 
 msgid "Providers"
 msgstr "Fournisseurs"
-
-msgid "Purchase code / licence key"
-msgstr "Code d’achat / clé de licence"
 
 msgid "QR code"
 msgstr "QR code"
@@ -1815,6 +1803,9 @@ msgstr "Aplats de couleur, très vifs et durables. Un écran par couleur : idéa
 
 msgid "Something went wrong. Please try again."
 msgstr "Une erreur est survenue. Veuillez réessayer."
+
+msgid "Source code"
+msgstr "Code source"
 
 msgid "Source document (JSON)"
 msgstr "Document source (JSON)"

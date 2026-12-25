@@ -64,6 +64,7 @@ final class Plugin {
 
 		if ( is_admin() ) {
 			( new AdminMenu( $license ) )->register();
+			( new \PODStudio\Admin\FreeNotice() )->register();
 			( new OrderAdmin() )->register();
 		} else {
 			( new StudioLoader( $license ) )->register();

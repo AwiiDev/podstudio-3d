@@ -1,13 +1,15 @@
 <?php
 /**
  * Plugin Name:       PODStudio 3D
- * Description:       2D/3D product customization studio and print-on-demand production workflow for WooCommerce.
- * Version:           0.1.0
+ * Plugin URI:        https://awiidev.site/docs/podstudio-3d
+ * Description:       2D/3D product customization studio and print-on-demand production workflow for WooCommerce. 100% free, offered by AwiiDev: if someone sold it to you, the official version is free at awiidev.site.
+ * Version:           0.2.0
  * Requires at least: 6.5
  * Requires PHP:      8.2
  * Requires Plugins:  woocommerce
  * WC requires at least: 8.6
- * Author:            PODStudio
+ * Author:            AwiiDev
+ * Author URI:        https://awiidev.site
  * Text Domain:       podstudio-3d
  * Domain Path:       /languages
  * License:           GPL-2.0-or-later
@@ -18,7 +20,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'PODSTUDIO_VERSION', '0.1.0' );
+define( 'PODSTUDIO_VERSION', '0.2.0' );
 define( 'PODSTUDIO_FILE', __FILE__ );
 define( 'PODSTUDIO_DIR', plugin_dir_path( __FILE__ ) );
 define( 'PODSTUDIO_URL', plugin_dir_url( __FILE__ ) );

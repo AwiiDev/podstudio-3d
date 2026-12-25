@@ -37,11 +37,12 @@
         <section class="offer">
             <div>
                 <h2>C'est ce que recevrait votre boutique.</h2>
-                <p>Dans WooCommerce, la commande arrive avec l'aperçu, les options du client et les fichiers d'impression prêts pour l'atelier. Parlons de votre projet.</p>
+                <p>Dans WooCommerce, la commande arrive avec l'aperçu, les options du client et les fichiers d'impression prêts pour l'atelier. Le studio est 100&nbsp;% gratuit&nbsp;: installez-le sur votre boutique.</p>
             </div>
             <div class="links">
-                <a class="wa" id="wa" href="https://wa.me/213660905135" target="_blank" rel="noopener"><svg class="ic"><use href="#i-wa" /></svg><span>Je veux ce studio<small>Écrire à AwiiDev sur WhatsApp</small></span><svg class="ic"><use href="#i-out" /></svg></a>
-                <a href="https://awiidev.site" target="_blank" rel="noopener"><svg class="ic"><use href="#i-out" /></svg><span>awiidev.site<small>Nos autres réalisations</small></span></a>
+                <a class="main" href="https://github.com/AwiiDev/podstudio-3d/releases/latest" target="_blank" rel="noopener"><svg class="ic"><use href="#i-out" /></svg><span>Télécharger gratuitement<small>Extension WordPress (ZIP)</small></span></a>
+                <a href="https://awiidev.site/docs/podstudio-3d" target="_blank" rel="noopener"><svg class="ic"><use href="#i-out" /></svg><span>Documentation<small>Installation et réglages</small></span></a>
+                <a class="wa" id="wa" href="https://wa.me/213660905135" target="_blank" rel="noopener"><svg class="ic"><use href="#i-wa" /></svg><span>Aide à l'installation<small>Écrire à AwiiDev sur WhatsApp</small></span><svg class="ic"><use href="#i-out" /></svg></a>
             </div>
         </section>
     </main>
@@ -74,7 +75,7 @@
                 '<ul>' + attrs + '<li><span>Quantité</span><span>' + esc(order.quantity) + '</span></li><li><span>Éléments du design</span><span>' + esc(order.objects) + '</span></li></ul>' +
                 (prints ? '<div><p class="note" style="margin-bottom:10px"><b>Fichiers d\'impression générés</b> (PNG transparent, taille réelle)</p><ul>' + prints + '</ul></div>' : '') +
                 '<a class="back" href="./">Créer un autre design</a>';
-            var text = 'Bonjour AwiiDev 👋 J\'ai testé la démo PODStudio 3D (' + order.product + ') et je voudrais ce studio pour ma boutique.';
+            var text = 'Bonjour AwiiDev 👋 J\'ai testé la démo PODStudio 3D (' + order.product + ') et je voudrais de l\'aide pour l\'installer sur ma boutique.';
             document.getElementById('wa').href = 'https://wa.me/213660905135?text=' + encodeURIComponent(text);
         })();
     </script>

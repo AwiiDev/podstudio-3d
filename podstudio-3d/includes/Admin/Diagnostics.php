@@ -8,7 +8,6 @@
 namespace PODStudio\Admin;
 
 use PODStudio\Frontend\StudioLoader;
-use PODStudio\License\LicenseManager;
 use PODStudio\Storage\FileStore;
 
 defined( 'ABSPATH' ) || exit;
@@ -49,10 +48,6 @@ final class Diagnostics {
 
 		$max = wp_max_upload_size();
 		$add( __( 'Max upload size', 'podstudio-3d' ), $max >= 32 * MB_IN_BYTES ? 'ok' : 'warn', size_format( $max ) . ( $max < 32 * MB_IN_BYTES ? ' — ' . __( 'large print files (e.g. A3 at 300 DPI) may exceed this limit; raise upload_max_filesize and post_max_size', 'podstudio-3d' ) : '' ) );
-
-		$license = LicenseManager::instance()->state();
-		$add( __( 'Licence', 'podstudio-3d' ), in_array( $license['state'], array( 'active', 'development' ), true ) ? 'ok' : 'warn', $license['message'] );
-		$add( __( 'Licence server', 'podstudio-3d' ), '' !== LicenseManager::server_url() ? 'ok' : 'warn', '' !== LicenseManager::server_url() ? LicenseManager::server_url() : __( 'Not configured', 'podstudio-3d' ) );
 
 		return $out;
 	}

@@ -27,9 +27,7 @@ final class AdminMenu {
 		add_action( 'admin_menu', array( $this, 'menu' ) );
 		add_action( 'admin_init', array( $this, 'register_settings' ) );
 		add_action( 'admin_enqueue_scripts', array( $this, 'assets' ) );
-		add_action( 'admin_post_podstudio_license', array( $this, 'handle_license' ) );
 		add_action( 'admin_post_podstudio_design_action', array( $this, 'handle_design_action' ) );
-		add_action( 'admin_notices', array( $this, 'license_notice' ) );
 		( new Downloads() )->register();
 		add_action( 'admin_post_podstudio_ai_test', array( AiSettingsPage::class, 'handle_test' ) );
 		add_action( 'admin_post_' . TechniquesPage::ACTION, array( TechniquesPage::class, 'handle_save' ) );
@@ -76,24 +74,6 @@ final class AdminMenu {
 		wp_enqueue_style( 'podstudio-admin', PODSTUDIO_URL . 'admin/admin.css', array(), PODSTUDIO_VERSION );
 	}
 
-	public function license_notice(): void {
-		if ( ! Capabilities::current_user_can_manage() ) {
-			return;
-		}
-		$state = $this->license->state();
-		if ( in_array( $state['state'], array( LicenseManager::STATE_ACTIVE, LicenseManager::STATE_DEVELOPMENT ), true ) ) {
-			return;
-		}
-		$class = LicenseManager::STATE_GRACE === $state['state'] ? 'notice-warning' : 'notice-error';
-		printf(
-			'<div class="notice %1$s"><p><strong>PODStudio 3D:</strong> %2$s <a href="%3$s">%4$s</a></p></div>',
-			esc_attr( $class ),
-			esc_html( $state['message'] ),
-			esc_url( admin_url( 'admin.php?page=' . self::SLUG . '-settings&tab=license' ) ),
-			esc_html__( 'Manage licence', 'podstudio-3d' )
-		);
-	}
-
 	public function dashboard(): void {
 		global $wpdb;
 		$designs = Db::designs();
@@ -104,17 +84,17 @@ final class AdminMenu {
 		// phpcs:enable
 		$n       = static fn( string $status ): int => isset( $counts[ $status ] ) ? (int) $counts[ $status ]->n : 0;
 		$errors  = $this->production_errors();
-		$license = $this->license->state();
 		?>
 		<div class="wrap podstudio-admin">
 			<h1>PODStudio 3D</h1>
+			<div class="podstudio-panel podstudio-free"><?php FreeNotice::render(); ?></div>
 			<div class="podstudio-cards">
 				<?php
 				$this->card( __( 'Designs in progress', 'podstudio-3d' ), (string) $n( 'draft' ), sprintf( /* translators: %d: count */ __( '%d started this week', 'podstudio-3d' ), $week ) );
 				$this->card( __( 'Added to cart (not ordered)', 'podstudio-3d' ), (string) $n( 'snapshot' ) );
 				$this->card( __( 'Ordered designs', 'podstudio-3d' ), (string) $n( 'ordered' ), sprintf( /* translators: %d: count */ __( 'in %d orders', 'podstudio-3d' ), $orders ) );
 				$this->card( __( 'Production errors', 'podstudio-3d' ), (string) count( $errors ), '', $errors ? 'is-error' : '' );
-				$this->card( __( 'Licence', 'podstudio-3d' ), ucfirst( $license['state'] ), $license['message'], in_array( $license['state'], array( 'active', 'development' ), true ) ? '' : 'is-warning' );
+				$this->card( __( 'Edition', 'podstudio-3d' ), __( 'Free', 'podstudio-3d' ), __( '100% free · offered by AwiiDev', 'podstudio-3d' ) );
 				?>
 			</div>
 
@@ -249,7 +229,6 @@ final class AdminMenu {
 			'general'     => __( 'General', 'podstudio-3d' ),
 			'techniques'  => __( 'Techniques & prices', 'podstudio-3d' ),
 			'ai'          => __( 'AI', 'podstudio-3d' ),
-			'license'     => __( 'Licence', 'podstudio-3d' ),
 			'diagnostics' => __( 'Diagnostics', 'podstudio-3d' ),
 		);
 		?>
@@ -265,8 +244,6 @@ final class AdminMenu {
 				( new AiSettingsPage() )->render();
 			} elseif ( 'techniques' === $tab ) {
 				( new TechniquesPage() )->render();
-			} elseif ( 'license' === $tab ) {
-				$this->license_tab();
 			} elseif ( 'diagnostics' === $tab ) {
 				$this->diagnostics_tab();
 			} else {
@@ -338,68 +315,6 @@ final class AdminMenu {
 			<?php submit_button(); ?>
 		</form>
 		<?php
-	}
-
-	private function license_tab(): void {
-		$state = $this->license->state();
-		$error = get_transient( 'podstudio_license_error_' . get_current_user_id() );
-		if ( $error ) {
-			delete_transient( 'podstudio_license_error_' . get_current_user_id() );
-			echo '<div class="notice notice-error"><p>' . esc_html( (string) $error ) . '</p></div>';
-		}
-		?>
-		<div class="podstudio-panel podstudio-license is-<?php echo esc_attr( $state['state'] ); ?>">
-			<h2><?php esc_html_e( 'Licence', 'podstudio-3d' ); ?>: <?php echo esc_html( ucfirst( $state['state'] ) ); ?></h2>
-			<p><?php echo esc_html( $state['message'] ); ?></p>
-			<?php if ( $state['license_hint'] ) : ?>
-				<p><?php esc_html_e( 'Key', 'podstudio-3d' ); ?>: <code><?php echo esc_html( $state['license_hint'] ); ?></code></p>
-			<?php endif; ?>
-			<?php if ( $state['expires_at'] ) : ?>
-				<p><?php esc_html_e( 'Current authorization valid until', 'podstudio-3d' ); ?>: <?php echo esc_html( wp_date( 'Y-m-d H:i', $state['expires_at'] ) ); ?> <?php esc_html_e( '(renewed automatically)', 'podstudio-3d' ); ?></p>
-			<?php endif; ?>
-			<?php if ( $state['last_error'] ) : ?>
-				<p class="podstudio-error"><?php echo esc_html( $state['last_error'] ); ?></p>
-			<?php endif; ?>
-			<?php if ( '' === LicenseManager::server_url() ) : ?>
-				<p class="description"><?php esc_html_e( 'No licence server is configured (PODSTUDIO_LICENSE_SERVER, HTTPS required).', 'podstudio-3d' ); ?></p>
-			<?php endif; ?>
-
-			<form method="post" action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>">
-				<input type="hidden" name="action" value="podstudio_license" />
-				<?php wp_nonce_field( 'podstudio_license' ); ?>
-				<?php if ( in_array( $state['state'], array( 'active', 'grace', 'expired' ), true ) ) : ?>
-					<button class="button" name="do" value="refresh"><?php esc_html_e( 'Check now', 'podstudio-3d' ); ?></button>
-					<button class="button button-link-delete" name="do" value="deactivate"><?php esc_html_e( 'Deactivate on this site', 'podstudio-3d' ); ?></button>
-				<?php else : ?>
-					<label for="podstudio-license-key"><?php esc_html_e( 'Purchase code / licence key', 'podstudio-3d' ); ?></label><br />
-					<input type="password" id="podstudio-license-key" name="license_key" class="regular-text" autocomplete="off" required />
-					<button class="button button-primary" name="do" value="activate"><?php esc_html_e( 'Activate', 'podstudio-3d' ); ?></button>
-				<?php endif; ?>
-			</form>
-		</div>
-		<?php
-	}
-
-	public function handle_license(): void {
-		if ( ! current_user_can( 'manage_options' ) ) {
-			wp_die( esc_html__( 'You are not allowed to do this.', 'podstudio-3d' ), 403 );
-		}
-		check_admin_referer( 'podstudio_license' );
-		$do     = isset( $_POST['do'] ) ? sanitize_key( wp_unslash( $_POST['do'] ) ) : '';
-		$result = true;
-		if ( 'activate' === $do ) {
-			$key    = isset( $_POST['license_key'] ) ? sanitize_text_field( wp_unslash( $_POST['license_key'] ) ) : '';
-			$result = $this->license->activate( $key );
-		} elseif ( 'deactivate' === $do ) {
-			$result = $this->license->deactivate();
-		} elseif ( 'refresh' === $do ) {
-			$this->license->refresh();
-		}
-		if ( is_wp_error( $result ) ) {
-			set_transient( 'podstudio_license_error_' . get_current_user_id(), $result->get_error_message(), 60 );
-		}
-		wp_safe_redirect( admin_url( 'admin.php?page=' . self::SLUG . '-settings&tab=license' ) );
-		exit;
 	}
 
 	private function diagnostics_tab(): void {

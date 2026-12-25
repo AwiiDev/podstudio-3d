@@ -6,6 +6,11 @@ d'impression PNG transparent en 300 DPI pour chaque zone.
 
 **[Essayer la démo en ligne →](https://awiidev.github.io/podstudio-3d/)** (un mug, sans inscription ; tout reste dans le navigateur)
 
+> **100 % gratuit, offert par AwiiDev.** PODStudio 3D n'est pas à vendre : si quelqu'un vous l'a fait payer,
+> vous avez payé un produit gratuit. La version officielle se télécharge gratuitement dans les
+> [Releases](https://github.com/AwiiDev/podstudio-3d/releases/latest), avec la
+> [documentation](https://awiidev.site/docs/podstudio-3d).
+
 ![Le studio : éditeur 2D avec l'aperçu 3D du mug en direct](docs/screenshots/studio-2d.webp)
 
 ## Ce que fait le studio
@@ -22,9 +27,16 @@ d'impression PNG transparent en 300 DPI pour chaque zone.
 |---|---|---|
 | ![Mug en 3D](docs/screenshots/mug-3d.webp) | ![Studio sur mobile](docs/screenshots/mobile.webp) | ![Récapitulatif avec fichier d'impression](docs/screenshots/recapitulatif.webp) |
 
-## Vous voulez ce studio sur votre boutique ?
+## Installer sur votre boutique
 
-Installation, configuration de vos produits et de vos tarifs, photos et formation : **AwiiDev** s'en occupe, depuis Alger.
+1. Téléchargez `podstudio-3d-<version>.zip` dans les [Releases](https://github.com/AwiiDev/podstudio-3d/releases/latest).
+2. WordPress : **Extensions → Ajouter → Téléverser une extension**, choisissez le ZIP, puis **Activer**.
+3. Modifiez un produit, onglet **PODStudio**, cochez **« Activer la personnalisation »**.
+
+Aucune clé de licence n'est nécessaire. Le guide complet (vues, zones d'impression, techniques, tarifs en DA,
+rotation 360°) est sur [awiidev.site/docs/podstudio-3d](https://awiidev.site/docs/podstudio-3d).
+
+Besoin d'aide pour l'installer ou le configurer ? **AwiiDev** peut s'en occuper, depuis Alger.
 
 - WhatsApp : [+213 660 90 51 35](https://wa.me/213660905135?text=Bonjour%20AwiiDev%2C%20je%20suis%20int%C3%A9ress%C3%A9%20par%20PODStudio%203D.)
 - Site : [awiidev.site](https://awiidev.site)
@@ -65,7 +77,9 @@ Prérequis : WordPress 6.5+, WooCommerce, PHP 8.2+ avec GD ou Imagick (`sodium` 
    ```
 
 3. Activer l'extension, puis cocher « Activer la personnalisation » dans l'onglet PODStudio d'un produit.
-4. Licence en développement : sur un site local (`WP_ENVIRONMENT_TYPE` à `local` ou `development`, hôte `localhost`, `127.0.0.1` ou en `.local`/`.test`), le studio fonctionne sans licence. Sinon, lancer le serveur de licences de développement : `php -S 127.0.0.1:8098 -t public` dans `license-server/` (voir son README).
+
+Depuis la version 0.2.0, le studio fonctionne sur tous les sites sans licence. Le client de licences et
+`license-server/` restent dans le code pour des services optionnels (mises à jour depuis un serveur).
 
 ### Tests
 
@@ -88,16 +102,14 @@ cd demo && python -m http.server 8080      # puis http://localhost:8080
 
 Le workflow [.github/workflows/pages.yml](.github/workflows/pages.yml) fait la même chose à chaque push sur `main` et publie `demo/` sur GitHub Pages.
 
-### Construire le ZIP commercial
+### Construire le ZIP installable
 
 ```bash
-php podstudio-3d/tools/build-zip.php     # refuse tant que la clé publique "dev" est présente
+cd podstudio-3d/studio && npm ci && npm run build && cd ../..
+php podstudio-3d/tools/build-zip.php     # → dist/podstudio-3d-<version>.zip
 ```
 
-Avant une vraie version : générer la clé de production sur le serveur de licences
-(`php bin/keygen.php prod1 --write-plugin-key=../podstudio-3d/includes/License/public-keys.php`),
-retirer la clé `dev` de `public-keys.php`, puis construire. Les clés privées restent dans
-`license-server/var/`, qui n'est jamais versionné.
+Les clés privées du serveur de licences restent dans `license-server/var/`, qui n'est jamais versionné.
 
 ## Licence
 

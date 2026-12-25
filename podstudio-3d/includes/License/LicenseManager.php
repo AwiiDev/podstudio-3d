@@ -6,8 +6,8 @@
  * the licence server accepted. What it cannot do: stop someone who controls the server from editing
  * the PHP code that runs on it. See docs/SECURITY.md.
  *
- * A licence problem never touches existing designs, orders or production files; it only disables
- * the customer-facing studio once the authorization and its grace period have both expired.
+ * Since 0.2.0 the plugin is free and the studio no longer depends on a licence (studio_enabled()
+ * is always true). Activation and refresh remain for optional services such as updates.
  *
  * @package PODStudio
  */
@@ -99,12 +99,12 @@ final class LicenseManager {
 		return $this->state_cache = $base;
 	}
 
+	/**
+	 * PODStudio 3D is free: the studio is enabled on every site, with or without a licence.
+	 * The licence client is kept for optional services (updates from a licence server).
+	 */
 	public function studio_enabled(): bool {
-		$state = $this->state();
-		if ( self::STATE_DEVELOPMENT === $state['state'] ) {
-			return true;
-		}
-		return in_array( $state['state'], array( self::STATE_ACTIVE, self::STATE_GRACE ), true ) && in_array( 'studio', $state['entitlements'], true );
+		return true;
 	}
 
 	/**

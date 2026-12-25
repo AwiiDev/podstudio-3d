@@ -131,16 +131,20 @@ msgstr ""
 msgid "%s: key saved, connection OK."
 msgstr ""
 
-#: includes/Admin/AdminMenu.php
-msgid "(renewed automatically)"
-msgstr ""
-
 #: includes/Frontend/StudioStrings.php
 msgid "+ %s setup, once per order"
 msgstr ""
 
 #: includes/Admin/ProductSettings.php
 msgid "1 photo"
+msgstr ""
+
+#: includes/Admin/FreeNotice.php
+msgid "100% free"
+msgstr ""
+
+#: includes/Admin/AdminMenu.php
+msgid "100% free · offered by AwiiDev"
 msgstr ""
 
 #: includes/Admin/ProductSettings.php
@@ -241,10 +245,6 @@ msgstr ""
 
 #: includes/Admin/AdminMenu.php
 msgid "Accent colour"
-msgstr ""
-
-#: includes/Admin/AdminMenu.php
-msgid "Activate"
 msgstr ""
 
 #: includes/Frontend/StudioStrings.php
@@ -520,10 +520,6 @@ msgid "Check"
 msgstr ""
 
 #: includes/Admin/AdminMenu.php
-msgid "Check now"
-msgstr ""
-
-#: includes/Admin/AdminMenu.php
 msgid "Check print files and build the production manifest when an order is paid"
 msgstr ""
 
@@ -639,10 +635,6 @@ msgstr ""
 msgid "Crop"
 msgstr ""
 
-#: includes/Admin/AdminMenu.php
-msgid "Current authorization valid until"
-msgstr ""
-
 #: includes/Frontend/StudioStrings.php
 msgid "Curvature"
 msgstr ""
@@ -693,10 +685,6 @@ msgstr ""
 
 #: includes/Admin/AdminMenu.php
 msgid "Dashboard"
-msgstr ""
-
-#: includes/Admin/AdminMenu.php
-msgid "Deactivate on this site"
 msgstr ""
 
 #: includes/Admin/ProductSettings.php
@@ -811,6 +799,10 @@ msgstr ""
 msgid "Distribute vertically"
 msgstr ""
 
+#: includes/Admin/FreeNotice.php
+msgid "Documentation"
+msgstr ""
+
 #: includes/Frontend/StudioStrings.php
 msgid "Double outline"
 msgstr ""
@@ -881,6 +873,10 @@ msgstr ""
 
 #: includes/Frontend/StudioStrings.php
 msgid "Edited elsewhere"
+msgstr ""
+
+#: includes/Admin/AdminMenu.php
+msgid "Edition"
 msgstr ""
 
 #: includes/Frontend/StudioStrings.php
@@ -1067,6 +1063,10 @@ msgstr ""
 msgid "For each view, choose a real photo of the product (front, back, side…) and drag the frame onto the printable part. \"Whole product\" lets customers design over the entire surface. Physical sizes must match what your print provider accepts."
 msgstr ""
 
+#: includes/Admin/AdminMenu.php
+msgid "Free"
+msgstr ""
+
 #: includes/Frontend/StudioStrings.php
 msgid "From %s"
 msgstr ""
@@ -1191,6 +1191,10 @@ msgstr ""
 msgid "Hide"
 msgstr ""
 
+#: includes/Admin/FreeNotice.php
+msgid "Hide this message"
+msgstr ""
+
 #: includes/Frontend/StudioStrings.php
 msgid "Highlights colour"
 msgstr ""
@@ -1303,6 +1307,10 @@ msgstr ""
 msgid "Invalid request."
 msgstr ""
 
+#: includes/Admin/FreeNotice.php
+msgid "It is offered by AwiiDev and is not for sale: if someone charged you for it, you paid for a free product. The official version, the source code and the documentation are free here:"
+msgstr ""
+
 #: includes/Frontend/StudioStrings.php
 msgid "It was modified in another tab or on another device. Which version do you want to keep?"
 msgstr ""
@@ -1321,10 +1329,6 @@ msgstr ""
 
 #: includes/Admin/AdminMenu.php
 msgid "Keep unordered designs for (days)"
-msgstr ""
-
-#: includes/Admin/AdminMenu.php
-msgid "Key"
 msgstr ""
 
 #: includes/Admin/ProductSettings.php
@@ -1367,16 +1371,8 @@ msgstr ""
 msgid "Letter spacing"
 msgstr ""
 
-#: includes/Admin/AdminMenu.php includes/Admin/Diagnostics.php
-msgid "Licence"
-msgstr ""
-
 #: includes/License/LicenseManager.php
 msgid "Licence active."
-msgstr ""
-
-#: includes/Admin/Diagnostics.php
-msgid "Licence server"
 msgstr ""
 
 #: includes/Admin/AdminMenu.php
@@ -1441,10 +1437,6 @@ msgstr ""
 
 #: includes/Frontend/StudioStrings.php
 msgid "Luxury"
-msgstr ""
-
-#: includes/Admin/AdminMenu.php
-msgid "Manage licence"
 msgstr ""
 
 #: includes/Admin/AdminMenu.php
@@ -1603,10 +1595,6 @@ msgstr ""
 msgid "No licence is activated on this site."
 msgstr ""
 
-#: includes/Admin/AdminMenu.php
-msgid "No licence server is configured (PODSTUDIO_LICENSE_SERVER, HTTPS required)."
-msgstr ""
-
 #: includes/License/LicenseManager.php
 msgid "No licence server is configured."
 msgstr ""
@@ -1649,10 +1637,6 @@ msgstr ""
 
 #: includes/Admin/Diagnostics.php
 msgid "Not active"
-msgstr ""
-
-#: includes/Admin/Diagnostics.php
-msgid "Not configured"
 msgstr ""
 
 #: includes/AI/AiRest.php
@@ -1801,6 +1785,10 @@ msgstr ""
 
 #: includes/Admin/ProductSettings.php
 msgid "PODStudio"
+msgstr ""
+
+#: includes/Admin/FreeNotice.php
+msgid "PODStudio 3D is 100% free."
 msgstr ""
 
 #: includes/Plugin.php
@@ -2069,10 +2057,6 @@ msgstr ""
 
 #: includes/Admin/AiSettingsPage.php
 msgid "Providers"
-msgstr ""
-
-#: includes/Admin/AdminMenu.php
-msgid "Purchase code / licence key"
 msgstr ""
 
 #: includes/Frontend/StudioStrings.php
@@ -2417,6 +2401,10 @@ msgstr ""
 
 #: includes/Frontend/StudioStrings.php
 msgid "Something went wrong. Please try again."
+msgstr ""
+
+#: includes/Admin/FreeNotice.php
+msgid "Source code"
 msgstr ""
 
 #: includes/Admin/DesignDetail.php

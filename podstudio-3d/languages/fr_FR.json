@@ -211,7 +211,6 @@
     "Double-click to edit": "Double-cliquez pour modifier",
     "Download PNG": "Télécharger le PNG",
     "Download print files (ZIP)": "Télécharger les fichiers d’impression (ZIP)",
-    "Add at least one visible element to your design.": "Ajoutez au moins un élément visible à votre design.",
     "Drafts": "Brouillons",
     "Drafts, abandoned cart designs and unused uploads are deleted after this delay. Ordered designs are kept.": "Les brouillons, les designs de paniers abandonnés et les images inutilisées sont supprimés après ce délai. Les designs commandés sont conservés.",
     "Drag an element to move it directly on the product.": "Faites glisser un élément pour le déplacer directement sur le produit.",
@@ -805,5 +804,15 @@
     "production files checked": "fichiers de production vérifiés",
     "setup %s": "mise en route %s",
     "unit": "unité",
-    "≈ $%s per model.": "≈ %s $ par modèle."
+    "≈ $%s per model.": "≈ %s $ par modèle.",
+    "PODStudio 3D is 100% free.": "PODStudio 3D est 100 % gratuit.",
+    "It is offered by AwiiDev and is not for sale: if someone charged you for it, you paid for a free product. The official version, the source code and the documentation are free here:": "Il est offert par AwiiDev et n’est pas à vendre : si quelqu’un vous l’a fait payer, vous avez payé un produit gratuit. La version officielle, le code source et la documentation sont gratuits ici :",
+    "Documentation": "Documentation",
+    "Source code": "Code source",
+    "Hide this message": "Masquer ce message",
+    "100% free": "100 % gratuit",
+    "Edition": "Édition",
+    "Free": "Gratuite",
+    "100% free · offered by AwiiDev": "100 % gratuite · offerte par AwiiDev",
+    "2D/3D product customization studio and print-on-demand production workflow for WooCommerce. 100% free, offered by AwiiDev: if someone sold it to you, the official version is free at awiidev.site.": "Studio de personnalisation 2D/3D et flux de production d’impression à la demande pour WooCommerce. 100 % gratuit, offert par AwiiDev : si on vous l’a vendu, la version officielle est gratuite sur awiidev.site."
 }

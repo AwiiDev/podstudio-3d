@@ -2,11 +2,11 @@
 /**
  * Builds the installable WordPress ZIP.
  *
- *   php tools/build-zip.php [--allow-dev-key]
+ *   php tools/build-zip.php
  *
- * Refuses to package a build that trusts no licence key or the local "dev" key, and never includes
- * node_modules, tests, tooling or anything secret. The compiled studio must exist (npm run build).
- * The TypeScript sources are shipped too (GPL: source of the distributed JavaScript).
+ * The plugin is free and its studio does not depend on a licence, so any build can be packaged.
+ * Never includes node_modules, tests, tooling or anything secret. The compiled studio must exist
+ * (npm run build). The TypeScript sources are shipped too (GPL: source of the distributed JavaScript).
  */
 
 declare(strict_types=1);
@@ -14,13 +14,6 @@ declare(strict_types=1);
 $root = dirname( __DIR__ );
 define( 'ABSPATH', $root . '/' );
 
-$keys = include $root . '/includes/License/public-keys.php';
-if ( ! is_array( $keys ) || ! $keys ) {
-	exit( "ERROR: includes/License/public-keys.php trusts no key. Generate the production key with license-server/bin/keygen.php.\n" );
-}
-if ( isset( $keys['dev'] ) && ! in_array( '--allow-dev-key', $argv, true ) ) {
-	exit( "ERROR: the package would trust the local 'dev' licence key. Replace it with the production public key (or pass --allow-dev-key for a local test build).\n" );
-}
 if ( ! is_file( $root . '/assets/build/.vite/manifest.json' ) ) {
 	exit( "ERROR: studio not built. Run: cd studio && npm ci && npm run build\n" );
 }
