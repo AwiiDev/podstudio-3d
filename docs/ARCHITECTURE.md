@@ -1,119 +1,119 @@
 # Architecture
 
-## Vue d'ensemble
+## Overview
 
 ```
-Navigateur (fiche produit)                    WordPress / WooCommerce                         Service de licences
-──────────────────────────                    ───────────────────────                         ───────────────────
-loader.js (2 Ko) ── clic ──► studio (lazy)    REST podstudio/v1 ─► DesignService              /v1/activate
-  Shadow DOM, React                             │  DesignDocument (schéma + validation)         /v1/refresh
-  Éditeur 2D (Konva)    ── autosave PUT ──►     │  Pricing (prix serveur)                       /v1/deactivate
-  Aperçu 3D (Three.js)                          │  FileStore (stockage privé)                   /v1/update-check
-  Rendu des fichiers    ── PNG par zone ──►     │                                               /v1/download (lien signé)
-  d'impression                                  ├─ CartIntegration (prix, snapshot)
-                        ── /cart ──►            ├─ OrderIntegration (CRUD commandes, HPOS)     LicenseManager ◄─ jeton Ed25519
+Browser (product page)                        WordPress / WooCommerce                         Licence service
+──────────────────────                        ───────────────────────                         ───────────────
+loader.js (2 KB) ── click ─► studio (lazy)    REST podstudio/v1 ─► DesignService              /v1/activate
+  Shadow DOM, React                             │  DesignDocument (schema + validation)         /v1/refresh
+  2D editor (Konva)     ── autosave PUT ──►     │  Pricing (server-side price)                  /v1/deactivate
+  3D preview (Three.js)                         │  FileStore (private storage)                  /v1/update-check
+  Print file            ── PNG per zone ──►     │                                               /v1/download (signed link)
+  rendering                                     ├─ CartIntegration (price, snapshot)
+                        ── /cart ──►            ├─ OrderIntegration (order CRUD, HPOS)         LicenseManager ◄─ Ed25519 token
                                                 ├─ ProductionQueue (Action Scheduler)          Updater (SHA-256)
-                                                └─ Admin (tableau de bord, designs, réglages)
+                                                └─ Admin (dashboard, designs, settings)
 ```
 
-## Modules PHP (`podstudio-3d/includes`)
+## PHP modules (`podstudio-3d/includes`)
 
-| Dossier | Rôle |
+| Folder | Role |
 |---|---|
-| `Install/` | Tables (`dbDelta`), capacités, tâches planifiées |
-| `Security/` | `Capabilities` (`podstudio_manage`), `Ownership` (propriétaire utilisateur ou cookie invité), `RateLimiter` |
-| `Storage/` | `FileStore` (fichiers privés, validation d'images, ré-encodage, streaming autorisé), `Cleanup` (rétention) |
-| `Designs/` | `DesignDocument` (schéma v1, normalisation, contrôles qualité), `DesignRepository` (persistance), `DesignService` (cas d'usage) |
-| `Products/` | `ProductConfig` (zones, frais, modèle, couleurs), `Pricing` |
-| `Rest/` | Routes `podstudio/v1` |
-| `Woo/` | Panier et commandes |
-| `Production/` | Préparation asynchrone des fichiers de production, contrat `ProviderInterface` |
+| `Install/` | Tables (`dbDelta`), capabilities, scheduled tasks |
+| `Security/` | `Capabilities` (`podstudio_manage`), `Ownership` (user owner or guest cookie), `RateLimiter` |
+| `Storage/` | `FileStore` (private files, image validation, re-encoding, authorised streaming), `Cleanup` (retention) |
+| `Designs/` | `DesignDocument` (v1 schema, normalisation, quality checks), `DesignRepository` (persistence), `DesignService` (use cases) |
+| `Products/` | `ProductConfig` (zones, fees, model, colours), `Pricing` |
+| `Rest/` | `podstudio/v1` routes |
+| `Woo/` | Cart and orders |
+| `Production/` | Asynchronous preparation of production files, `ProviderInterface` contract |
 | `License/` | `TokenVerifier` (Ed25519), `LicenseManager`, `Updater` |
-| `AI/` | `AiSettings` (fournisseur par opération, clés côté serveur, quotas, coûts), `AiService` (tâches asynchrones Action Scheduler + exécution paresseuse, stockage des résultats), `AiRest`, `Providers/` (Stability, remove.bg, OpenAI, Meshy, simulateur de dev), `GlbWriter` |
-| `Admin/` | Menus, liste des designs, fiche design, diagnostics, téléchargements, écran commande |
-| `Frontend/` | `StudioLoader` (chargement conditionnel, données de démarrage), `StudioStrings` (i18n, généré) |
+| `AI/` | `AiSettings` (provider per operation, server-side keys, quotas, costs), `AiService` (asynchronous Action Scheduler jobs + lazy execution, result storage), `AiRest`, `Providers/` (Stability, remove.bg, OpenAI, Meshy, dev simulator), `GlbWriter` |
+| `Admin/` | Menus, design list, design page, diagnostics, downloads, order screen |
+| `Frontend/` | `StudioLoader` (conditional loading, boot data), `StudioStrings` (i18n, generated) |
 
-## Modèle de données
+## Data model
 
-| Table | Contenu |
+| Table | Content |
 |---|---|
-| `podstudio_designs` | `uuid` public, produit/variation, propriétaire (`owner_user_id` ou hash du jeton invité), `status`, `revision`, `document` (JSON), `validation`, `pricing`, `order_id` |
-| `podstudio_files` | Téléversements, aperçus, fichiers d'impression : chemin relatif généré, MIME vérifié, dimensions, `sha256`, révision du design |
-| `podstudio_design_assets` | Images référencées par chaque design (sert à la rétention) |
-| `podstudio_audit_log` | Actions administratives et événements de licence (sans secrets) |
+| `podstudio_designs` | public `uuid`, product/variation, owner (`owner_user_id` or hash of the guest token), `status`, `revision`, `document` (JSON), `validation`, `pricing`, `order_id` |
+| `podstudio_files` | Uploads, previews, print files: generated relative path, verified MIME type, dimensions, `sha256`, design revision |
+| `podstudio_design_assets` | Images referenced by each design (used for retention) |
+| `podstudio_audit_log` | Admin actions and licence events (no secrets) |
 
-Cycle de vie d'un design : `draft` (éditable, autosave avec révision optimiste) → `snapshot` (copie
-immuable créée à l'ajout au panier, porte les fichiers d'impression) → `ordered` (liée à une commande,
-jamais purgée automatiquement) → `archived`.
+Design lifecycle: `draft` (editable, autosave with optimistic revision) → `snapshot` (immutable
+copy created when added to the cart, carries the print files) → `ordered` (linked to an order,
+never purged automatically) → `archived`.
 
-## Document de design (schéma v1)
+## Design document (v1 schema)
 
-Unités physiques : millimètres dans le repère de la zone ; `(x, y)` est le **centre** de l'objet,
-`rotation` en degrés autour du centre. Types : `text`, `image` (référence UUID d'un fichier
-téléversé + recadrage en fractions), `rect`, `ellipse`, `triangle`, `star`. Le serveur reconstruit le
-document à partir d'une liste blanche de champs (tout le reste est ignoré), refuse les polices hors
-liste, les couleurs invalides, les zones inconnues, les doublons d'identifiants et les nombres non finis.
-Le même jeu de cas (`tests/fixtures/validation-cases.json`) est exécuté par le validateur PHP et par
-son miroir TypeScript pour garantir que les alertes affichées en direct correspondent à celles du serveur.
+Physical units: millimetres in the zone's coordinate system; `(x, y)` is the object's **centre**,
+`rotation` in degrees around the centre. Types: `text`, `image` (UUID reference to an uploaded
+file + crop as fractions), `rect`, `ellipse`, `triangle`, `star`. The server rebuilds the
+document from an allow-list of fields (everything else is ignored), and rejects fonts not on the
+list, invalid colours, unknown zones, duplicate IDs and non-finite numbers.
+The same set of cases (`tests/fixtures/validation-cases.json`) runs through the PHP validator and its
+TypeScript mirror, so the warnings shown live match the server's.
 
-## Réalisme (studio)
+## Realism (studio)
 
-- `render/photo.ts` : analyse d'une photo produit (silhouette, cartes d'ombres/reflets, champ de déformation,
-  teinte par variante), mise en cache.
-- `editor/Canvas2D.tsx` : en mode photo, la scène est la photo du produit ; le design est dessiné puis ombré
-  (`source-atop`) et découpé à la silhouette (`destination-in`) en direct.
-- `render/mockup.ts` : maquette finale (impression déformée selon les plis), utilisée par l'aperçu réaliste et le panier.
-- `viewer/engine.ts` : mug exact, GLB réel ou IA avec projection par vue (`projectionFor`), T-shirt stylisé en dernier recours.
-- `render/nodes.ts` : texte en couches (effets, courbes `TextPath`, dégradés), identique à l'écran et à l'impression.
+- `render/photo.ts`: analysis of a product photo (silhouette, shadow/highlight maps, displacement field,
+  per-variant tint), cached.
+- `editor/Canvas2D.tsx`: in photo mode, the scene is the product photo; the design is drawn, then shaded
+  (`source-atop`) and clipped to the silhouette (`destination-in`) live.
+- `render/mockup.ts`: final mockup (print displaced along the folds), used by the realistic preview and the cart.
+- `viewer/engine.ts`: exact mug, real or AI GLB with per-view projection (`projectionFor`), stylised T-shirt as a last resort.
+- `render/nodes.ts`: layered text (effects, `TextPath` curves, gradients), identical on screen and in print.
 
-## Séparation demandée au §5.4
+## Separation required by §5.4
 
-1. **Document source** : JSON ci-dessus (base de données).
-2. **Rendu 2D de zone** : `render/zoneRenderer.ts`, une seule fonction de dessin (`render/nodes.ts`)
-   partagée par l'éditeur, les textures et l'export.
-3. **Texture 3D** : rendu de zone à 512–1024 px appliqué en décalque (modèle intégré) ou sur les UV
-   d'un maillage nommé (GLB).
-4. **Export de production** : rendu de zone à `largeur_mm / 25,4 × DPI` (3543 × 4724 px pour
-   300 × 400 mm à 300 DPI), PNG transparent, envoyé par zone, vérifié et haché par le serveur.
+1. **Source document**: the JSON above (database).
+2. **2D zone render**: `render/zoneRenderer.ts`, a single drawing function (`render/nodes.ts`)
+   shared by the editor, the textures and the export.
+3. **3D texture**: zone render at 512–1024 px applied as a decal (built-in model) or on the UVs
+   of a named mesh (GLB).
+4. **Production export**: zone render at `width_mm / 25.4 × DPI` (3543 × 4724 px for
+   300 × 400 mm at 300 DPI), transparent PNG, uploaded per zone, verified and hashed by the server.
 
-## Parcours d'ajout au panier
+## Add-to-cart flow
 
-1. Sauvegarde forcée (révision à jour) → 2. contrôles locaux (bloquants / avertissements confirmés) →
-3. rendu et envoi d'un PNG par zone utilisée → 4. aperçu 3D (768 px) → 5. `POST /designs/{id}/cart` :
-le serveur revalide le document, vérifie la présence et les dimensions des fichiers pour **cette**
-révision, calcule le prix, crée le snapshot, ajoute la ligne au panier. Le prix de la ligne est
-recalculé à chaque calcul de panier à partir du snapshot et d'un produit relu en base.
+1. Forced save (revision up to date) → 2. local checks (blocking / confirmed warnings) →
+3. render and upload one PNG per used zone → 4. 3D preview (768 px) → 5. `POST /designs/{id}/cart`:
+the server revalidates the document, checks that the files exist with the right dimensions for **this**
+revision, computes the price, creates the snapshot and adds the line to the cart. The line price is
+recalculated on every cart calculation from the snapshot and a product re-read from the database.
 
-À la commande (checkout classique **et** blocs) : la ligne reçoit `_podstudio_design`, le snapshot passe
-en `ordered`. Au passage en `processing`/`completed`, une action asynchrone vérifie le SHA-256 de chaque
-fichier et écrit un manifeste de production sur la ligne. L'envoi à un fournisseur POD sera une étape
-séparée et idempotente (`Production/Providers/ProviderInterface.php`).
+At checkout (classic **and** blocks): the line receives `_podstudio_design` and the snapshot moves
+to `ordered`. When the order moves to `processing`/`completed`, an asynchronous action verifies the SHA-256 of each
+file and writes a production manifest on the line. Sending to a POD provider will be a separate,
+idempotent step (`Production/Providers/ProviderInterface.php`).
 
-## API REST (`/wp-json/podstudio/v1`)
+## REST API (`/wp-json/podstudio/v1`)
 
-| Méthode | Route | Rôle |
+| Method | Route | Role |
 |---|---|---|
-| POST | `/designs` | Créer un brouillon pour un produit personnalisable |
-| GET | `/designs/{uuid}` | Lire un design (propriétaire ou gestionnaire) |
-| PUT | `/designs/{uuid}` | Enregistrer (`revision` attendue → 409 si conflit) |
-| POST | `/designs/{uuid}/renders` | Fichier d'impression (`kind=print`, `zone`) ou aperçu (`kind=preview`) |
-| POST | `/designs/{uuid}/cart` | Valider, figer et ajouter au panier |
-| POST | `/uploads` | Téléverser une image (PNG/JPEG/WebP, ré-encodée) |
-| GET | `/files/{uuid}` | Servir un fichier privé après contrôle d'accès |
+| POST | `/designs` | Create a draft for a customisable product |
+| GET | `/designs/{uuid}` | Read a design (owner or manager) |
+| PUT | `/designs/{uuid}` | Save (expected `revision` → 409 on conflict) |
+| POST | `/designs/{uuid}/renders` | Print file (`kind=print`, `zone`) or preview (`kind=preview`) |
+| POST | `/designs/{uuid}/cart` | Validate, freeze and add to cart |
+| POST | `/uploads` | Upload an image (PNG/JPEG/WebP, re-encoded) |
+| GET | `/files/{uuid}` | Serve a private file after an access check |
 
-Toute route qui modifie des données exige l'en-tête `X-PODStudio-Request: 1` ; les utilisateurs
-connectés envoient aussi `X-WP-Nonce`. La propriété est vérifiée sur l'enregistrement à chaque appel ;
-« inexistant » et « pas à vous » renvoient la même 404.
+Every route that changes data requires the `X-PODStudio-Request: 1` header; signed-in users
+also send `X-WP-Nonce`. Ownership is checked on the record on every call;
+"does not exist" and "not yours" return the same 404.
 
-## Choix techniques
+## Technical choices
 
-- **Konva** plutôt que Fabric.js pour l'éditeur 2D : modèle déclaratif via react-konva, rendu hors écran
-  simple (`toCanvas` avec `pixelRatio`) pour les exports haute résolution. *Aucun prototype comparatif
-  n'a été réalisé* (demandé en phase 0) ; à faire si un besoin non couvert apparaît (texte courbé, filtres).
-- **Three.js direct** (sans React Three Fiber) : cycle de vie explicite, rendu à la demande et libération
-  complète des ressources GPU plus faciles à garantir.
-- **Shadow DOM** pour le studio : les CSS du thème ne cassent pas le studio et inversement.
-- **Rendu côté navigateur des fichiers d'impression** : aucun moteur de rendu serveur (Imagick + polices)
-  à installer chez le marchand. Le serveur vérifie format, dimensions, ratio, et hache le fichier.
-  Limite : voir [KNOWN-LIMITATIONS.md](KNOWN-LIMITATIONS.md).
-- **Licences** : service séparé, Ed25519, jetons de 14 jours, période de grâce de 7 jours côté plugin.
+- **Konva** rather than Fabric.js for the 2D editor: declarative model through react-konva, simple off-screen
+  rendering (`toCanvas` with `pixelRatio`) for high-resolution exports. *No comparative prototype
+  was built* (requested in phase 0); to do if an uncovered need appears (curved text, filters).
+- **Three.js directly** (no React Three Fiber): explicit lifecycle, on-demand rendering and full release
+  of GPU resources are easier to guarantee.
+- **Shadow DOM** for the studio: the theme's CSS does not break the studio, and vice versa.
+- **Print files rendered in the browser**: no server-side rendering engine (Imagick + fonts)
+  to install on the merchant's host. The server checks format, dimensions and ratio, and hashes the file.
+  Limitation: see [KNOWN-LIMITATIONS.md](KNOWN-LIMITATIONS.md).
+- **Licences**: separate service, Ed25519, 14-day tokens, 7-day grace period on the plugin side.

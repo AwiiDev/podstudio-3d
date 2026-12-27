@@ -1,126 +1,126 @@
-# Rapport de tests
+# Test report
 
-## Mise à jour du 29/10/2026 — source de la rotation 3D / 360° et IA optionnelle
+## Update of 29/10/2026 — 3D / 360° rotation source and optional AI
 
-| Suite | Résultat |
+| Suite | Result |
 |---|---|
-| PHP unitaires (`tests/php/run.php`) | 94/94 (+5 : choix de la source, filtrage modèle/séquence) |
-| Admin WP-CLI (source + clé IA depuis la fiche produit) | 14/14 : fournisseurs listés (Meshy, Stability), clé invalide refusée, clé enregistrée sans jamais être renvoyée ni autochargée, fournisseur par défaut assigné, test de connexion avec fausse clé → échec propre, job lancé avec le fournisseur choisi, repli si fournisseur sans 3D, rendu du panneau |
-| IA HTTP (`tests/integration/ai-flow.php`) | 16/16 |
-| Navigateur (`e2e/admin-render.mjs`) | 4 sources → bons panneaux, génération sans clé → demande la clé, lien « Obtenir une clé » par fournisseur, clé mal formée → message clair ; aucune erreur JS (seul le 400 volontaire) |
+| PHP unit tests (`tests/php/run.php`) | 94/94 (+5: source selection, model/sequence filtering) |
+| WP-CLI admin (source + AI key from the product page) | 14/14: providers listed (Meshy, Stability), invalid key rejected, key saved and never returned or autoloaded, default provider assigned, connection test with a fake key → clean failure, job started with the chosen provider, fallback if the provider has no 3D, panel rendering |
+| AI over HTTP (`tests/integration/ai-flow.php`) | 16/16 |
+| Browser (`e2e/admin-render.mjs`) | 4 sources → correct panels, generation without a key → asks for the key, "Get a key" link per provider, malformed key → clear message; no JS errors (only the intentional 400) |
 
-Non relancé : le parcours commande complet (`rest-flow.php`), car le disque C: n'avait plus que ~70 Mo libres. Le code de commande n'a pas changé.
+Not re-run: the full order flow (`rest-flow.php`), because drive C: had only ~70 MB free. The order code has not changed.
 
-## Mise à jour du 28/10/2026 — vraie rotation 360°, techniques et tarifs, styles de texte, emojis, performance
+## Update of 28/10/2026 — true 360° rotation, techniques and pricing, text styles, emojis, performance
 
-| Suite | Résultat |
+| Suite | Result |
 |---|---|
-| Unitaires PHP | **89 / 89** (+ 8 cas de tarification partagés avec le studio, techniques, emojis) |
-| Unitaires TypeScript | **47 / 47** (+ modèle du corps 360°, mêmes 8 cas de tarification, 3 240 styles valides côté serveur) |
-| Parcours HTTP / IA / licences | **33/33** (+ technique choisie facturée, photo refusée en broderie, repli sur la technique par défaut) · 16/16 · 28/28 |
-| Bibliothèque d'emojis | installation réelle depuis npm, empreinte SHA-512 vérifiée : 1 594 emojis (1 561 en 3D) en ~20 s |
-| Navigateur | 0 erreur : rotation à 0/22/45/…/180°, séquence 360° (24 images de test, retirées ensuite), techniques et détail du prix, styles, phrases, emojis, admin |
-| Performance | ouverture 1,8 s → 1,0–1,7 s ; blocages 435 ms → < 210 ms (analyse photo dans un Web Worker) ; 360° prêt en 0,5–0,8 s, 60 i/s |
+| PHP unit tests | **89 / 89** (+ 8 pricing cases shared with the studio, techniques, emojis) |
+| TypeScript unit tests | **47 / 47** (+ 360° body model, the same 8 pricing cases, 3,240 styles valid on the server) |
+| HTTP / AI / licence flows | **33/33** (+ chosen technique billed, photo rejected for embroidery, fallback to the default technique) · 16/16 · 28/28 |
+| Emoji library | real install from npm, SHA-512 checksum verified: 1,594 emojis (1,561 in 3D) in ~20 s |
+| Browser | 0 errors: rotation at 0/22/45/…/180°, 360° sequence (24 test images, removed afterwards), techniques and price breakdown, styles, phrases, emojis, admin |
+| Performance | opening 1.8 s → 1.0–1.7 s; long tasks 435 ms → < 210 ms (photo analysis in a Web Worker); 360° ready in 0.5–0.8 s, 60 fps |
 
-Défauts trouvés et corrigés : `atan(-0, x)` mal évalué par certains GPU (design en miroir à 0°), lettres du devant
-réapparaissant au dos via les manches, double manche (photo de côté plaquée sur le torse), mot réservé GLSL `half`,
-mauvais espace de noms `Capabilities` (erreur critique de l'admin), cartes de technique qui se chevauchaient.
+Defects found and fixed: `atan(-0, x)` evaluated wrongly by some GPUs (mirrored design at 0°), front lettering
+reappearing on the back through the sleeves, double sleeve (side photo mapped onto the torso), GLSL reserved word `half`,
+wrong `Capabilities` namespace (critical admin error), technique cards overlapping.
 
-## Mise à jour du 27/10/2026 — 360° photographique, planche de vues, fonctions type Canva
+## Update of 27/10/2026 — photographic 360°, sheet of views, Canva-style features
 
-| Suite | Résultat |
+| Suite | Result |
 |---|---|
-| Unitaires PHP | **73 / 73** (+ découpage de planche, miroir, dessin : bornage des points, nombre impair et trop de points refusés, identifiant de groupe validé, flèche) |
-| Unitaires TypeScript | **27 / 27** (+ grouper/dégrouper, sélection du groupe entier, répartition, coller le style filtré par type, couleurs récentes) |
-| Parcours HTTP / IA / licences | 30/30 · 16/16 · 28/28 |
-| Navigateur (`e2e/canva.mjs`, `e2e/explore-spin.mjs`) | 0 erreur : lignes, flèche, étoile, dessin à main levée sur le polo, Ctrl+G / Ctrl+Maj+G, répartition ; rotation 360° glisser + automatique |
+| PHP unit tests | **73 / 73** (+ sheet splitting, mirror, drawing: point bounds, odd number and too many points rejected, group ID validated, arrow) |
+| TypeScript unit tests | **27 / 27** (+ group/ungroup, whole-group selection, distribution, paste style filtered by type, recent colours) |
+| HTTP / AI / licence flows | 30/30 · 16/16 · 28/28 |
+| Browser (`e2e/canva.mjs`, `e2e/explore-spin.mjs`) | 0 errors: lines, arrow, star, freehand drawing on the polo shirt, Ctrl+G / Ctrl+Shift+G, distribution; 360° rotation by drag + automatic |
 
-Défauts trouvés et corrigés : fichier d'impression d'une zone « tout le vêtement » (560 × 633 mm à 300 DPI = 49 Mpx)
-refusé par la limite de pixels des téléversements clients — les rendus d'impression sont maintenant limités à la taille
-de leur zone ; flèche par défaut trop fine et trop longue (pointe coupée par la silhouette du produit) — taille
-proportionnelle à la zone ; teinte partagée entre une vue et son miroir (cache indexé par photo).
+Defects found and fixed: print file for a "whole garment" zone (560 × 633 mm at 300 DPI = 49 Mpx)
+rejected by the pixel limit for customer uploads — print renders are now limited to the size
+of their zone; default arrow too thin and too long (tip clipped by the product silhouette) — size now
+proportional to the zone; tint shared between a view and its mirror (cache keyed by photo).
 
-## Mise à jour du 26/10/2026 (2) — modèles, icônes, polices, QR, filtres, édition 3D
+## Update of 26/10/2026 (2) — templates, icons, fonts, QR, filters, 3D editing
 
-| Suite | Résultat |
+| Suite | Result |
 |---|---|
-| Unitaires PHP | **62 / 62** (+ icônes, QR, filtres/masques, modèles : import sans images, ajustement au cadre, liste blanche) |
-| Unitaires TypeScript | **23 / 23** (+ icônes des modèles existantes, polices, palettes, QR) |
-| Parcours HTTP / IA / licences | 30/30 · 16/16 · 28/28 |
-| Import Google Fonts réel (Anton) | 3 WOFF2 hébergés localement, CSS sans référence à Google, design accepté par le serveur ; catalogue 1 950 familles |
-| Navigateur | 0 erreur : modèles + palette, recherche d'icônes, édition 3D sur le mug (X 115 → 128,2 mm après glisser) |
+| PHP unit tests | **62 / 62** (+ icons, QR, filters/masks, templates: import without images, fit to frame, allow-list) |
+| TypeScript unit tests | **23 / 23** (+ icons of existing templates, fonts, palettes, QR) |
+| HTTP / AI / licence flows | 30/30 · 16/16 · 28/28 |
+| Real Google Fonts import (Anton) | 3 WOFF2 hosted locally, CSS with no reference to Google, design accepted by the server; catalogue of 1,950 families |
+| Browser | 0 errors: templates + palette, icon search, 3D editing on the mug (X 115 → 128.2 mm after dragging) |
 
-Défauts trouvés et corrigés : corruption d'encodage de deux fichiers source par une commande PowerShell (relus en ANSI),
-rangées compressées dans les panneaux (flex-shrink), pastilles de palette de hauteur nulle (boutons flex dans Chrome),
-échec passager du catalogue Google Fonts mis en cache une heure (ramené à 10 min).
+Defects found and fixed: encoding corruption of two source files by a PowerShell command (re-read as ANSI),
+squashed rows in the panels (flex-shrink), zero-height palette swatches (flex buttons in Chrome),
+a transient Google Fonts catalogue failure cached for an hour (reduced to 10 min).
 
-## Mise à jour du 26/10/2026 — réalisme photo, IA, effets de texte
+## Update of 26/10/2026 — photo realism, AI, text effects
 
-| Suite | Commande | Résultat |
+| Suite | Command | Result |
 |---|---|---|
-| Unitaires PHP | `php podstudio-3d/tests/php/run.php` | **53 / 53** (+ effets de texte, cadre photo, 8 préréglages produit) |
-| Unitaires TypeScript | `npx vitest run` | **18 / 18** (+ projection 3D sur modèle quelconque) |
-| Parcours complet HTTP | `tests/integration/rest-flow.php` | **30 / 30** |
-| IA par HTTP (fournisseur simulé) | `tests/integration/ai-flow.php` | **16 / 16** : génération, détourage, ×4, isolation clients, invite invalide, quotas, routes marchand |
-| IA marchand (WP-CLI) | modèle 3D depuis photos | tâche → attente → GLB valide → médiathèque → affecté au produit |
-| Service de licences | `license-server/tests/run.php` | **28 / 28** |
-| Navigateur (Playwright + Chromium) | `e2e/*.mjs` | 0 erreur console : studio desktop/mobile, 8 styles de texte, aperçu réaliste, projection 3D, panneau IA, écran produit admin |
+| PHP unit tests | `php podstudio-3d/tests/php/run.php` | **53 / 53** (+ text effects, photo frame, 8 product presets) |
+| TypeScript unit tests | `npx vitest run` | **18 / 18** (+ 3D projection onto any model) |
+| Full HTTP flow | `tests/integration/rest-flow.php` | **30 / 30** |
+| AI over HTTP (simulated provider) | `tests/integration/ai-flow.php` | **16 / 16**: generation, background removal, ×4, customer isolation, invalid prompt, quotas, merchant routes |
+| Merchant AI (WP-CLI) | 3D model from photos | job → waiting → valid GLB → media library → assigned to the product |
+| Licence service | `license-server/tests/run.php` | **28 / 28** |
+| Browser (Playwright + Chromium) | `e2e/*.mjs` | 0 console errors: desktop/mobile studio, 8 text styles, realistic preview, 3D projection, AI panel, admin product screen |
 
-Défauts trouvés en navigateur et corrigés : couleurs 3D délavées (mappage tonal ACES → Neutral), mini-vue 3D qui
-masquait la zone, boutons d'action empilés, points parasites autour du produit détouré (plus grand objet connexe +
-érosion), cadrage sur la photo entière au lieu du produit, fond noir de l'aperçu réaliste (JPEG sans transparence),
-vignette de style invisible (spécificité CSS), mise en page des cartes de vues cassée par les styles WooCommerce,
-double appel `GET /ai`.
+Defects found in the browser and fixed: washed-out 3D colours (ACES → Neutral tone mapping), 3D mini-view
+hiding the zone, stacked action buttons, stray dots around the cut-out product (largest connected object +
+erosion), framing on the whole photo instead of the product, black background in the realistic preview (JPEG without transparency),
+invisible style thumbnail (CSS specificity), view card layout broken by WooCommerce styles,
+duplicate `GET /ai` call.
 
-## Rapport v0.1.0 (26/10/2026)
+## v0.1.0 report (26/10/2026)
 
-Environnement : Windows 11, XAMPP (Apache 2.4, PHP 8.2.12, MariaDB 10.4.32), WordPress 7.1.3 fr_FR,
-WooCommerce 11.2.1, thème Twenty Twenty-Five, Node 20.18.
+Environment: Windows 11, XAMPP (Apache 2.4, PHP 8.2.12, MariaDB 10.4.32), WordPress 7.1.3 fr_FR,
+WooCommerce 11.2.1, Twenty Twenty-Five theme, Node 20.18.
 
-| Suite | Commande | Résultat |
+| Suite | Command | Result |
 |---|---|---|
-| Unitaires PHP | `php podstudio-3d/tests/php/run.php` | **40 / 40** |
-| Unitaires TypeScript | `cd podstudio-3d/studio && npx vitest run` | **12 / 12** |
-| Vérification de types | `npx tsc --noEmit` | 0 erreur |
-| Intégration HTTP (stockage classique) | `php podstudio-3d/tests/integration/rest-flow.php …` | **30 / 30** |
-| Intégration HTTP (HPOS activé, sans synchro) | idem | **30 / 30** |
-| Service de licences | `php license-server/tests/run.php` | **28 / 28** (3 exécutions consécutives) |
-| Client de licence dans WordPress | scénario WP-CLI (activation, panne serveur, jeton modifié, clone, transfert) | conforme |
-| Mises à jour privées | scénario WP-CLI (paquet valide, paquet altéré, URL étrangère) | conforme |
-| Diagnostics | Réglages → Diagnostic | 14 OK, 1 avertissement (serveur de licences non configuré, avant configuration) |
+| PHP unit tests | `php podstudio-3d/tests/php/run.php` | **40 / 40** |
+| TypeScript unit tests | `cd podstudio-3d/studio && npx vitest run` | **12 / 12** |
+| Type checking | `npx tsc --noEmit` | 0 errors |
+| HTTP integration (classic storage) | `php podstudio-3d/tests/integration/rest-flow.php …` | **30 / 30** |
+| HTTP integration (HPOS enabled, no sync) | same | **30 / 30** |
+| Licence service | `php license-server/tests/run.php` | **28 / 28** (3 consecutive runs) |
+| Licence client in WordPress | WP-CLI scenario (activation, server outage, modified token, clone, transfer) | as expected |
+| Private updates | WP-CLI scenario (valid package, tampered package, foreign URL) | as expected |
+| Diagnostics | Settings → Diagnostics | 14 OK, 1 warning (licence server not configured, before configuration) |
 
-## Scénarios négatifs couverts (§14.2)
+## Negative scenarios covered (§14.2)
 
-Accès au design d'un autre client (lecture, écriture) · téléchargement direct du fichier d'un autre client ·
-référence à l'image d'un autre client · accès direct au dossier privé (403) · prix envoyé par le navigateur
-(ignoré) · requête sans en-tête anti-CSRF (403) · PHP déguisé en PNG · SVG avec script · polyglotte PNG+PHP
-(charge supprimée par ré-encodage) · police non autorisée · zone inconnue · injection CSS dans une couleur ·
-nombres non finis · identifiants dupliqués · trop d'objets · révision périmée (409) · fichier d'impression aux
-mauvaises dimensions · panier sans fichiers d'impression · variation d'un autre produit · modification d'un
-snapshot (409) · utilisateur sans capacité sur les écrans admin · `admin-post` sans connexion.
+Access to another customer's design (read, write) · direct download of another customer's file ·
+reference to another customer's image · direct access to the private folder (403) · price sent by the browser
+(ignored) · request without the anti-CSRF header (403) · PHP disguised as PNG · SVG with a script · PNG+PHP polyglot
+(payload removed by re-encoding) · disallowed font · unknown zone · CSS injection in a colour ·
+non-finite numbers · duplicate IDs · too many objects · stale revision (409) · print file with
+wrong dimensions · cart without print files · variation of another product · modifying a
+snapshot (409) · user without the capability on admin screens · `admin-post` without signing in.
 
-Licence : réutilisation d'un jeton sur une autre installation · deuxième site · même installation depuis
-une autre adresse · 12 activations concurrentes (processus séparés) → 1 succès · mauvais secret · clone
-avec identifiant et secret copiés · charge utile modifiée · signature d'une autre clé · `alg: none`,
-`HS256` · clé publique utilisée comme secret HMAC · émis dans le futur · révocation · lien de
-téléchargement altéré ou pour un autre fichier · JSON malformé · injection dans `install_id`.
+Licence: reusing a token on another install · second site · same install from
+another address · 12 concurrent activations (separate processes) → 1 success · wrong secret · clone
+with copied ID and secret · modified payload · signature from another key · `alg: none`,
+`HS256` · public key used as an HMAC secret · issued in the future · revocation · tampered download
+link or link for another file · malformed JSON · injection in `install_id`.
 
-## Défauts trouvés et corrigés pendant les tests
+## Defects found and fixed during testing
 
-1. **Service de licences — « database is locked » sous concurrence** : un `SELECT` au curseur non fermé
-   gardait une transaction de lecture SQLite ouverte ; l'écriture suivante échouait immédiatement en WAL.
-   Le premier test de concurrence (via le serveur HTTP intégré de PHP, qui sérialise les requêtes) ne le
-   révélait pas ; il a été remplacé par 12 processus réellement concurrents. Correction : `Database::one()`
-   / `scalar()` ferment toujours le curseur.
-2. **Bouton « Personnaliser » absent sur les thèmes blocs** : le gabarit est rendu avant
-   `wp_enqueue_scripts` ; les données de démarrage sont désormais préparées à la demande.
-3. **DPI affiché 299 au lieu de 300** (troncature) : arrondi corrigé.
-4. **Avis WordPress 6.7+** sur le chargement trop précoce des traductions : déplacé sur `init`.
-5. **Test de mise à jour faussement positif** : le paquet altéré était refusé à cause d'une URL locale,
-   pas du contrôle d'intégrité ; l'environnement de dev autorise désormais explicitement l'hôte local
-   et le test vérifie bien le SHA-256.
+1. **Licence service — "database is locked" under concurrency**: a `SELECT` with an unclosed cursor
+   kept an SQLite read transaction open; the next write failed immediately in WAL mode.
+   The first concurrency test (through PHP's built-in HTTP server, which serialises requests) did not
+   reveal it; it was replaced with 12 truly concurrent processes. Fix: `Database::one()`
+   / `scalar()` always close the cursor.
+2. **"Customise" button missing on block themes**: the template is rendered before
+   `wp_enqueue_scripts`; boot data is now prepared on demand.
+3. **DPI shown as 299 instead of 300** (truncation): rounding fixed.
+4. **WordPress 6.7+ notice** about loading translations too early: moved to `init`.
+5. **False-positive update test**: the tampered package was rejected because of a local URL,
+   not the integrity check; the dev environment now explicitly allows the local host
+   and the test really verifies the SHA-256.
 
-## Non couvert à ce jour
+## Not covered to date
 
-Tests navigateur du studio (interaction, WebGL, export réel sur mobile) · checkout classique ·
-compatibilité multi-thèmes/plugins · performances mesurées · audit de sécurité externe.
+Browser tests of the studio (interaction, WebGL, real export on mobile) · classic checkout ·
+multi-theme/plugin compatibility · measured performance · external security audit.

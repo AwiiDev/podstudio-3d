@@ -1,58 +1,58 @@
-# Service de licences PODStudio
+# PODStudio licence service
 
-PHP 8.2 (ext-sodium, pdo_sqlite ou pdo_mysql). Aucune dépendance Composer.
+PHP 8.2 (ext-sodium, pdo_sqlite or pdo_mysql). No Composer dependencies.
 
-## Déploiement
+## Deployment
 
-1. Racine web = `public/` **uniquement** (`src/`, `bin/`, `var/` ne doivent pas être servis). HTTPS obligatoire.
-2. Variables d'environnement (voir `src/Config.php`) — au minimum :
+1. Web root = `public/` **only** (`src/`, `bin/` and `var/` must not be served). HTTPS required.
+2. Environment variables (see `src/Config.php`), at minimum:
    ```
-   PODSTUDIO_LS_PEPPER=<64 caractères aléatoires>     # hache les clés et signe les liens ; à sauvegarder
+   PODSTUDIO_LS_PEPPER=<64 random characters>         # hashes the keys and signs the links; back it up
    PODSTUDIO_LS_KEY_ID=prod1
-   PODSTUDIO_LS_PUBLIC_URL=https://licences.exemple.com
-   PODSTUDIO_LS_DSN=mysql:host=…;dbname=…              # ou SQLite par défaut (var/licenses.sqlite)
+   PODSTUDIO_LS_PUBLIC_URL=https://licences.example.com
+   PODSTUDIO_LS_DSN=mysql:host=…;dbname=…              # or SQLite by default (var/licenses.sqlite)
    ```
-3. Clé de signature (une fois, sur le serveur) :
+3. Signing key (once, on the server):
    ```
    php bin/keygen.php prod1 --write-plugin-key=../podstudio-3d/includes/License/public-keys.php
    ```
-   La clé **secrète** reste dans `var/keys/prod1.key` : à sauvegarder hors ligne, jamais dans Git ni dans le ZIP.
-   Rotation : générer `prod2`, publier une version du plugin qui fait confiance aux deux, puis basculer `KEY_ID`.
-4. Côté WordPress : `define( 'PODSTUDIO_LICENSE_SERVER', 'https://licences.exemple.com' );`
+   The **secret** key stays in `var/keys/prod1.key`: back it up offline, never in Git or in the ZIP.
+   Rotation: generate `prod2`, publish a plugin version that trusts both, then switch `KEY_ID`.
+4. On the WordPress side: `define( 'PODSTUDIO_LICENSE_SERVER', 'https://licences.example.com' );`
 
 ## Administration (CLI)
 
 ```
-php bin/admin.php create --max=1 --note="Client X"   # affiche la clé une seule fois
+php bin/admin.php create --max=1 --note="Customer X"   # shows the key only once
 php bin/admin.php list
 php bin/admin.php show <public_id>
 php bin/admin.php revoke <public_id>
-php bin/admin.php release <install_id>               # libère une activation (transfert de site)
+php bin/admin.php release <install_id>                 # frees an activation (site transfer)
 ```
 
-## Mises à jour
+## Updates
 
-Déposer `podstudio-3d-X.Y.Z.zip` dans `var/releases/`. Les installations licenciées le voient via
-`/v1/update-check` avec un lien signé valable 10 minutes et le SHA-256 que l'extension vérifie.
+Put `podstudio-3d-X.Y.Z.zip` in `var/releases/`. Licensed installs see it through
+`/v1/update-check`, with a signed link valid for 10 minutes and the SHA-256 that the plugin verifies.
 
 ## Envato (CodeCanyon)
 
-Avec `PODSTUDIO_LS_ENVATO_TOKEN` et `PODSTUDIO_LS_ENVATO_ITEM`, un code d'achat inconnu est vérifié auprès
-de l'API Envato puis enregistré comme licence (1 site). **Non testé contre l'API réelle** : valider avec un
-vrai code d'achat avant la mise en vente.
+With `PODSTUDIO_LS_ENVATO_TOKEN` and `PODSTUDIO_LS_ENVATO_ITEM`, an unknown purchase code is checked against
+the Envato API and then saved as a licence (1 site). **Not tested against the real API**: validate with a
+real purchase code before selling.
 
-## Développement local
+## Local development
 
 ```
-# PowerShell, dans license-server/
+# PowerShell, in license-server/
 Get-Content var\dev.env | % { $k,$v = $_ -split '=',2; Set-Item "env:$k" $v }
 php -S 127.0.0.1:8098 -t public
 ```
-et dans `wp-config.php` : `PODSTUDIO_LICENSE_SERVER = 'http://127.0.0.1:8098'`, `PODSTUDIO_LICENSE_ALLOW_HTTP = true`
-(HTTP n'est accepté que sur un site local).
+and in `wp-config.php`: `PODSTUDIO_LICENSE_SERVER = 'http://127.0.0.1:8098'`, `PODSTUDIO_LICENSE_ALLOW_HTTP = true`
+(HTTP is only accepted on a local site).
 
 ## Tests
 
-`php tests/run.php` — démarre le service sur une base jetable et vérifie activation, limite par site,
-course de 12 processus concurrents, rafraîchissement, clonage, jetons falsifiés, transfert, révocation,
-liens de mise à jour signés.
+`php tests/run.php` starts the service on a throwaway database and checks activation, the per-site limit,
+a race between 12 concurrent processes, refresh, cloning, forged tokens, transfer, revocation and
+signed update links.
