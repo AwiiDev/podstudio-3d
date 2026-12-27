@@ -38,7 +38,7 @@ The plugin is written in English and ships with a French translation. Other lang
 No licence key is needed. The full guide (views, print areas, techniques, pricing in DA,
 360° rotation) is at [awiidev.site/docs/podstudio-3d](https://awiidev.site/docs/podstudio-3d).
 
-Need help installing or configuring it? **AwiiDev** can take care of it, from Algiers.
+Need help installing or configuring it? **AwiiDev** can take care of it.
 
 - WhatsApp: [+213 660 90 51 35](https://wa.me/213660905135?text=Hello%20AwiiDev%2C%20I%27m%20interested%20in%20PODStudio%203D.)
 - Website: [awiidev.site](https://awiidev.site)
